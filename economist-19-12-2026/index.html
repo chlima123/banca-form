@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Economist — índice da edição 19/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">The Economist</div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 19/12/2026 · 54 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 54 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  The Economist · edição de 19/12/2026 · índice com 54 itens, gerado a partir do PDF da banca
+  (<code>The Economist (Web Edition)_1912.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"secao": "O mundo nesta semana · The world this week", "en": "The world this year 2026", "pt": "O mundo neste ano de 2026", "page": "4", "kick": "The world this year 2026", "id": "a01"}, {"secao": "Editoriais · Leaders", "en": "Are we ready for a world without work?", "pt": "Estamos preparados para um mundo sem trabalho?", "page": "19", "kick": "Robots, retirees and a revolution", "id": "a02"}, {"secao": "Editoriais · Leaders", "en": "A rare chance to rescue Haiti from rule by gangsters", "pt": "Uma rara chance de resgatar o Haiti do domínio de gangsters", "page": "24", "kick": "Ending the cycle", "id": "a03"}, {"secao": "Editoriais · Leaders", "en": "The Economist’s Country of the Year for 2026", "pt": "O País do Ano de 2026 da The Economist", "page": "27", "kick": "Most improved nation", "id": "a04"}, {"secao": "Editoriais · Leaders", "en": "Donald Trump’s schools scheme involves lots of cash, little thought", "pt": "O plano escolar de Donald Trump envolve muito dinheiro e pouco pensamento", "page": "30", "kick": "The Unsatisfactory Grades of America", "id": "a05"}, {"secao": "Editoriais · Leaders", "en": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?", "pt": "Donos de cães querem banir fogos de artifício. Talvez seja hora de banir os cães?", "page": "33", "kick": "Of bangs and whimpers", "id": "a06"}, {"secao": "Cartas · Letters", "en": "What are the core principles of international humanitarian law?", "pt": "Quais são os princípios fundamentais do direito internacional humanitário?", "page": "37", "kick": "A selection of correspondence", "id": "a07"}, {"secao": "Ásia · Asia", "en": "How Taiwan built a submarine from scratch", "pt": "Como Taiwan construiu um submarino do zero", "page": "45", "kick": "The craft of subterfuge", "id": "a08"}, {"secao": "Ásia · Asia", "en": "Will Sheikh Hasina return to Bangladesh?", "pt": "Sheikh Hasina voltará a Bangladesh?", "page": "51", "kick": "The enigma of arrival", "id": "a09"}, {"secao": "Ásia · Asia", "en": "Japan’s prime minister produces a feeble defence budget", "pt": "O primeiro-ministro do Japão apresenta um orçamento de defesa fraco", "page": "54", "kick": "Takaichi’s timidity", "id": "a10"}, {"secao": "Ásia · Asia", "en": "India is embarrassing itself with its approach to Pakistan", "pt": "A Índia está se envergonhando com sua abordagem em relação ao Paquistão", "page": "57", "kick": "Ashoka", "id": "a11"}, {"secao": "China", "en": "Despite high-tech successes, China’s economy will struggle in 2027", "pt": "Apesar dos sucessos high-tech, a economia da China enfrentará dificuldades em 2027", "page": "61", "kick": "The hard road ahead", "id": "a12"}, {"secao": "China", "en": "Everyone’s a star in China’s Hollywood", "pt": "Todos são estrelas no Hollywood da China", "page": "67", "kick": "A dramatic role reversal", "id": "a13"}, {"secao": "Estados Unidos · United States", "en": "Why some Democrats don’t want Donald Trump’s education money", "pt": "Por que alguns democratas não querem o dinheiro da educação de Donald Trump", "page": "71", "kick": "The choice over school choice", "id": "a14"}, {"secao": "Estados Unidos · United States", "en": "A series of sordid scandals discredits American sports betting", "pt": "Uma série de escândalos sórdidos desacredita as apostas esportivas nos EUA", "page": "76", "kick": "Go for broke", "id": "a15"}, {"secao": "Estados Unidos · United States", "en": "How the Big Apple came to loathe Big Tech", "pt": "Como a Big Apple passou a odiar o Big Tech", "page": "81", "kick": "Tech and the city", "id": "a16"}, {"secao": "Estados Unidos · United States", "en": "What newcomers to Congress can learn from their predecessors", "pt": "O que os novatos no Congresso podem aprender com seus antecessores", "page": "84", "kick": "Lexington", "id": "a17"}, {"secao": "Américas · The Americas", "en": "Seven days on Haiti’s gang-riddled streets", "pt": "Sete dias nas ruas do Haiti dominadas por gangues", "page": "89", "kick": "The battle for Port-au-Prince", "id": "a18"}, {"secao": "Oriente Médio e África · Middle East & Africa", "en": "Binyamin Netanyahu divided and diminished his country", "pt": "Binyamin Netanyahu dividiu e diminuiu seu país", "page": "100", "kick": "After the fall", "id": "a19"}, {"secao": "Oriente Médio e África · Middle East & Africa", "en": "Why Muhammad bin Salman is keeping his head down", "pt": "Por que Muhammad bin Salman está mantendo um perfil baixo", "page": "104", "kick": "An absent prince", "id": "a20"}, {"secao": "Oriente Médio e África · Middle East & Africa", "en": "Does Johannesburg’s new mayor have a plan for the city?", "pt": "O novo prefeito de Johannesburgo tem um plano para a cidade?", "page": "108", "kick": "The return of Herman Mashaba", "id": "a21"}, {"secao": "Oriente Médio e África · Middle East & Africa", "en": "Nigeria’s election preparation is a shambles", "pt": "Os preparativos para as eleições na Nigéria são um caos", "page": "112", "kick": "Democracy on edge", "id": "a22"}, {"secao": "Europa · Europe", "en": "David Lisnard’s surge is upending France’s presidential race", "pt": "A ascensão de David Lisnard está revolucionando a corrida presidencial francesa", "page": "116", "kick": "Yes he Cannes?", "id": "a23"}, {"secao": "Europa · Europe", "en": "The EU risks creating a protectionist bureaucratic monster", "pt": "A UE corre o risco de criar um monstro burocrático protecionista", "page": "121", "kick": "The Industrial Accelerator Act", "id": "a24"}, {"secao": "Europa · Europe", "en": "Europe dreams of forcing China to compromise on trade", "pt": "A Europa sonha em forçar a China a ceder em comércio", "page": "125", "kick": "Driving a bargain", "id": "a25"}, {"secao": "Europa · Europe", "en": "Sabotage or no, the explosion in Serbia is all about Russia", "pt": "Sabotagem ou não, a explosão na Sérvia tem tudo a ver com a Rússia", "page": "128", "kick": "Explosion of interest", "id": "a26"}, {"secao": "Europa · Europe", "en": "A French dessert is a study of innovation—done the European way", "pt": "Uma sobremesa francesa é um estudo de inovação — feito à moda europeia", "page": "132", "kick": "Charlemagne", "id": "a27"}, {"secao": "Reino Unido · Britain", "en": "Will there be blackouts in Britain this winter?", "pt": "Haverá apagões na Grã-Bretanha neste inverno?", "page": "137", "kick": "Brittle Britain", "id": "a28"}, {"secao": "Reino Unido · Britain", "en": "How Italian panettone became a British Christmas staple", "pt": "Como o panetone italiano se tornou um item essencial do Natal britânico", "page": "143", "kick": "A conquering cake", "id": "a29"}, {"secao": "Reino Unido · Britain", "en": "Britain, inventor of the licence fee, abandons it to fund the BBC", "pt": "Grã-Bretanha, inventora da taxa de licença, abandona-a para financiar a BBC", "page": "146", "kick": "Public broadcasting", "id": "a30"}, {"secao": "Reino Unido · Britain", "en": "Andy Burnham’s ten-year plan is a damp squib", "pt": "O plano de dez anos de Andy Burnham é um fracasso", "page": "149", "kick": "Is that it?", "id": "a31"}, {"secao": "Reino Unido · Britain", "en": "The great British butcher bifurcation", "pt": "A grande bifurcação dos açougueiros britânicos", "page": "152", "kick": "Bagehot", "id": "a32"}, {"secao": "Internacional · International", "en": "Our country of the year is always one that did better than expected", "pt": "Nosso país do ano é sempre aquele que se saiu melhor que o esperado", "page": "357", "kick": "Surprise!", "id": "a33"}, {"secao": "Internacional · International", "en": "The big mouths of Donald Trump and Vladimir Putin", "pt": "As bocas grandes de Donald Trump e Vladimir Putin", "page": "364", "kick": "The Telegram", "id": "a34"}, {"secao": "Negócios · Business", "en": "Disney World and the paradox at the heart of America’s economy", "pt": "Disney World e o paradoxo no coração da economia americana", "page": "369", "kick": "Welcome to the mouse maze", "id": "a35"}, {"secao": "Negócios · Business", "en": "The era of internet anonymity is over", "pt": "A era do anonimato na internet acabou", "page": "378", "kick": "Lurking no more", "id": "a36"}, {"secao": "Negócios · Business", "en": "Lindt needs a new boss and a new board", "pt": "Lindt precisa de um novo chefe e um novo conselho", "page": "383", "kick": "Melting", "id": "a37"}, {"secao": "Negócios · Business", "en": "Is Oracle betting the house on OpenAI?", "pt": "A Oracle está apostando tudo na OpenAI?", "page": "386", "kick": "Cloud cuckoo land", "id": "a38"}, {"secao": "Negócios · Business", "en": "The ultimate team-bonding disaster", "pt": "O desastre definitivo de união de equipe", "page": "390", "kick": "Bartleby", "id": "a39"}, {"secao": "Negócios · Business", "en": "Why nobody wants luxury stocks this Christmas", "pt": "Por que ninguém quer ações de luxo neste Natal", "page": "394", "kick": "Schumpeter", "id": "a40"}, {"secao": "Finanças e economia · Finance & economics", "en": "European banks lack continental scale. Can they bulk up?", "pt": "Bancos europeus não têm escala continental. Eles podem crescer?", "page": "399", "kick": "Supersize mi", "id": "a41"}, {"secao": "Finanças e economia · Finance & economics", "en": "How the Grinch stole China’s consumer spending", "pt": "Como o Grinch roubou o consumo dos chineses", "page": "407", "kick": "De-spirited", "id": "a42"}, {"secao": "Finanças e economia · Finance & economics", "en": "Europe’s banks measure up to America’s better than you might think", "pt": "Bancos europeus se comparam melhor aos americanos do que se imagina", "page": "411", "kick": "Buttonwood", "id": "a43"}, {"secao": "Finanças e economia · Finance & economics", "en": "Indians are borrowing against their family gold", "pt": "Indianos estão pegando empréstimos usando o ouro da família", "page": "414", "kick": "Shiny balance-sheets", "id": "a44"}, {"secao": "Finanças e economia · Finance & economics", "en": "AI will redraw the boundaries of companies", "pt": "IA redesenhará os limites das empresas", "page": "417", "kick": "Free Exchange", "id": "a45"}, {"secao": "Ciência e tecnologia · Science & technology", "en": "When will AI start improving itself recursively?", "pt": "Quando a IA começará a se aprimorar recursivamente?", "page": "422", "kick": "Closing the loop", "id": "a46"}, {"secao": "Ciência e tecnologia · Science & technology", "en": "BepiColombo will uncover the mysteries of Mercury", "pt": "BepiColombo revelará os mistérios de Mercúrio", "page": "429", "kick": "The forgotten planet", "id": "a47"}, {"secao": "Ciência e tecnologia · Science & technology", "en": "A newly discovered material superconducts at a record-breaking 0°C", "pt": "Um material recém-descoberto superconduz a um recorde de 0°C", "page": "433", "kick": "Getting warmer", "id": "a48"}, {"secao": "Ciência e tecnologia · Science & technology", "en": "How long should you leave food on the table?", "pt": "Por quanto tempo você deve deixar comida na mesa?", "page": "436", "kick": "Well Informed", "id": "a49"}, {"secao": "Cultura · Culture", "en": "The war on fireworks", "pt": "A guerra contra os fogos de artifício", "page": "440", "kick": "Going out with a bang", "id": "a50"}, {"secao": "Cultura · Culture", "en": "What the biggest and newest Guggenheim reveals", "pt": "O que o maior e mais novo Guggenheim revela", "page": "445", "kick": "It’s Guggen-time", "id": "a51"}, {"secao": "Cultura · Culture", "en": "What really goes into a Christmas cracker?", "pt": "O que realmente tem dentro de um puxa-puxa de Natal?", "page": "449", "kick": "Back Story", "id": "a52"}, {"secao": "Indicadores econômicos e financeiros · Economic & financial indicators", "en": "Economic data, commodities and markets", "pt": "Dados econômicos, commodities e mercados", "page": "453", "kick": "Indicators", "id": "a53"}, {"secao": "Obituário · Obituary", "en": "Andrew Ramage hunted for the coiner of the world’s first money", "pt": "Andrew Ramage buscou o criador do primeiro dinheiro do mundo", "page": "459", "kick": "Croesus’s gold", "id": "a54"}];
+const EDICAO = "Economist|19/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', it.en.slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en;
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(en); txt.appendChild(pt);
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "19/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
