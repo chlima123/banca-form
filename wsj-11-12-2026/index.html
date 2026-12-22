@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wall Street Journal — índice da edição 11/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">The Wall Street Journal</div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 11/12/2026 · 16 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 16 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  The Wall Street Journal · edição de 11/12/2026 · índice com 16 itens, gerado a partir do PDF da banca
+  (<code>The Wall Street Journal_1112.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"secao": "Business & Finance", "en": "Falling energy costs helped consumer prices edge lower in November from the prior month, but broader inflation trends that prompted the Fed to raise rates on Wednesday remain stubbornly persistent.", "pt": "Custos de energia em queda fazem inflação ao consumidor cair levemente em novembro, mas tendências mais amplas seguem persistentes", "page": "A1", "id": "a01"}, {"secao": "Business & Finance", "en": "Major U.S. stock indexes all fell about 3% as investors acted on fears that further interest-rate increases sufficient to slow growth might suffocate the four-year market rally.", "pt": "Principais índices de ações dos EUA caem cerca de 3% com temor de que altas de juros sufoquem o rali de quatro anos", "page": "A1", "id": "a02"}, {"secao": "Business & Finance", "en": "The Fed overcame a rare degree of dissent among its governors to complete a new set of capital rules for U.S. banks, allowing them to hold billions of dollars less in reserves than they do now.", "pt": "Fed aprova novas regras de capital para bancos dos EUA e reduz exigência de reservas em bilhões de dólares", "page": "B1", "id": "a03"}, {"secao": "Business & Finance", "en": "New York law firm Cahill Gordon & Reindel said it would merge into Hogan Lovells Cadwalader after experiencing a string of partner defections this year.", "pt": "Escritório de advocacia Cahill Gordon & Reindel anuncia fusão com Hogan Lovells Cadwalader após debandada de sócios", "page": "B1", "id": "a04"}, {"secao": "Business & Finance", "en": "Live-events owner, promoter and manager Anschutz Entertainment Group, a rival to Live Nation, hired bankers to explore a potential IPO, with the prospect of seeking a valuation around $20 billion.", "pt": "Anschutz Entertainment Group, rival da Live Nation, contrata bancos para explorar IPO e avaliação de US$ 20 bilhões", "page": "B1", "id": "a05"}, {"secao": "Business & Finance", "en": "Anthropic and OpenAI got together to help bankroll a $240 million fund to jump-start residential construction in San Francisco, a city undergoing an acute housing crisis.", "pt": "Anthropic e OpenAI financiam fundo de US$ 240 milhões para destravar construção residencial em San Francisco", "page": "A2", "id": "a06"}, {"secao": "Business & Finance", "en": "AI data-center builder Nscale said it is pausing work on a West Virginia project that would provide computing power to Anthropic as it works to secure the financing needed to proceed.", "pt": "Construtora de datacenter de IA Nscale pausa projeto na Virgínia Ocidental que forneceria computação à Anthropic", "page": "B1", "id": "a07"}, {"secao": "Business & Finance", "en": "Honda appointed its chief transformation officer, 49-year-old Mahito Shikama, as the company’s next chief executive, a role he will take up in the new year.", "pt": "Honda nomeia Mahito Shikama, 49, como próximo CEO da companhia", "page": "B1", "id": "a08"}, {"secao": "Worldwide", "en": "Former general Gadi Eisenkot became Israel's new prime minister, wresting power from Benjamin Netanyahu and ushering in a diverse government that has promised to try to restore the country's international standing.", "pt": "Ex-general Gadi Eisenkot vira premiê de Israel, tira poder de Netanyahu e promete restaurar posição internacional", "page": "A1, A6", "id": "a09"}, {"secao": "Worldwide", "en": "Jensen Huang told the House Intelligence Committee that Nvidia is changing how it supplies products to large customers overseas, adopting stricter standards for so-called regional cloud providers.", "pt": "Jensen Huang diz que Nvidia muda fornecimento a grandes clientes no exterior e adota regras mais rígidas para nuvens regionais", "page": "A3", "id": "a10"}, {"secao": "Worldwide", "en": "Senate Majority Leader John Thune dropped a mega-bill plan, setting up a vote no later than Friday on a narrow measure to keep the government funded into March.", "pt": "Líder do Senado John Thune abandona pacote amplo e define votação de medida enxuta para financiar governo até março", "page": "A4", "id": "a11"}, {"secao": "Worldwide", "en": "New York City leaders are on the brink of passing a bill that could force major changes to Amazon's delivery model in the nation’s largest city.", "pt": "Líderes de Nova York prestes a aprovar lei que pode forçar mudanças no modelo de entregas da Amazon", "page": "A1", "id": "a12"}, {"secao": "Worldwide", "en": "Putin raised the specter of Russia's nuclear arsenal to deter enemies as he invoked a fake transcript of a call between European leaders to justify adding military assets to NATO's borders.", "pt": "Putin evoca arsenal nuclear e cita transcrição falsa para justificar reforço militar nas fronteiras da Otan", "page": "A8", "id": "a13"}, {"secao": "Worldwide", "en": "A New York judge cleared the way for Luigi Mangione to stand trial for murder in state court despite his guilty plea to federal charges in connection with the killing of UnitedHealthcare Chief Executive Brian Thompson.", "pt": "Juiz de Nova York libera julgamento de Luigi Mangione por assassinato de CEO da UnitedHealthcare", "page": "A3", "id": "a14"}, {"secao": "Worldwide", "en": "Federal prosecutors charged multiple UFC fighters with fixing bouts to aid bettors, a scandal in a sport that has closely aligned itself with the White House.", "pt": "Promotores acusam lutadores do UFC de manipular lutas para beneficiar apostadores", "page": "A3", "id": "a15"}, {"secao": "Worldwide", "en": "Died: Don McLean, 81, famed for “American Pie”", "pt": "Morre Don McLean, 81, autor de 'American Pie'", "page": "A9", "id": "a16"}];
+const EDICAO = "WSJ|11/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', it.en.slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en;
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(en); txt.appendChild(pt);
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "11/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
