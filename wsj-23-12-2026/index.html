@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wall Street Journal — índice da edição 23/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+.resumo{font-size:13px;line-height:1.45;color:#6f6a63;margin-top:3px}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">Wall Street Journal</div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 23/12/2026 · 78 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 78 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  Wall Street Journal · edição de 23/12/2026 · índice com 78 itens, gerado a partir do PDF da banca
+  (<code>The Wall Street Journal - 23 December 2026.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"en": "America’s Sanctions Strategy No Longer Stops Adversaries", "sub": "After financial penalties, China, Russia, North Korea and Iran are increasingly working together to undermine U.S. authority", "kicker": "Worldwide", "secao": "Internacional", "autor": "By Rory Jones, Georgi Kantchev and Benoit Faucon", "page": 1, "cob": 1.0, "bloco": 29, "pt": "Estratégia de sanções dos EUA não para mais adversários", "id": "a01", "resumo": ""}, {"en": "Last Call for ‘Liquid Gold’? Soda Wars Claim a Cult Classic", "sub": "Pepsi’s breakup with KFC has fans hoarding peach-flavored Mountain Dew", "kicker": "U.S. News", "secao": "Primeira página", "autor": "By Heather Haddon and Laura Cooper", "page": 1, "cob": 1.0, "bloco": 45, "pt": "Última chance para o 'ouro líquido'? Guerra das refrigerantes acaba com clássico cult", "id": "a02", "resumo": ""}, {"en": "They Ordered Pricey Google Smartphones But Got Empty Boxes", "sub": "", "kicker": "Technology", "secao": "Ciência e tecnologia", "autor": "By Esther Fung", "page": 1, "cob": 1.0, "bloco": 58, "pt": "Eles compraram smartphones caros da Google, mas receberam caixas vazias", "id": "a03", "resumo": ""}, {"en": "Home Buyers Confront a Brutal Market", "sub": "The WSJ answers reader questions about how hard it is to buy a house today", "kicker": "U.S. NEWS", "secao": "Estados Unidos", "autor": "Nicuotas G. MILLER AND VERONICA DAGHER", "page": 2, "cob": 1.0, "bloco": 21, "pt": "Compradores de imóveis enfrentam um mercado brutal", "id": "a04", "resumo": ""}, {"en": "Housing Fades as an Engine of Economic Growth", "sub": "", "kicker": "ANALYSIS", "secao": "Estados Unidos", "autor": "Gre Ip", "page": 2, "cob": 1.0, "bloco": 16, "pt": "Habitação perde força como motor do crescimento econômico", "id": "a05", "resumo": ""}, {"en": "Consumer Confidence Pulls Back", "sub": "", "kicker": "", "secao": "Estados Unidos", "autor": "DEAN SEAL", "page": 2, "cob": 1.0, "bloco": 30, "pt": "Confiança do consumidor recua", "id": "a06", "resumo": ""}, {"en": "Phones Are Delivered in Empty Boxes", "sub": "", "kicker": "", "secao": "Estados Unidos", "autor": "", "page": 2, "cob": 1.0, "bloco": 21, "pt": "Celulares são entregues em caixas vazias", "id": "a07", "resumo": ""}, {"en": "Boat Pilot Pleads Guilty in 2 Deaths", "sub": "", "kicker": "U.S. WATCH", "secao": "Estados Unidos", "autor": "", "page": 2, "cob": 1.0, "bloco": 25, "pt": "Piloto de barco se declara culpado por 2 mortes", "id": "a08", "resumo": ""}, {"en": "William Kennedy, Pulitzer Winner, 98", "sub": "", "kicker": "OBITUARY", "secao": "Obituário", "autor": "Associated Press", "page": 2, "cob": 1.0, "bloco": 17, "pt": "William Kennedy, vencedor do Pulitzer, 98", "id": "a09", "resumo": ""}, {"en": "Doctors Push to Control Measles Again", "sub": "CDC says it could take 7 years for U.S. to regain measles elimination status", "kicker": "U.S. NEWS", "secao": "Estados Unidos", "autor": "By Jennifer Calfas, Sabrina Siddiqui and Lizzy Lawrence", "page": 3, "cob": 1.0, "bloco": 22, "pt": "Médicos pressionam para controlar sarampo novamente", "id": "a10", "resumo": ""}, {"en": "SpaceX Makes It A Double", "sub": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.", "kicker": "", "secao": "Ciência e tecnologia", "autor": "Associated Press", "page": 3, "cob": 1.0, "bloco": 13, "pt": "SpaceX faz dobradinha", "id": "a11", "resumo": ""}, {"en": "Hegseth Called to Testify on Iran War", "sub": "A top Democratic senator has summoned Defense Secretary Pete Hegseth and other senior Pentagon officials to testify in January about their handling of the Iran war, signaling Democrats’ plan to make accountability for the conflict a priority when they take the gavel next month.", "kicker": "", "secao": "Estados Unidos", "autor": "By Lara Seligman", "page": 3, "cob": 1.0, "bloco": 16, "pt": "Hegseth é convocado para depor sobre guerra no Irã", "id": "a12", "resumo": ""}, {"en": "Trump Criticizes Bill to Curb Chip Exports", "sub": "In WSJ interview, president won't say if he’ll sign measure; gives Lutnick praise", "kicker": "U.S. NEWS", "secao": "Estados Unidos", "autor": "By Philip Wegmann and Reese Gorman", "page": 4, "cob": 1.0, "bloco": 22, "pt": "Trump critica projeto para restringir exportação de chips", "id": "a13", "resumo": ""}, {"en": "Blacklist Guidance Was Ignored", "sub": "", "kicker": "", "secao": "Estados Unidos", "autor": "", "page": 4, "cob": 1.0, "bloco": 30, "pt": "Orientação sobre lista negra foi ignorada", "id": "a14", "resumo": ""}, {"en": "U.S. Friends and Foes Align to Oppose Tech Restrictions", "sub": "", "kicker": "", "secao": "Internacional", "autor": "By Daniel Michaels and Laurence Norman", "page": 4, "cob": 1.0, "bloco": 28, "pt": "Aliados e rivais dos EUA se unem contra restrições tecnológicas", "id": "a15", "resumo": ""}, {"en": "Accidental Detective Finds Banned Nvidia Chips in China", "sub": "", "kicker": "", "secao": "Ciência e tecnologia", "autor": "By Stu Woo", "page": 4, "cob": 1.0, "bloco": 47, "pt": "Detetive acidental encontra chips da Nvidia banidos na China", "id": "a16", "resumo": ""}, {"en": "Biden Library Plans Face Local Angst", "sub": "Proposed site in Wilmington, Del. draws opposition from board members", "kicker": "U.S. NEWS", "secao": "Estados Unidos", "autor": "By Ken Thomas", "page": 5, "cob": 1.0, "bloco": 36, "pt": "Planos da biblioteca de Biden enfrentam resistência local", "id": "a17", "resumo": ""}, {"en": "Trump Sets Deal to Buy Red Cross Building", "sub": "", "kicker": "", "secao": "Estados Unidos", "autor": "By Jack Morphet and Philip Wegmann", "page": 5, "cob": 1.0, "bloco": 23, "pt": "Trump fecha acordo para comprar prédio da Cruz Vermelha", "id": "a18", "resumo": ""}, {"en": "New Jersey Crooner Captivated Listeners With His High Notes", "sub": "", "kicker": "OBITUARY", "secao": "Obituário", "autor": "By Elias Leight", "page": 5, "cob": 1.0, "bloco": 59, "pt": "Cantor de New Jersey cativa ouvintes com seus agudos", "id": "a19", "resumo": ""}, {"en": "New Attacks Spread Across Persian Gulf", "sub": "Incidents come amid a shadow campaign of U.S. military strikes against Iran", "kicker": "WORLD NEWS", "secao": "Internacional", "autor": "By Jon GAMBRELL", "page": 6, "cob": 1.0, "bloco": 23, "pt": "Novos ataques se espalham pelo Golfo Pérsico", "id": "a20", "resumo": ""}, {"en": "Asia Stock Boom Lifts Wall Street", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 6, "cob": 1.0, "bloco": 33, "pt": "Boom das ações asiáticas impulsiona Wall Street", "id": "a21", "resumo": ""}, {"en": "Record Exports Can’t Fix China’s Economic Woes", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "By Karrina NorTHROP", "page": 6, "cob": 1.0, "bloco": 46, "pt": "Exportações recordes não resolvem problemas econômicos da China", "id": "a22", "resumo": ""}, {"en": "Maradona’s Doctor Sentenced In Soccer Star’s 2020 Death", "sub": "Five other members of Argentine icon’s medical team were also convicted", "kicker": "WORLD NEWS", "secao": "Internacional", "autor": "By Ryan Dube and Silvina Frydlewsky", "page": 7, "cob": 1.0, "bloco": 29, "pt": "Médico de Maradona condenado por morte do astro em 2020", "id": "a23", "resumo": ""}, {"en": "See How Mexico’s Cartels Broke Into Pieces—And Came Back Even Deadlier", "sub": "", "kicker": "", "secao": "Internacional", "autor": "", "page": 7, "cob": 0.91, "bloco": 43, "pt": "Veja como os cartéis do México se fragmentaram — e voltaram ainda mais mortíferos", "id": "a24", "resumo": ""}, {"en": "Old Nuclear Subs Expensive to Retire", "sub": "", "kicker": "", "secao": "Internacional", "autor": "By Alistair MacDonald and Daria Matviichuk", "page": 7, "cob": 1.0, "bloco": 27, "pt": "Submarinos nucleares antigos são caros para aposentar", "id": "a25", "resumo": ""}, {"en": "Trump Family Partner Accused Of Favoritism", "sub": "", "kicker": "", "secao": "Internacional", "autor": "By Eliot Brown", "page": 7, "cob": 1.0, "bloco": 29, "pt": "Parceiro da família Trump acusado de favoritismo", "id": "a26", "resumo": ""}, {"en": "U.S. Firm Faces Hurdles at Congo Mine", "sub": "Virtus is using a new approach to relocate unauthorized miners: talking", "kicker": "WORLD NEWS", "secao": "Internacional", "autor": "By ALEXANDRA WEXLER", "page": 8, "cob": 1.0, "bloco": 24, "pt": "Empresa dos EUA enfrenta obstáculos em mina no Congo", "id": "a27", "resumo": ""}, {"en": "Coaxing Wildcat Miners to New Sites Can Be Tough Sell", "sub": "", "kicker": "", "secao": "Internacional", "autor": "", "page": 8, "cob": 1.0, "bloco": 23, "pt": "Convencer garimpeiros a mudar de local pode ser difícil", "id": "a28", "resumo": ""}, {"en": "Ukraine-Made Ballistic Missile Used", "sub": "Ukraine hit a Russian military target with a locally manufactured ballistic missile for the first time, Ukrainian President Volodymyr Zelensky said Tuesday. It is a significant milestone in the country’s military buildup.", "kicker": "RUSSIA", "secao": "Internacional", "autor": "Associated Press", "page": 9, "cob": 1.0, "bloco": 23, "pt": "Míssil balístico fabricado na Ucrânia é usado", "id": "a29", "resumo": ""}, {"en": "Criminal Groups Behind Cyber Hits", "sub": "Data breaches targeting dozens of Australian businesses and institutions this month were orchestrated by criminal syndicates overseas, not by state actors, cybersecurity officials in Australia said Tuesday.", "kicker": "AUSTRALIA", "secao": "Internacional", "autor": "Associated Press", "page": 9, "cob": 1.0, "bloco": 18, "pt": "Grupos criminosos por trás de ataques cibernéticos", "id": "a30", "resumo": ""}, {"en": "Officials Stop Potential Attack", "sub": "Authorities thwarted a potential arson attack on a company in Germany that makes parts for drones used in Ukraine, and arrested two people in connection with the plot, officials said Tuesday.", "kicker": "GERMANY", "secao": "Internacional", "autor": "Associated Press", "page": 9, "cob": 1.0, "bloco": 17, "pt": "Autoridades evitam ataque potencial", "id": "a31", "resumo": ""}, {"en": "Sanctions Are Losing", "sub": "The strategy is no longer working like it once did. North Korea has built an expanding nuclear arsenal. Iran continues to pursue nuclear capabilities. Russia is still fighting a war against Ukraine, and China has accessed cutting-edge American chips.", "kicker": "", "secao": "Internacional", "autor": "", "page": 9, "cob": 1.0, "bloco": 20, "pt": "Sanções estão perdendo eficácia", "id": "a32", "resumo": ""}, {"en": "What to Know Before Paying $799 for a Cancer Blood Test", "sub": "FDA-approved Galleri test can detect signals from dozens of cancers, but doctors urge caution", "kicker": "YOUR HEALTH", "secao": "Ciência e tecnologia", "autor": "SUMATHI REDDY", "page": 10, "cob": 1.0, "bloco": 29, "pt": "O que saber antes de pagar US$ 799 por um exame de sangue para câncer", "id": "a33", "resumo": ""}, {"en": "Barely Survived a 4 a.m. Workout", "sub": "Early morning workouts have been associated with productivity and success.", "kicker": "", "secao": "Finanças pessoais", "autor": "JAMIE WATERS", "page": 10, "cob": 1.0, "bloco": 13, "pt": "Quase não sobrevivi a um treino às 4h da manhã", "id": "a34", "resumo": ""}, {"en": "penAl’s new GPT-6.3 Astra model went viral last week as social-media users claimed it could reconstruct shredded documents, read lips, and even decode what people were writing based on videos of their hand movements.", "sub": "The company isn’t advertising these use cases, and independent researchers have had mixed results replicating the claims. Still, the fervor has raised questions about when new AI models might bring advanced surveillance technology to the masses—and what implications that has for our expectations of privacy.", "kicker": "PERSONAL JOURNAL", "secao": "Ciência e tecnologia", "autor": "MAXxwELL ZEFF AND ANGEL Au-YEUNG", "page": 11, "cob": 0.97, "bloco": 97, "pt": "Novo modelo GPT-6.3 Astra da penAl viralizou na semana passada", "id": "a35", "resumo": ""}, {"en": "New Privacy Nightmare: AI That Can Read Shredded Documents", "sub": "OpenAl’s GPT-6.3 Astra model has impressive visual capabilities, but it isn’t turning everyone into a spy quite yet", "kicker": "", "secao": "Ciência e tecnologia", "autor": "", "page": 11, "cob": 1.0, "bloco": 33, "pt": "Novo pesadelo de privacidade: IA que consegue ler documentos picados", "id": "a36", "resumo": ""}, {"en": "Streaming Holiday Heists and High-Jinks", "sub": "A collection of yuletide-adjacent movies on Criterion Channel offers an alternative to traditional festive films", "kicker": "ARTS IN REVIEW", "secao": "Vida e artes", "autor": "By Mark RICHARDSON", "page": 12, "cob": 1.0, "bloco": 39, "pt": "Assaltos e Trapalhadas de Natal no Streaming", "id": "a37", "resumo": ""}, {"en": "Wrapped Ties Fans Together", "sub": "The year-end recaps might be so popular in part because music fandom has been poorly served when it comes to taste-driven platforms.", "kicker": "", "secao": "Vida e artes", "autor": "By Mark RICHARDSON", "page": 12, "cob": 1.0, "bloco": 26, "pt": "Wrapped Conecta Fãs", "id": "a38", "resumo": ""}, {"en": "It’s the Rare Earths, Stupid", "sub": "In the era of continuous admission, Americans often entered a movie theater in the middle of the show and then left in the middle. Hence the common quip, “This is where I came in.” This is also how an astute watcher felt when Howard Lutnick started talking about rare earths in last Thursday’s Senate hearing on the Nividia scandal.", "kicker": "OPINION", "secao": "Opinião", "autor": "By Holman W. Jenkins, Jr.", "page": 13, "cob": 1.0, "bloco": 28, "pt": "São as Terras Raras, Estúpido", "id": "a39", "resumo": ""}, {"en": "How Trump Fed the Nvidia Scandal", "sub": "Corporations are in business to make money for their shareholders and senior management while adhering to applicable laws and avoiding reputational risks. Government’s role is to promote the national interest by balancing the private sector’s quest for profit against other considerations, including national security and the general welfare.", "kicker": "POLITICS & IDEAS", "secao": "Opinião", "autor": "By William A. Galston", "page": 13, "cob": 1.0, "bloco": 32, "pt": "Como Trump Alimentou o Escândalo da Nvidia", "id": "a40", "resumo": ""}, {"en": "A Belated Gift From My Late Father", "sub": "I found the most success Christmas shopping this year in an old family closet.", "kicker": "", "secao": "Vida e artes", "autor": "By Mary Julia Koch", "page": 13, "cob": 1.0, "bloco": 18, "pt": "Um Presente Tardio do Meu Pai Falecido", "id": "a41", "resumo": ""}, {"en": "Britain’s First Abolitionist", "sub": "A Meeting on Mincing Lane", "kicker": "BOOKSHELF", "secao": "Opinião", "autor": "By Fergus M. Bordewich", "page": 13, "cob": 1.0, "bloco": 28, "pt": "O Primeiro Abolicionista da Grã-Bretanha", "id": "a42", "resumo": ""}, {"en": "The Ghost of Lina Khan Returns", "sub": "Progressive opposition to Chris Mufarrige’s FTC nomination shows the political divide over antitrust enforcement.", "kicker": "REVIEW & OUTLOOK", "secao": "Opinião", "autor": "", "page": 14, "cob": 1.0, "bloco": 18, "pt": "O Fantasma de Lina Khan Retorna", "id": "a43", "resumo": ""}, {"en": "Jimmy Lai Is in Failing Health", "sub": "The Hong Kong political prisoner’s life is at risk after years of harsh treatment. Will President Trump intervene?", "kicker": "", "secao": "Opinião", "autor": "", "page": 14, "cob": 1.0, "bloco": 15, "pt": "Jimmy Lai Está com a Saúde em Declínio", "id": "a44", "resumo": ""}, {"en": "Meet Wes Moore, Traitor to His Past", "sub": "Maryland’s governor benefited from private schools but now denies scholarships to help others do the same.", "kicker": "", "secao": "Opinião", "autor": "", "page": 14, "cob": 1.0, "bloco": 24, "pt": "Conheça Wes Moore, Traidor do Seu Passado", "id": "a45", "resumo": ""}, {"en": "Mamdani’s Amazon Tax Only Hurts the Poor", "sub": "The mayor’s ‘Delivery Protection Act’ will raise costs for working-class New Yorkers while pandering to unions.", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "PaUL STEIDLER", "page": 14, "cob": 1.0, "bloco": 40, "pt": "O Imposto da Amazon de Mamdani Só Prejudica os Pobres", "id": "a46", "resumo": ""}, {"en": "Event Contracts and the Authority to Regulate", "sub": "The CFTC’s oversight of prediction markets aligns with congressional intent and ensures market integrity.", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Yaakov RoTH", "page": 14, "cob": 1.0, "bloco": 34, "pt": "Contratos de Evento e a Autoridade para Regular", "id": "a47", "resumo": ""}, {"en": "Putin Is No American Friend", "sub": "Vladimir Putin’s ambitions threaten Europe and the U.S. Ignoring this reality is a dangerous mistake.", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "SHEILA W. Evans", "page": 14, "cob": 1.0, "bloco": 16, "pt": "Putin Não É Amigo dos EUA", "id": "a48", "resumo": ""}, {"en": "Time for the U.S. to Move In Cuba", "sub": "Ousting President Miguel Diaz-Canel would be a boon to American security.", "kicker": "OPINION", "secao": "Opinião", "autor": "By Daniel J. Samet", "page": 15, "cob": 1.0, "bloco": 18, "pt": "Hora dos EUA Agirem em Cuba", "id": "a49", "resumo": ""}, {"en": "China’s Advantage in the AI Race", "sub": "Chinese companies share technical advances out of necessity, but there are benefits to a culture of collaboration.", "kicker": "OPINION", "secao": "Opinião", "autor": "By Kai-Fu Lee", "page": 15, "cob": 1.0, "bloco": 18, "pt": "A Vantagem da China na Corrida da IA", "id": "a50", "resumo": ""}, {"en": "A Secular Christmas, for the Rest of Us", "sub": "Forbidden for religious reasons to celebrate the holiday growing up, I’m making up for lost time.", "kicker": "OPINION", "secao": "Opinião", "autor": "By Jason L. Riley", "page": 15, "cob": 1.0, "bloco": 31, "pt": "Um Natal Secular, para o Resto de Nós", "id": "a51", "resumo": ""}, {"en": "Musk Sets an Example for the Buffetts", "sub": "Direct deposits into children’s investment accounts may be the future of U.S. philanthropy.", "kicker": "OPINION", "secao": "Opinião", "autor": "By Kristina Rasmussen", "page": 15, "cob": 1.0, "bloco": 25, "pt": "Musk Dá o Exemplo para os Buffetts", "id": "a52", "resumo": ""}, {"en": "“Tommy Cutlets’ Pulls Off Comeback to Stun Chiefs", "sub": "A beloved backup takes a star turn for the New England Patriots and keeps playoff hopes alive", "kicker": "SPORTS", "secao": "Esportes", "autor": "JASON GAY", "page": 16, "cob": 1.0, "bloco": 35, "pt": "‘Tommy Cutlets’ Surpreende Chiefs com Virada", "id": "a53", "resumo": ""}, {"en": "The $14 Million Prank: How NFL Fans Are Sabotaging Their Rivals", "sub": "", "kicker": "", "secao": "Esportes", "autor": "By ANDREW BEATON", "page": 16, "cob": 1.0, "bloco": 63, "pt": "A Pegadinha de US$ 14 Milhões: Como Fãs da NFL Sabotam Seus Rivais", "id": "a54", "resumo": ""}, {"en": "Toys ‘R’ Us Rises From Zombie Retail Ashes", "sub": "Adults are spending more time shopping for their own toys and high-end collectibles. That is breathing fresh life into once moribund retailer Toys “R” Us.", "kicker": "", "secao": "Empresas e mercados", "autor": "By Karte KING", "page": 17, "cob": 1.0, "bloco": 31, "pt": "Toys ‘R’ Us ressurge das cinzas do varejo zumbi", "id": "a55", "resumo": ""}, {"en": "Data-Center Builders Set Sights on Canada", "sub": "Data-center developers in the U.S. are on the run from long lines for power, locals griping about noise and general artificial-intelligence skepticism. A growing number see an escape route north of the border.", "kicker": "", "secao": "Empresas e mercados", "autor": "By WILL PARKER", "page": 17, "cob": 1.0, "bloco": 32, "pt": "Construtoras de data centers miram no Canadá", "id": "a56", "resumo": ""}, {"en": "Ex-Chair Of WEF Sought To Keep Steering It", "sub": "Klaus Schwab, the man who put Davos on the map, officially left the World Economic Forum under fire more than a year ago. But over the past 18 months, the original “Davos man” has lobbied forum officials over his grievances, which continue ahead of the Swiss nonprofit’s January conference in the Alps.", "kicker": "", "secao": "Empresas e mercados", "autor": "By JENNY STRASBURG", "page": 17, "cob": 1.0, "bloco": 14, "pt": "Ex-presidente do WEF buscou continuar comandando o fórum", "id": "a57", "resumo": ""}, {"en": "China Car Sales Surge in Europe", "sub": "Chinese carmakers continued to gain market share in Europe ahead of a European Union cap on hybrid-vehicle imports from the country that came into effect this month.", "kicker": "BUSINESS & FINANCE", "secao": "Empresas e mercados", "autor": "By Joshua Kirby", "page": 18, "cob": 1.0, "bloco": 22, "pt": "Vendas de carros chineses disparam na Europa", "id": "a58", "resumo": ""}, {"en": "Cloud Over Push to Ban Chinese Cars", "sub": "technology, low labor costs, intense internal competition and government subsidies have given its automakers a big pricing advantage.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 18, "cob": 1.0, "bloco": 17, "pt": "Nuvem sobre proposta de banir carros chineses", "id": "a59", "resumo": ""}, {"en": "Moves by Ex-Chair Of WEF", "sub": "from the Journal, Schwab said in a written statement that the WEF hasn’t done enough to restore his and his wife’s reputation given their more than 50 years of contributions.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 18, "cob": 1.0, "bloco": 10, "pt": "Movimentos do ex-presidente do WEF", "id": "a60", "resumo": ""}, {"en": "Shell Agrees to Sell Silicon Ranch Stake", "sub": "Apollo plans to purchase interest in the solar company for $1.46 billion", "kicker": "BUSINESS NEWS", "secao": "Empresas e mercados", "autor": "By KELLY CLOONAN", "page": 19, "cob": 1.0, "bloco": 25, "pt": "Shell concorda em vender participação na Silicon Ranch", "id": "a61", "resumo": ""}, {"en": "Microsoft Resolves An Outage on Xbox", "sub": "", "kicker": "", "secao": "Ciência e tecnologia", "autor": "By KATHERINE HAMILTON", "page": 19, "cob": 1.0, "bloco": 19, "pt": "Microsoft resolve queda no Xbox", "id": "a62", "resumo": ""}, {"en": "Reckitt Benckiser Lowers Guidance", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "By ADAM WHITTAKER", "page": 19, "cob": 1.0, "bloco": 33, "pt": "Reckitt Benckiser reduz projeções", "id": "a63", "resumo": ""}, {"en": "AT&T to Boost Cybersecurity", "sub": "", "kicker": "", "secao": "Ciência e tecnologia", "autor": "By KATHERINE HAMILTON", "page": 19, "cob": 1.0, "bloco": 19, "pt": "AT&T vai reforçar cibersegurança", "id": "a64", "resumo": ""}, {"en": "Bombardier Trims 2026 Delivery, Revenue Forecasts", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "By ADRIANO MARCHESE", "page": 19, "cob": 1.0, "bloco": 49, "pt": "Bombardier reduz previsões de entregas e receita para 2026", "id": "a65", "resumo": ""}, {"en": "Moonshot Launches New AI Model", "sub": "Startup says its coding and agentic ability still delivers top performance", "kicker": "TECHNOLOGY & BUSINESS", "secao": "Empresas e mercados", "autor": "By Tracy Qu", "page": 20, "cob": 1.0, "bloco": 22, "pt": "Moonshot lança novo modelo de IA", "id": "a66", "resumo": ""}, {"en": "Royal Philips Settles Medical Device Risks Case", "sub": "", "kicker": "", "secao": "Ciência e tecnologia", "autor": "By ELIAs SCHISGALL", "page": 20, "cob": 1.0, "bloco": 47, "pt": "Royal Philips encerra caso de riscos em dispositivos médicos", "id": "a67", "resumo": ""}, {"en": "Access Industries to Acquire Roberts’s Versant Media Stake", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "By Connor Hart", "page": 20, "cob": 1.0, "bloco": 38, "pt": "Access Industries vai adquirir participação de Roberts na Versant Media", "id": "a68", "resumo": ""}, {"en": "Safran Signs $570 Million Deal for U.S. Engine-Parts Maker", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "By Josuua Kirsy", "page": 20, "cob": 1.0, "bloco": 58, "pt": "Safran assina acordo de US$ 570 milhões por fabricante de peças de motores nos EUA", "id": "a69", "resumo": ""}, {"en": "Character.ai’s Bankruptcy ‘Tests Limits On Protecting Data Privacy", "sub": "", "kicker": "", "secao": "Ciência e tecnologia", "autor": "By Akiko Matsupa", "page": 20, "cob": 1.0, "bloco": 40, "pt": "Falência da Character.ai 'testa limites na proteção de privacidade de dados'", "id": "a70", "resumo": ""}, {"en": "BP Funds Last Deepwater Horizon Claims", "sub": "Bumper profits help British energy giant cover obligations tied to the 2010 disaster", "kicker": "BUSINESS & FINANCE", "secao": "Empresas e mercados", "autor": "By Ryan DEZEMBER", "page": 21, "cob": 1.0, "bloco": 35, "pt": "BP paga últimas indenizações do Deepwater Horizon", "id": "a71", "resumo": ""}, {"en": "How is AI changing the role of the CEO?", "sub": "", "kicker": "WSJ | LEADERSHIP INSTITUTE", "secao": "Negócios", "autor": "", "page": 21, "cob": 1.0, "bloco": 19, "pt": "Como a IA está mudando o papel do CEO?", "id": "a72", "resumo": ""}, {"en": "U.A.E. Fintech Firm To Offer Trading Of U.K. Equities", "sub": "ABU DHABI—Investing platform Sarwa is set to allow users to trade U.K. equities in early 2027 as the United Arab Emirates-based fintech firm expands its access to financial markets across the globe, according to its chief executive.", "kicker": "MARKETS & FINANCE", "secao": "Empresas e mercados", "autor": "By JOSEPH WILKINS", "page": 22, "cob": 1.0, "bloco": 20, "pt": "Empresa de fintech dos U.A.E. vai oferecer negociação de ações do U.K.", "id": "a73", "resumo": ""}, {"en": "Al Attacks Are Top Fear For 2027", "sub": "Deutsche Bank’s annual survey of institutional investors and other market participants, published last week.", "kicker": "BUSINESS & FINANCE", "secao": "Empresas e mercados", "autor": "", "page": 23, "cob": 1.0, "bloco": 29, "pt": "Ataques de IA são o maior temor para 2027", "id": "a74", "resumo": ""}, {"en": "SAP Eyes AI Startup", "sub": "German software group SAP said it is working toward a deal to acquire Pigment, a platform that uses artificial intelligence to help companies plan their operations.", "kicker": "", "secao": "Empresas e mercados", "autor": "By Joshua Kirby", "page": 23, "cob": 1.0, "bloco": 9, "pt": "SAP mira startup de IA", "id": "a75", "resumo": ""}, {"en": "Oracle Needs OpenAl to Tout Its Funding", "sub": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest Al customer", "kicker": "FINANCIAL ANALYSIS & COMMENTARY", "secao": "Opinião", "autor": "Sebastian Pellejero", "page": 28, "cob": 1.0, "bloco": 22, "pt": "Oracle precisa da OpenAI para alardear seu financiamento", "id": "a76", "resumo": ""}, {"en": "Analysts Expect a 2027 Oil Glut—Not So Fast", "sub": "Financial forecasts have a nasty way of colliding with reality, and nowhere is that more true than in the oil market. Will it happen again next year?", "kicker": "", "secao": "Empresas e mercados", "autor": "Spencer Jakab", "page": 28, "cob": 1.0, "bloco": 19, "pt": "Analistas preveem excesso de petróleo em 2027—não tão rápido", "id": "a77", "resumo": ""}, {"en": "Euro Is Big Loser This Year", "sub": "The euro has dropped nearly 9% so far this year against the dollar, en route to suffer its biggest yearly drop against the greenback in more than a decade.", "kicker": "", "secao": "Empresas e mercados", "autor": "Rebecca Feng", "page": 28, "cob": 1.0, "bloco": 16, "pt": "Euro é o grande perdedor deste ano", "id": "a78", "resumo": ""}];
+const EDICAO = "WSJ|23/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', (it.en || it.pt).slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      if (it.en) { const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en; txt.appendChild(en); }
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(pt);
+      if (it.resumo) { const rz = document.createElement('div'); rz.className = 'resumo'; rz.textContent = it.resumo; txt.appendChild(rz); }
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "23/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
