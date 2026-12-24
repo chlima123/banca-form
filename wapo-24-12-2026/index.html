@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Washington Post — índice da edição 24/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+.resumo{font-size:13px;line-height:1.45;color:#6f6a63;margin-top:3px}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">The Washington Post <a href="https://chlima123.github.io/banca-form/publicacoes/" style="color:#cfc9bf;text-decoration:none;border:1px solid #4a4742;border-radius:2px;padding:5px 8px;margin-left:10px;letter-spacing:.1em">← todas as publicações</a></div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 24/12/2026 · 99 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 99 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  The Washington Post · edição de 24/12/2026 · índice com 99 itens, gerado a partir do PDF da banca
+  (<code>The Washington Post - December 24, 2026.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"en": "A soggy, soggy Christmas", "sub": "", "kicker": "", "secao": "Primeira página", "autor": "", "page": 1, "cob": 1.0, "bloco": 22, "pt": "Um Natal encharcado", "id": "a01", "resumo": ""}, {"en": "Red Cross deal legally thorny, experts warn", "sub": "ANY TRANSFER MAY FACE MAJOR CHALLENGES Constitutional questions and several laws are at play", "kicker": "", "secao": "Primeira página", "autor": "BY JULIAN MARK AND JACOB BOGAGE", "page": 1, "cob": 1.0, "bloco": 43, "pt": "Acordo com a Cruz Vermelha é legalmente espinhoso, alertam especialistas", "id": "a02", "resumo": ""}, {"en": "Traffic stops are turning deadly amid crackdown", "sub": "", "kicker": "", "secao": "Primeira página", "autor": "BY SILVIA FOSTER-FRAU AND AARON STECKELBERG", "page": 1, "cob": 1.0, "bloco": 47, "pt": "Paradas de trânsito estão se tornando mortais em meio a repressão", "id": "a03", "resumo": ""}, {"en": "Biden museum clash becomes a test of values", "sub": "Wilmington transfer would displace homeless, other vulnerable residents", "kicker": "", "secao": "Primeira página", "autor": "BY CLEVE R. WOOTSON JR.", "page": 1, "cob": 1.0, "bloco": 27, "pt": "Conflito no museu de Biden se torna teste de valores", "id": "a04", "resumo": ""}, {"en": "Much of aging millionaire’s inherited fortune vanished", "sub": "For Seabiscuit heir, predators often came disguised as friends", "kicker": "", "secao": "Primeira página", "autor": "BY RICK MAESE", "page": 1, "cob": 1.0, "bloco": 27, "pt": "Grande parte da fortuna herdada por milionário idoso desapareceu", "id": "a05", "resumo": ""}, {"en": "Storm could lash East Coast and snarl holiday traffic", "sub": "It smashed the central U.S. with snow, tornadoes and more", "kicker": "", "secao": "Nacional", "autor": "BY BEN NOLL AND MATTHEW CAPPUCCI", "page": 2, "cob": 1.0, "bloco": 53, "pt": "Tempestade pode atingir Costa Leste e atrapalhar tráfego de feriado", "id": "a06", "resumo": ""}, {"en": "How Rockefeller Center builders gave it its first Christmas tree", "sub": "Before there was Rockefeller Center, there was the Rockefeller Center Christmas tree.", "kicker": "PHOTO ALMANAC", "secao": "Nacional", "autor": "BY AMY B WANG", "page": 2, "cob": 1.0, "bloco": 39, "pt": "Como os construtores do Rockefeller Center deram a ele sua primeira árvore de Natal", "id": "a07", "resumo": ""}, {"en": "The global machine powering Trump’s deportations", "sub": "A joint investigation of third-country removals over six months", "kicker": "The NaTioN", "secao": "Internacional", "autor": "by David Nakamura", "page": 3, "cob": 1.0, "bloco": 48, "pt": "A máquina global que impulsiona as deportações de Trump", "id": "a08", "resumo": ""}, {"en": "Biden presidential center plans run afoul of local library", "sub": "The Wilmington Public Library board said it had 'not agreed to vacate the building or surrender its rights' and asked the Biden Foundation to consider alternative sites.", "kicker": "BIDEN FROM A1", "secao": "Política", "autor": null, "page": 4, "cob": 1.0, "bloco": 42, "pt": "Planos do centro presidencial de Biden entram em conflito com biblioteca local", "id": "a09", "resumo": ""}, {"en": "Any land transfer could face major court and congressional challenges", "sub": "The Constitution vests exclusive power with Congress over the U.S. capital’s development and real estate.", "kicker": "RED CROSS FROM A1", "secao": "Política", "autor": "Erin Cox, Jonathan O’Connell and Isaac Arnsdorf", "page": 5, "cob": 1.0, "bloco": 69, "pt": "Qualquer transferência de terra pode enfrentar grandes desafios judiciais e congressuais", "id": "a10", "resumo": ""}, {"en": "Hunter and taxidermy collector inherited millions. Then, much of it vanished.", "sub": "SEABIScuIT FROM A1", "kicker": "", "secao": "Notícias", "autor": "", "page": 8, "cob": 1.0, "bloco": 62, "pt": "Caçador e colecionador de taxidermia herdou milhões. Depois, grande parte sumiu.", "id": "a11", "resumo": ""}, {"en": "Howard arrived for his arbitration testimony in a wheelchair in February 2025. By then, the story of his money had become a story told mostly by others, Howard was at the center of it all, but he could no longer reliably narrate what had happened to him.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 1.0, "bloco": 29, "pt": "Howard chegou para seu depoimento em arbitragem em uma cadeira de rodas em fevereiro de 2025.", "id": "a12", "resumo": ""}, {"en": "Melissa Armstrong makes a living walking into other people’s messes.", "sub": "She’s a probate investigator for Riverside County Superior Court, a job that regularly put her in the middle of families fighting over aging relatives, money and control.", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 1.0, "bloco": 28, "pt": "Melissa Armstrong ganha a vida entrando na bagunça dos outros.", "id": "a13", "resumo": ""}, {"en": "Howard’s case appeared in her case log in August 2021. What she encountered, and later recounted in detail in a sworn deposition, was a wealthy man surrounded by people who claimed to be protecting him — often from one another.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 1.0, "bloco": 27, "pt": "O caso de Howard apareceu em seu registro em agosto de 2021.", "id": "a14", "resumo": ""}, {"en": "The Duerrs, meanwhile, believed Howard was being manipulated from the other direction, so they petitioned Riverside County Superior Court to place Howard under a conservatorship.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 0.95, "bloco": 33, "pt": "Os Duerrs, entretanto, acreditavam que Howard estava sendo manipulado.", "id": "a15", "resumo": ""}, {"en": "Armstrong was not there to decide who was telling the truth. Her assignment was narrower: determine whether Howard could still manage his own affairs and whether a conservatorship was the least restrictive way to protect him.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 0.94, "bloco": 35, "pt": "Armstrong não estava lá para decidir quem dizia a verdade.", "id": "a16", "resumo": ""}, {"en": "Armstrong recommended the court appoint someone impartial to represent Howard’s interests. Everyone around him, she believed, had something to gain.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 0.89, "bloco": 33, "pt": "Armstrong recomendou que o tribunal nomeasse alguém imparcial.", "id": "a17", "resumo": ""}, {"en": "Three months later, the probate court enlisted Cynthia Finerty, a professional fiduciary, as temporary conservator of Howard’s estate.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 1.0, "bloco": 31, "pt": "Três meses depois, o tribunal de inventários nomeou Cynthia Finerty.", "id": "a18", "resumo": ""}, {"en": "The arbitrator’s final ruling, issued in February 2026, was sweeping. He found financial elder abuse, fraud and fraudulent concealment, breach of fiduciary duty, conversion and other violations.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 0.96, "bloco": 32, "pt": "A decisão final do árbitro, emitida em fevereiro de 2026, foi abrangente. Ele encontrou abuso financeiro de idosos, fraude, ocultação fraudulenta, violação de dever fiduciário, conversão e outras violações.", "id": "a19", "resumo": ""}, {"en": "Howard died on April 26, 2026, a little more than 10 weeks after the arbitration award.", "sub": "", "kicker": "", "secao": "Obituário", "autor": "", "page": 9, "cob": 1.0, "bloco": 29, "pt": "Howard morreu em 26 de abril de 2026, pouco mais de 10 semanas após o laudo arbitral.", "id": "a20", "resumo": ""}, {"en": "The fight over his money continued without him. The Duerrs moved to vacate the award, while Howard’s representatives sought to recover money for the estate.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 0.96, "bloco": 33, "pt": "A disputa por seu dinheiro continuou sem ele. Os Duerrs moveram ação para anular o laudo, enquanto os representantes de Howard buscaram recuperar dinheiro para o espólio.", "id": "a21", "resumo": ""}, {"en": "On Nov. 19, FBI agents arrested the father and son at their respective homes in Los Angeles. Both pleaded not guilty that day and were ordered released on $15,000 bonds. A jury trial is scheduled for January.", "sub": "", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 0.94, "bloco": 34, "pt": "Em 19 de novembro, agentes do FBI prenderam o pai e o filho em suas respectivas casas em Los Angeles. Ambos se declararam inocentes no mesmo dia e foram liberados sob fiança de US$ 15 mil. Um júri está marcado para janeiro.", "id": "a22", "resumo": ""}, {"en": "Howard, meanwhile, had left behind a plan for the part of his life he could still explain.", "sub": "A few miles from his Palm Springs home, along Highway 111 in Rancho Mirage, crews have begun grading the land for the Global Wildlife Discovery Museum, which could be completed in 2028.", "kicker": "", "secao": "Legal", "autor": "", "page": 9, "cob": 1.0, "bloco": 28, "pt": "Howard, entretanto, deixou um plano para a parte de sua vida que ainda podia explicar.", "id": "a23", "resumo": ""}, {"en": "Most of the time, officers were driving unmarked cars", "sub": "U.S. Immigration and Customs Enforcement and border officers shot at people in at least 29 enforcement operations.", "kicker": "ICE FROM A1", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 46, "pt": "Na maioria das vezes, os agentes dirigiam carros sem identificação", "id": "a24", "resumo": ""}, {"en": "Shooting incidents in which a person was:", "sub": "A Washington Post analysis found that 26 of the shootings, or nearly 90 percent, transpired after officers confronted someone in a vehicle. In several cases they used tactics that policing experts described as unorthodox and highly dangerous.", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 19, "pt": "Incidentes de tiroteio em que uma pessoa foi:", "id": "a25", "resumo": ""}, {"en": "Federal immigration officers have conducted traffic stops in previous years, but under the Trump administration, ICE officers are now regularly pulling over suspected undocumented immigrants or people they accuse of interfering in immigration enforcement operations.", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 58, "pt": "Agentes de imigração federal fizeram paradas de trânsito em anos anteriores, mas, sob o governo Trump, os agentes da ICE agora param regularmente imigrantes indocumentados suspeitos ou pessoas acusadas de interferir em operações de imigração.", "id": "a26", "resumo": ""}, {"en": "The Post analysis reviewed government statements, court filings, and witness and surveillance videos. It focused only on shootings that resulted from immigration enforcement operations, and did not include officers who were off duty.", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 61, "pt": "A análise do Post revisou declarações do governo, documentos judiciais e vídeos de testemunhas e vigilância. Focou apenas em tiroteios resultantes de operações de imigração, excluindo agentes fora de serviço.", "id": "a27", "resumo": ""}, {"en": "DHS’s use-of-force policy largely prohibits officers from firing into moving vehicles, unless a suspect poses an imminent threat to the officer or the public.", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 0.95, "bloco": 64, "pt": "A política de uso de força do DHS proíbe em grande parte que agentes atirem em veículos em movimento, a menos que o suspeito represente uma ameaça iminente ao agente ou ao público.", "id": "a28", "resumo": ""}, {"en": "The Justice Department has taken few visible steps to investigate the shootings involving DHS personnel.", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 0.93, "bloco": 51, "pt": "O Departamento de Justiça deu poucos passos visíveis para investigar os tiroteios envolvendo pessoal do DHS.", "id": "a29", "resumo": ""}, {"en": "ICE announced Tuesday that the officer alleged to be involved in a fatal vehicle stop shooting in Maine had been fired, but it said he was terminated over his 'improper use of an official database.'", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 0.92, "bloco": 29, "pt": "A ICE anunciou na terça-feira que o agente acusado de envolvimento em um tiroteio fatal durante parada de veículo no Maine foi demitido, mas alegou que a demissão foi por 'uso indevido de banco de dados oficial.'", "id": "a30", "resumo": ""}, {"en": "Lawyers for several of those shot by ICE or border officers have filed civil lawsuits alleging that the shootings violated the department’s own policies.", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 36, "pt": "Advogados de várias vítimas de tiros da ICE ou da fronteira entraram com ações civis alegando que os tiroteios violaram as políticas do departamento.", "id": "a31", "resumo": ""}, {"en": "Pulling drivers over for moving violations is regarded as one of the riskiest parts of a law enforcement officer’s job because they do not know whether a driver is armed, and tensions can escalate quickly.", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 35, "pt": "Parar motoristas por infrações de trânsito é considerado uma das partes mais arriscadas do trabalho de um agente da lei, pois não sabem se o motorista está armado e as tensões podem escalar rapidamente.", "id": "a32", "resumo": ""}, {"en": "Officers should look for safe places to pull people over and", "sub": "", "kicker": "", "secao": "Notícias", "autor": "", "page": 10, "cob": 1.0, "bloco": 30, "pt": "Os agentes devem buscar locais seguros para parar pessoas e", "id": "a33", "resumo": ""}, {"en": "Policing best practices during routine traffic stops", "sub": "Immigration enforcement shootings", "kicker": "ICE FROM A10", "secao": "Nacional", "autor": "", "page": 11, "cob": 1.0, "bloco": 52, "pt": "Melhores práticas policiais durante paradas de trânsito rotineiras", "id": "a34", "resumo": ""}, {"en": "Potential risk of shooting at vehicles", "sub": "", "kicker": "", "secao": "Nacional", "autor": "", "page": 11, "cob": 1.0, "bloco": 15, "pt": "Risco potencial de atirar em veículos", "id": "a35", "resumo": ""}, {"en": "Officers speak out", "sub": "Major U.S. cities began to ban officers from shooting at moving vehicles under most circumstances more than 50 years ago, after New York City police officers shot and killed an 11-year-old boy who had stolen a car with two teens. The shooting sparked citywide protests and debate over the high number of officer-involved shootings, many of which involved traffic stops.", "kicker": "", "secao": "Nacional", "autor": "", "page": 11, "cob": 1.0, "bloco": 18, "pt": "Agentes se manifestam", "id": "a36", "resumo": ""}, {"en": "Governments warn of an intensifying Russian threat", "sub": "Russia has sought to avoid attacks on a scale that would trigger military escalation, Stelzenmüller said.", "kicker": "THE WORLD", "secao": "Internacional", "autor": "BY GREG MILLER", "page": 12, "cob": 1.0, "bloco": 29, "pt": "Governos alertam para ameaça russa crescente", "id": "a37", "resumo": ""}, {"en": "Russian drones, missiles hit Ukraine in hours before holiday ceasefire", "sub": "The day before Christmas Eve, the central streets of Kyiv stood empty and eerie, as more than a dozen air raid alerts, some lasting as long as five hours, sent people into shelters.", "kicker": "", "secao": "Internacional", "autor": "BY ANASTACIA GALOUCHKA AND MARY ILYUSHINA", "page": 12, "cob": 1.0, "bloco": 37, "pt": "Drones e mísseis russos atingem Ucrânia horas antes de cessar-fogo natalino", "id": "a38", "resumo": ""}, {"en": "Christmas tree set on fire amid protests", "sub": "Beirut’s main Christmas tree was set ablaze Wednesday amid an escalation in Hezbollah’s street action against the government.", "kicker": "LEBANON", "secao": "Internacional", "autor": "", "page": 12, "cob": 1.0, "bloco": 19, "pt": "Árvore de Natal incendiada em meio a protestos", "id": "a39", "resumo": ""}, {"en": "Student movement names premier choice", "sub": "Serbia’s student-led movement nominated Dejan Soskic, a former central bank governor, for prime minister Wednesday, two months after its election victory and as the Balkan country grapples with the aftermath of huge blasts at an explosives factory outside Belgrade.", "kicker": "SERBIA", "secao": "Internacional", "autor": "", "page": 12, "cob": 1.0, "bloco": 22, "pt": "Movimento estudantil indica nome para premiê", "id": "a40", "resumo": ""}, {"en": "Greenland leader braced for U.S. seizure attempt", "sub": "‘Macabre’ discussions were held in the face of Trump’s push for territory", "kicker": "", "secao": "Internacional", "autor": "BY ELLEN FRANCIS", "page": 13, "cob": 1.0, "bloco": 18, "pt": "Líder da Groenlândia se prepara para tentativa de aquisição dos EUA", "id": "a41", "resumo": ""}, {"en": "China reports first confirmed cases of MERS virus in more than a decade", "sub": "One of the three patients, a woman over 70, died of the respiratory disease", "kicker": "", "secao": "Ciência e tecnologia", "autor": "BY JOSHUA YANG AND LENA H. SUN", "page": 13, "cob": 1.0, "bloco": 36, "pt": "China reporta primeiros casos confirmados de vírus MERS em mais de uma década", "id": "a42", "resumo": ""}, {"en": "Happy holidays! It’s the priciest season of all time.", "sub": "See how much costs for holiday food, gifts and travel have risen", "kicker": "ECONOMY & BUSINESS", "secao": "Empresas e mercados", "autor": "BY RACHEL LERMAN", "page": 14, "cob": 1.0, "bloco": 41, "pt": "Feliz Natal! É a temporada mais cara de todos os tempos.", "id": "a43", "resumo": ""}, {"en": "Stocks rise in last full day of trading for holiday-shortened week", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "BY STAN CHOE Associated Press", "page": 14, "cob": 1.0, "bloco": 35, "pt": "Ações sobem no último dia completo de negociação antes do feriado", "id": "a44", "resumo": ""}, {"en": "Key inflation gauge hits three-year high", "sub": "An inflation measure watched closely by the Federal Reserve climbed to its highest level in three years in November, according to government data released Wednesday, a setback for the central bank’s push to bring prices down.", "kicker": "CONSUMER PRICES", "secao": "Empresas e mercados", "autor": "", "page": 14, "cob": 1.0, "bloco": 21, "pt": "Indicador-chave de inflação atinge maior nível em três anos", "id": "a45", "resumo": ""}, {"en": "Trump-linked firm loses UAE investors", "sub": "The United Arab Emirates said Wednesday that investors tied to the country’s ruling family are pulling their investment in the Trump family’s crypto firm, World Liberty Financial, as Democrats prepare to investigate the president’s finances.", "kicker": "CRYPTOCURRENCY", "secao": "Empresas e mercados", "autor": "", "page": 14, "cob": 1.0, "bloco": 20, "pt": "Empresa ligada a Trump perde investidores dos Emirados Árabes", "id": "a46", "resumo": ""}, {"en": "Tesla starts delivering Cybercab to customers", "sub": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said Wednesday, advancing its self-driving ambitions despite an ongoing investigation into the vehicle’s compliance with federal safety standards.", "kicker": "TRANSPORTATION", "secao": "Empresas e mercados", "autor": "", "page": 14, "cob": 1.0, "bloco": 24, "pt": "Tesla começa a entregar Cybercab aos clientes", "id": "a47", "resumo": ""}, {"en": "A holiday gift: Christmas tree prices have resisted inflation", "sub": "The economics of the trees start long before they’re harvested", "kicker": "", "secao": "Empresas e mercados", "autor": "BY JULIE Z. WEIL", "page": 15, "cob": 1.0, "bloco": 59, "pt": "Presente de Natal: preços de árvores resistiram à inflação", "id": "a48", "resumo": ""}, {"en": "Elon Musk’s SpaceX catches Starship rocket and booster for the first time", "sub": "‘Humanity now has a fully reusable rocket,’ the company said", "kicker": "", "secao": "Ciência e tecnologia", "autor": "BY FAIZ SIDDIQUI", "page": 15, "cob": 1.0, "bloco": 73, "pt": "SpaceX de Elon Musk captura foguete Starship e booster pela primeira vez", "id": "a49", "resumo": ""}, {"en": "The eight Democrats with a real shot at the 2028 nomination", "sub": "", "kicker": "THURSDAY OPINION", "secao": "Opinião", "autor": "HENRY OLSEN", "page": 17, "cob": 1.0, "bloco": 25, "pt": "Os oito democratas com chances reais na nomeação de 2028", "id": "a50", "resumo": ""}, {"en": "How South Carolina is solving its hospital shortage", "sub": "", "kicker": "", "secao": "Opinião", "autor": "BY ORAN P. SMITH AND ISABELLA MEISTEN", "page": 17, "cob": 1.0, "bloco": 22, "pt": "Como a Carolina do Sul está resolvendo a escassez de hospitais", "id": "a51", "resumo": ""}, {"en": "The lesson I’ll never forget from my Christmas on a Navy destroyer", "sub": "", "kicker": "", "secao": "Opinião", "autor": "THEODORE R. JOHNSON", "page": 17, "cob": 1.0, "bloco": 34, "pt": "A lição que nunca esquecerei do meu Natal em um destróier da Marinha", "id": "a52", "resumo": ""}, {"en": "How to lose the AI race to China", "sub": "Lawmakers are preoccupied with holding back Beijing while trying to undermine data centers needed to maintain the U.S. lead.", "kicker": "EDITORIALS", "secao": "Opinião", "autor": "", "page": 18, "cob": 1.0, "bloco": 10, "pt": "Como perder a corrida da IA para a China", "id": "a53", "resumo": ""}, {"en": "DoorDash wants to deliver more competition", "sub": "Opposition to the Instacart merger reflects a cramped understanding of competition.", "kicker": "", "secao": "Opinião", "autor": "", "page": 18, "cob": 1.0, "bloco": 25, "pt": "DoorDash quer entregar mais competição", "id": "a54", "resumo": ""}, {"en": "What it takes to protect SNAP", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Romina Boccia", "page": 18, "cob": 1.0, "bloco": 13, "pt": "O que é preciso para proteger o SNAP", "id": "a55", "resumo": ""}, {"en": "Learning the language of mathematics", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Joan Reinthaler", "page": 18, "cob": 1.0, "bloco": 22, "pt": "Aprendendo a linguagem da matemática", "id": "a56", "resumo": ""}, {"en": "A little less holiday chaos, please", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Diane B. Norton", "page": 18, "cob": 1.0, "bloco": 20, "pt": "Um pouco menos de caos nas festas, por favor", "id": "a57", "resumo": ""}, {"en": "Never mind Vance, globalism is doing just fine", "sub": "Democrats’ chance to honor the flag", "kicker": "OPINION", "secao": "Opinião", "autor": "SCOTT LINCICOME", "page": 19, "cob": 1.0, "bloco": 28, "pt": "Não se preocupe com Vance, o globalismo está indo muito bem", "id": "a58", "resumo": ""}, {"en": "Trump sullied the flag", "sub": "Democrats have an opportunity to pluck up the dropped flag. It has been soiled by the president, but for decades it has made many progressives uncomfortable.", "kicker": "OPINION", "secao": "Opinião", "autor": "GEORGE F. WILL", "page": 19, "cob": 1.0, "bloco": 14, "pt": "Trump manchou a bandeira", "id": "a59", "resumo": ""}, {"en": "Americans of faith just got handed a lump of coal", "sub": "A California judge has moved to placate a handful of federal employees by limiting the religious expression of a sitting Cabinet secretary.", "kicker": "", "secao": "Opinião", "autor": "CHAD MIZELLE", "page": 19, "cob": 1.0, "bloco": 23, "pt": "Americanos de fé receberam um pedaço de carvão", "id": "a60", "resumo": ""}, {"en": "The moral seriousness of Red Cross headquarters", "sub": "With his purchase idea, Trump doesn’t understand the relevance of the semipublic building", "kicker": "CRITIC’S NOTEBOOK", "secao": "Estilo", "autor": "BY PHILIP KENNICOTT", "page": 21, "cob": 1.0, "bloco": 23, "pt": "A seriedade moral da sede da Cruz Vermelha", "id": "a61", "resumo": ""}, {"en": "Eastwood’s influence extended beyond the silver screen", "sub": "", "kicker": "APPRECIATION", "secao": "Estilo", "autor": "BY GENE PARK", "page": 21, "cob": 1.0, "bloco": 30, "pt": "A influência de Eastwood vai além da tela de cinema", "id": "a62", "resumo": ""}, {"en": "The works of cinema’s coolest tough guy", "sub": "", "kicker": "", "secao": "Estilo", "autor": "BY DHRUTI SHAH", "page": 21, "cob": 1.0, "bloco": 27, "pt": "As obras do durão mais descolado do cinema", "id": "a63", "resumo": ""}, {"en": "Film legend Eastwood grew old alongside the idea of himself, his archetype", "sub": "But as director, Eastwood turned his gaze toward the yearning of Meryl Streep’s war bride Francesca, who aches for the freedom by which Eastwood’s men move through the world.", "kicker": "APPRECIATION", "secao": "Movies", "autor": "", "page": 22, "cob": 1.0, "bloco": 49, "pt": "Lenda do cinema, Eastwood envelheceu junto com a ideia de si mesmo, seu arquétipo", "id": "a64", "resumo": ""}, {"en": "Post critics and reporters had words of endearment for Eastwood’s movies", "sub": "", "kicker": "MOVIES", "secao": "Movies", "autor": "", "page": 22, "cob": 1.0, "bloco": 37, "pt": "Críticos e repórteres do Post tinham palavras de carinho para os filmes de Eastwood", "id": "a65", "resumo": ""}, {"en": "‘Mystic River,’ 2003", "sub": "Hornaday wrote in 2003 that Eastwood’s portrayals are a study of American masculinity. In crime drama “Mystic River,” which he directed and co-produced, loyalty, guilt and shame play out against a culture of violence and emotional repression.", "kicker": "", "secao": "Movies", "autor": "", "page": 22, "cob": 1.0, "bloco": 20, "pt": "‘Mystic River,’ 2003", "id": "a66", "resumo": ""}, {"en": "‘Million Dollar Baby,’ 2004", "sub": "Eastwood directs and plays the role of Frankie Dunn who teaches young boxer Maggie Fitzgerald (Hilary Swank) in this film that The Post described as a “one-two punch to the emotions” in 2005. The film also won Oscars for best picture and best director.", "kicker": "", "secao": "Movies", "autor": "", "page": 22, "cob": 1.0, "bloco": 27, "pt": "‘Million Dollar Baby,’ 2004", "id": "a67", "resumo": ""}, {"en": "‘Flags of Our Fathers’ and ‘Letters from Iwo Jima,’ 2006", "sub": "Eastwood directed these two companion films that focused on the 1945 Battle of Iwo Jima and were released back-to-back. In 2006, Stephen Hunter described “Flags of Our Fathers,” which deconstructs the aftermath of an American flag-raising on Mount Suribachi, as a heartbreaking and sobering film that “stands with the best movies of this young century” and the one that preceded it.", "kicker": "", "secao": "Movies", "autor": "", "page": 22, "cob": 0.89, "bloco": 23, "pt": "‘Flags of Our Fathers’ e ‘Letters from Iwo Jima,’ 2006", "id": "a68", "resumo": ""}, {"en": "‘Gran Torino,’ 2008", "sub": "In 2008, Eastwood took on the role of a Korean War veteran in working-class Detroit. Hornaday described his turn in the film as a “lacerating and hilarious valedictory of a career as America’s most lovable vigilante.”", "kicker": "", "secao": "Movies", "autor": "", "page": 22, "cob": 1.0, "bloco": 19, "pt": "‘Gran Torino,’ 2008", "id": "a69", "resumo": ""}, {"en": "How the president’s Red Cross deal conflicts with the history of the building", "sub": "Kennedy Center, which is also a living memorial. Like the Kennedy Center, he suggests that the Red Cross building is severely dilapidated and “is very expensive for the GSA to operate, especially since there is ZERO rental income produced.”", "kicker": "CRITIC’S NOTEBOOK FROM B1", "secao": "Opinião", "autor": "", "page": 23, "cob": 1.0, "bloco": 62, "pt": "Como o acordo da Cruz Vermelha do presidente conflita com a história do prédio", "id": "a70", "resumo": ""}, {"en": "Family dysfunction was at heart of Carolyn Hax’s most-read columns of 2026", "sub": "There will always be messy wedding planners, disappointing spouses and shameless neighbors. And every year, advice columnist Carolyn Hax answers her fair share of letters about these issues and more.", "kicker": "", "secao": "Opinião", "autor": "Carolyn Hax", "page": 23, "cob": 1.0, "bloco": 33, "pt": "Disfunção familiar foi o tema das colunas mais lidas de Carolyn Hax em 2026", "id": "a71", "resumo": ""}, {"en": "Director: Film about McCartney’s Wings era was therapeutic for ex-Beatle", "sub": "There may be no artist more written about than Paul McCartney, but a recent documentary covers just his post-Beatles decade, shedding new light on one of the most famous people on the planet.", "kicker": "", "secao": "Vida e artes", "autor": "BY BROOKE LEFFERTS", "page": 23, "cob": 1.0, "bloco": 72, "pt": "Diretor: Filme sobre a era Wings de McCartney foi terapêutico para o ex-Beatle", "id": "a72", "resumo": ""}, {"en": "Turning the corner", "sub": "Washington is thriving on the road and slumping at home. The next stretch could define its season.", "kicker": "", "secao": "Esportes", "autor": "by Danielle Allentuck", "page": 27, "cob": 1.0, "bloco": 18, "pt": "Virando a esquina", "id": "a73", "resumo": ""}, {"en": "NBA’s Christmas buffet will be a bona fide feast", "sub": "Confluence of best teams, players will provide fans a tasty holiday treat", "kicker": "", "secao": "Esportes", "autor": "by tim Reynolds Associated Press", "page": 27, "cob": 1.0, "bloco": 25, "pt": "Buffet de Natal da NBA será um verdadeiro banquete", "id": "a74", "resumo": ""}, {"en": "With Davis on the shelf, Wizards take a tumble", "sub": "", "kicker": "", "secao": "Esportes", "autor": "ian Nicholas Quillen Associated Press", "page": 27, "cob": 1.0, "bloco": 14, "pt": "Com Davis fora, Wizards tropeçam", "id": "a75", "resumo": ""}, {"en": "Hoyas’ pain continues against No. 21 U-Conn.", "sub": "Loss is 14th straight against Big East rival", "kicker": "SPOTLIGHT: MEN’S COLLEGE BASKETBALL", "secao": "Esportes", "autor": "Jim Fuller", "page": 28, "cob": 1.0, "bloco": 34, "pt": "Dor dos Hoyas continua contra o No. 21 U-Conn.", "id": "a76", "resumo": ""}, {"en": "A legend claims another crown", "sub": "cristiano ronaldo, who scored his 992nd career goal, hoists the trophy after Al Nassr defeated Al Ahli, 3-1, in the Saudi Super cup final.", "kicker": "", "secao": "Esportes", "autor": "", "page": 28, "cob": 1.0, "bloco": 27, "pt": "Uma lenda conquista mais uma coroa", "id": "a77", "resumo": ""}, {"en": "Indiana star Becker declares for NFL draft", "sub": "All-American wide receiver Charlie Becker became a household name at Indiana during his final 14 months on the football field.", "kicker": "COLLEGES", "secao": "Esportes", "autor": "", "page": 28, "cob": 1.0, "bloco": 23, "pt": "Estrela de Indiana Becker se declara para o draft da NFL", "id": "a78", "resumo": ""}, {"en": "Taurasi is a first-time Hall of Fame candidate", "sub": "Diana Taurasi, one of the most decorated players in basketball history, heads the group of first-time candidates for induction into the Naismith Basketball Hall of Fame as part of the Class of 2027.", "kicker": "BASKETBALL", "secao": "Esportes", "autor": "", "page": 28, "cob": 1.0, "bloco": 15, "pt": "Taurasi é candidata ao Hall da Fama pela primeira vez", "id": "a79", "resumo": ""}, {"en": "Outfielder Kjerstad heads west to Dodgers", "sub": "Heston Kjerstad is getting his change in scenery. The former Orioles outfielder signed a minor league deal with the Los Angeles Dodgers, a source with direct knowledge confirmed to the Baltimore Sun.", "kicker": "BASEBALL", "secao": "Esportes", "autor": "", "page": 28, "cob": 1.0, "bloco": 20, "pt": "Campista Kjerstad segue para o oeste com os Dodgers", "id": "a80", "resumo": ""}, {"en": "Nashville adds Jones, ships out Corcoran", "sub": "Nashville SC traded for forward Malachi Jones from New York City FC in exchange for up to $800,000 in general allocation money.", "kicker": "SOCCER", "secao": "Esportes", "autor": "", "page": 28, "cob": 1.0, "bloco": 22, "pt": "Nashville adiciona Jones e despacha Corcoran", "id": "a81", "resumo": ""}, {"en": "Kelly is out four years for doping, trafficking", "sub": "Australian tennis player Dayne Kelly was banned for four years for using and trafficking doping substances, with a further two years deferred because he cooperated with a separate ongoing case.", "kicker": "TENNIS", "secao": "Esportes", "autor": "", "page": 28, "cob": 1.0, "bloco": 24, "pt": "Kelly é suspenso por quatro anos por doping e tráfico", "id": "a82", "resumo": ""}, {"en": "Poirier reveals he has severe brain damage", "sub": "Seventeen months after retiring from mixed martial arts, former UFC interim lightweight champion Dustin Poirier revealed that he is dealing with permanent brain damage.", "kicker": "MIXED MARTIAL ARTS", "secao": "Vida e artes", "autor": "", "page": 28, "cob": 1.0, "bloco": 21, "pt": "Poirier revela que tem dano cerebral severo", "id": "a83", "resumo": ""}, {"en": "Barkley’s injury-riddled season comes to an end on IR", "sub": "Philadelphia placed running back Saquon Barkley, quarterback Joe Milton and defensive tackle Byron Young on injured reserve on Wednesday.", "kicker": "NOTES", "secao": "Professional football", "autor": "ASSOCIATED PRESS", "page": 29, "cob": 1.0, "bloco": 38, "pt": "Temporada cheia de lesões de Barkley termina no IR", "id": "a84", "resumo": ""}, {"en": "Ravens’ season is worst since their first", "sub": "When the Ravens moved to Baltimore to start the 1996 season, they had an excuse for losing.", "kicker": "PERSPECTIVE", "secao": "Professional football", "autor": "BY MIKE PRESTON", "page": 29, "cob": 1.0, "bloco": 24, "pt": "Temporada dos Ravens é a pior desde a primeira", "id": "a85", "resumo": ""}, {"en": "Division races lack drama across NFL", "sub": "The defending champion Seattle Seahawks were dealt a schedule quirk the NFL hadn’t assigned to a team in more than 40 years.", "kicker": "INSIDE THE NUMBERS", "secao": "Professional football", "autor": "", "page": 29, "cob": 1.0, "bloco": 36, "pt": "Disputas de divisão faltam drama na NFL", "id": "a86", "resumo": ""}, {"en": "NBA’s five-game holiday lineup is a smorgasbord for fans", "sub": "Lots of viewers", "kicker": "NBA FROM B7", "secao": "Esportes", "autor": "Janie McCauley in San Francisco and Tim Willert in Oklahoma City", "page": 30, "cob": 1.0, "bloco": 31, "pt": "Programação de cinco jogos da NBA é um banquete para os fãs", "id": "a87", "resumo": ""}, {"en": "Capitals seem ready to turn the corner", "sub": "", "kicker": "CAPITALS FROM B7", "secao": "Esportes", "autor": "", "page": 30, "cob": 1.0, "bloco": 21, "pt": "Capitals parecem prontos para virar a esquina", "id": "a88", "resumo": ""}, {"en": "Elee’s exit highlights Terps’ overhaul", "sub": "Maryland’s star freshman leads slew of transfers amid roster upheaval", "kicker": "", "secao": "Esportes", "autor": "Michael Howes, Baltimore Sun", "page": 30, "cob": 1.0, "bloco": 38, "pt": "Saída de Elee destaca reformulação dos Terps", "id": "a89", "resumo": ""}, {"en": "Medders, Falcons speed by Roadrunners in Fort Worth", "sub": "AIR FORCE 31, UTSA 7", "kicker": "BOWL ROUNDUP", "secao": "Esportes", "autor": "ASSOCIATED PRESS", "page": 31, "cob": 1.0, "bloco": 23, "pt": "Medders, Falcons passam rápido pelos Roadrunners em Fort Worth", "id": "a90", "resumo": ""}, {"en": "Eastwood was a beloved actor and director, but his first love was always golf", "sub": "", "kicker": "", "secao": "Vida e artes", "autor": "BY DOUG FERGUSON Associated Press", "page": 31, "cob": 1.0, "bloco": 63, "pt": "Eastwood era um ator e diretor amado, mas seu primeiro amor sempre foi o golfe", "id": "a91", "resumo": ""}, {"en": "English Premier League", "sub": "", "kicker": "SOCCER", "secao": "Esportes", "autor": "", "page": 32, "cob": 1.0, "bloco": 22, "pt": "English Premier League", "id": "a92", "resumo": ""}, {"en": "No. 11 Connecticut 99, Villanova 79", "sub": "", "kicker": "NCAA women", "secao": "Esportes", "autor": "", "page": 32, "cob": 1.0, "bloco": 26, "pt": "No. 11 Connecticut 99, Villanova 79", "id": "a93", "resumo": ""}, {"en": "Policing complaints balloon in the District", "sub": "ALLEGATIONS OF MISCONDUCT UP 45% High-water mark partially driven by federal surge", "kicker": "", "secao": "Metro", "autor": "BY BEN CONARCK", "page": 33, "cob": 1.0, "bloco": 28, "pt": "Reclamações policiais disparam no District", "id": "a94", "resumo": ""}, {"en": "Christmas lights and boundary stones: A guide to North Portal Estates", "sub": "Northern tip of the District is a diverse community along the Maryland border adjacent to Silver Spring", "kicker": "THE NEIGHBORHOOD BEAT", "secao": "Metro", "autor": "BY AUSTIN GRAFF", "page": 33, "cob": 1.0, "bloco": 38, "pt": "Luzes de Natal e marcos de fronteira: Um guia para North Portal Estates", "id": "a95", "resumo": ""}, {"en": "Are you hoping for a white Christmas? Dream on.", "sub": "", "kicker": "", "secao": "Metro", "autor": "BY BEN NOLL", "page": 33, "cob": 1.0, "bloco": 27, "pt": "Está esperando um Natal branco? Esqueça.", "id": "a96", "resumo": ""}, {"en": "Frontier suit could alter DCA flight paths", "sub": "", "kicker": "", "secao": "Metro", "autor": "BY LIAM SCOTT", "page": 33, "cob": 1.0, "bloco": 13, "pt": "Processo da Frontier pode alterar rotas de voo no DCA", "id": "a97", "resumo": ""}, {"en": "Bard of Albany chronicled his hometown in eight lyrical novels", "sub": "", "kicker": "", "secao": "Obituário", "autor": "", "page": 34, "cob": 1.0, "bloco": 21, "pt": "Bardo de Albany retratou sua cidade natal em oito romances líricos", "id": "a98", "resumo": ""}, {"en": "In North Portal Estates, a rich history of inclusivity lives at the District’s edge", "sub": "NEIGHBORHOOD BEAT FROM B13", "kicker": "THE NEIGHBORHOOD BEAT", "secao": "Local", "autor": null, "page": 40, "cob": 1.0, "bloco": 22, "pt": "Em North Portal Estates, uma rica história de inclusividade vive no limite do District", "id": "a99", "resumo": ""}];
+const EDICAO = "WaPo|24/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', (it.en || it.pt).slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      if (it.en) { const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en; txt.appendChild(en); }
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(pt);
+      if (it.resumo) { const rz = document.createElement('div'); rz.className = 'resumo'; rz.textContent = it.resumo; txt.appendChild(rz); }
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "24/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
