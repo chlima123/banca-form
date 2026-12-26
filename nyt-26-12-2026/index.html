@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The New York Times — índice da edição 26/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+.resumo{font-size:13px;line-height:1.45;color:#6f6a63;margin-top:3px}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">The New York Times <a href="https://chlima123.github.io/banca-form/publicacoes/" style="color:#cfc9bf;text-decoration:none;border:1px solid #4a4742;border-radius:2px;padding:5px 8px;margin-left:10px;letter-spacing:.1em">← todas as publicações</a></div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 26/12/2026 · 61 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 61 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  The New York Times · edição de 26/12/2026 · índice com 61 itens, gerado a partir do PDF da banca
+  (<code>NYT 2612.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"en": "Soaring Costs Over Care Set Behind Scenes", "sub": "Arbitrators Ignore Rules on Medical Billing", "kicker": null, "secao": "Ciência e tecnologia", "autor": "Sarah Kliff, Margot Sanger-Katz and Alicia Parlapiano", "page": 1, "cob": 1.0, "bloco": 41, "pt": "Custos Disparados na Saúde Ocultos nos Bastidores", "id": "a01", "resumo": ""}, {"en": "Switched at Birth, and Forging An Uneasy Partnership", "sub": "", "kicker": "", "secao": "Facts of interest", "autor": "", "page": 3, "cob": 1.0, "bloco": 20, "pt": "Trocados ao Nascer e Formando uma Parceria Difícil", "id": "a02", "resumo": ""}, {"en": "A Balancing Act", "sub": "Starring alongside the Radio City Rockettes in their \"Christmas Spectacular\" are two camels, six sheep and a donkey, beloved scene-stealers who for decades have brought the show’s Nativity tableau to life. But animal activists, including some protesters ejected from a recent performance, aren’t so enchanted. The company that produces the Christmas show has said the animals receive \"exceptional round-the-clock care.\" But is bringing live animals out of their element and onto the stage really worth the entertainment value?", "kicker": "Second Look", "secao": "Facts of interest", "autor": "Julia Kluge", "page": 3, "cob": 1.0, "bloco": 13, "pt": "Um Ato de Equilíbrio", "id": "a03", "resumo": ""}, {"en": "Japanese Women on a Patriotic Mission to Have Babies", "sub": "Some conservatives say they want to save their country’s culture and fend off a rise in foreigners.", "kicker": "International", "secao": "Internacional", "autor": "By JAVIER C. HERNANDEZ and KIUKO NOTOYA", "page": 4, "cob": 1.0, "bloco": 19, "pt": "Mulheres Japonesas em uma Missão Patriótica para Ter Bebês", "id": "a04", "resumo": ""}, {"en": "Blasts in Serbia: Harsh Message From Kremlin", "sub": "Three small nations on Europe’s periphery, historically aligned with the Kremlin and outside the confines of NATO and the European Union, are facing the possible costs of shirking Moscow’s tight embrace.", "kicker": "War in Ukraine", "secao": "Internacional", "autor": "Paul Sonne, Valerie Hopkins and Polina Ivanova", "page": 5, "cob": 1.0, "bloco": 35, "pt": "Explosões na Sérvia: Mensagem Dura do Kremlin", "id": "a05", "resumo": ""}, {"en": "An Object Shot Down By Finland Was ‘Likely’ A Russian Cruise Missile", "sub": "President Alexander Stubb of Finland said Friday that it was “highly likely” that an object shot down in his country’s airspace this week was a Russian cruise missile.", "kicker": "", "secao": "Internacional", "autor": "Cassandra Vinograd", "page": 5, "cob": 1.0, "bloco": 23, "pt": "Objeto Abatido pela Finlândia Era 'Provavelmente' Um Míssil de Cruzeiro Russo", "id": "a06", "resumo": ""}, {"en": "Putin Sees Front Line That He Wants to See, Miles From Reality", "sub": "The graphic here shows the map being examined by President Vladimir V. Putin of Russia in the below photograph, over which is superimposed the actual front line as determined by Black Bird Group, an independent analyst.", "kicker": "War in Ukraine", "secao": "Internacional", "autor": "Paul Sonne, Josh Holder, Constant Méheut and Oleg Matsnev", "page": 6, "cob": 1.0, "bloco": 27, "pt": "Putin Vê Linha de Frente Que Quer Ver, Longe da Realidade", "id": "a07", "resumo": ""}, {"en": "Pope Honors Children In Christmas Message", "sub": "Pope Leo XIV used his traditional Christmas Day address on Friday to emphasize the “darkness and cold” endured by children in conflict zones, and he called on “humanity, which has lost its way, to rediscover the meaning of life and the grandeur of creation.”", "kicker": "", "secao": "Internacional", "autor": "By ELISABETTA POVOLEDO", "page": 7, "cob": 1.0, "bloco": 21, "pt": "Papa Homenageia Crianças em Mensagem de Natal", "id": "a08", "resumo": ""}, {"en": "Around the World, Reveling and Reflecting", "sub": "In a year shadowed by wars in Ukraine and Iran, and punctuated by a pivotal U.S. congressional election that reflected concerns over rising costs, Christmas brought moments of joy, meditation and respite.", "kicker": "", "secao": "Internacional", "autor": "", "page": 7, "cob": 1.0, "bloco": 41, "pt": "Ao Redor do Mundo, Celebrando e Refletindo", "id": "a09", "resumo": ""}, {"en": "In Nigeria, 19 Are Killed In Stampede At Food Drive", "sub": "At least 19 people were killed and 16 others injured in a stampede in southeast Nigeria after a large crowd gathered outside the headquarters of a youth movement where they had expected to receive food, the police said.", "kicker": "", "secao": "Internacional", "autor": "By YONETTE JOSEPH", "page": 7, "cob": 1.0, "bloco": 12, "pt": "Na Nigéria, 19 Morrem em Soterramento em Distribuição de Comida", "id": "a10", "resumo": ""}, {"en": "From Pulpit to Turntable: Priest Doubles as a D.J.", "sub": "Guilherme Guimaraes Peixoto, better known to his parishioners and techno fans as Father Guilherme, stepped into a D.J. booth overlooking thousands of ecstatic ravers on a Portuguese beach and raised his hands toward the sky.", "kicker": "THE GLOBAL PROFILE", "secao": "Internacional", "autor": "By JASON HOROWITZ", "page": 8, "cob": 1.0, "bloco": 27, "pt": "Do Púlpito ao Turntable: Padre Também é DJ", "id": "a11", "resumo": ""}, {"en": "After Kyle Bylin took an at-home DNA test, he found out his life belonged to someone else.", "sub": "Two born on the same day sue the North Dakota hospital where the mix-up occurred as they reckon with the past.", "kicker": "National", "secao": "Nacional", "autor": "By MACK LIEDERMAN", "page": 9, "cob": 1.0, "bloco": 29, "pt": "Após Teste de DNA Caseiro, Kyle Bylin Descobriu Que Sua Vida Pertencia a Outra Pessoa", "id": "a12", "resumo": ""}, {"en": "An Identity-Shattering Shock", "sub": "The number of babies who have been switched at birth is unknown, although studies have suggested that most episodes are caught before newborns leave the hospital.", "kicker": "", "secao": "Nacional", "autor": "", "page": 9, "cob": 1.0, "bloco": 25, "pt": "Um Choque Que Despedaça a Identidade", "id": "a13", "resumo": ""}, {"en": "Piecing Together Their Pasts", "sub": "", "kicker": "", "secao": "Nacional", "autor": "", "page": 9, "cob": 1.0, "bloco": 28, "pt": "Reconstruindo Seus Passados", "id": "a14", "resumo": ""}, {"en": "‘Coming Back From the Dead’", "sub": "", "kicker": "", "secao": "Nacional", "autor": "", "page": 9, "cob": 1.0, "bloco": 27, "pt": "'Voltando dos Mortos'", "id": "a15", "resumo": ""}, {"en": "Arbitration Firms Ignore Billing Rules, Setting Steep Costs for Care", "sub": "The arbitration firms have ignored federal rules meant to ensure they select the price closest to 'the value of the item or service,' The Times found.", "kicker": "NATIONAL", "secao": "Nacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 68, "pt": "Empresas de Arbitragem Ignoram Regras de Cobrança, Elevando Custos de Cuidados", "id": "a16", "resumo": ""}, {"en": "Payments to Arbitration Firms Are Growing", "sub": "Arbitrators collected nearly $2 billion from 2023 to 2025. Based on the case volume reported for 2026, their receipts kept growing.", "kicker": "", "secao": "Nacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 30, "pt": "Pagamentos a Empresas de Arbitragem Estão Aumentando", "id": "a17", "resumo": ""}, {"en": "Surgeons and Neurologists Tend To Ask for Higher Payouts", "sub": "Even when providers offer 20 or 50 times typical rates, they still win more than 80 percent of the time.", "kicker": "", "secao": "Nacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 31, "pt": "Cirurgiões e Neurologistas Tendem a Pedir Valores Mais Altos", "id": "a18", "resumo": ""}, {"en": "A Case Every 16 Minutes", "sub": "Island Peer Review Organization, or IPRO, was a small nonprofit that arbitrated similar cases in New York’s state system when it started accepting No Surprises Act cases.", "kicker": "", "secao": "Nacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 11, "pt": "Um Caso a Cada 16 Minutos", "id": "a19", "resumo": ""}, {"en": "At Museum, Long Echo Of a Tenor Goes Quiet", "sub": "was handing out little red raffle tickets. In a few minutes he had to deliver a Yuletide eulogy.", "kicker": "From Page A1", "secao": "Nacional", "autor": "", "page": 11, "cob": 1.0, "bloco": 18, "pt": "No Museu, Eco Longínquo de um Tenor se Cala", "id": "a20", "resumo": ""}, {"en": "Finding a Copy of ‘Moby-Dick’ Tied to a Caper", "sub": "The library wants it back, but they’re not ready to let it go.", "kicker": "From Page A1", "secao": "Nacional", "autor": "Kitty Bennett contributed research.", "page": 11, "cob": 1.0, "bloco": 18, "pt": "Encontrando uma Cópia de 'Moby-Dick' Ligada a um Crime", "id": "a21", "resumo": ""}, {"en": "Idaho Killings Renew Debate Over F.B.I. Use Of Genealogy Data", "sub": "Investigators were still able to upload any DNA profile — just like any consumer — to see the results.", "kicker": "", "secao": "Nacional", "autor": "", "page": 12, "cob": 1.0, "bloco": 34, "pt": "Assassinatos no Idaho Renovam Debate Sobre Uso de Dados Genealógicos pelo FBI", "id": "a22", "resumo": ""}, {"en": "U.S. Chip Curbs Could Buy Time in A.I. Race", "sub": "Asked about Mr. Trump’s statement that he would sign the bill, Guo Jiakun, a spokesman for China’s Ministry of Foreign Affairs, told a regular news briefing in Beijing on Friday that the measure 'seriously deviates' from the consensus reached between the two heads of state.", "kicker": "", "secao": "Ciência e tecnologia", "autor": "Sheera Frenkel, Maggie Haberman, Ana Swanson", "page": 12, "cob": 1.0, "bloco": 31, "pt": "Restrições a Chips dos EUA Podem Ganhar Tempo na Corrida da IA", "id": "a23", "resumo": ""}, {"en": "In Gilded World of Mar-a-Lago, Trump Holds Realities at Bay", "sub": "At President Trump’s fortified resort along the water, the patio tables are packed with influencers, gadflies and cabinet officials waiting to applaud him.", "kicker": "PALM BEACH MEMO", "secao": "Nacional", "autor": "By KATIE ROGERS", "page": 13, "cob": 1.0, "bloco": 35, "pt": "No Mundo Dourado de Mar-a-Lago, Trump Mantém Realidades à Distância", "id": "a24", "resumo": ""}, {"en": "Lawmakers in South Target Disliked Taxes on Groceries", "sub": "Republicans and Democrats in Alabama, Tennessee, Mississippi and Georgia share a food-related New Year’s resolution: They want to cut or eliminate widely unpopular grocery taxes.", "kicker": "", "secao": "Nacional", "autor": "By EDUARDO MEDINA", "page": 13, "cob": 1.0, "bloco": 29, "pt": "Legisladores no Sul Visam Impostos Indesejados sobre Alimentos", "id": "a25", "resumo": ""}, {"en": "Judge Dismisses Lawsuit Against Trump Library Plan", "sub": "A federal judge on Wednesday dismissed a lawsuit against President Trump’s proposed skyscraper library in Miami, declaring that those who brought the challenge did not have a sufficient legal basis for it.", "kicker": "", "secao": "Nacional", "autor": "By MINHO KIM", "page": 13, "cob": 1.0, "bloco": 50, "pt": "Juiz Arquiva Processo Contra Plano da Biblioteca Trump", "id": "a26", "resumo": ""}, {"en": "Robert Eisenman, 89, Who Helped Unlock the Dead Sea Scrolls, Dies", "sub": "The biblical scholar offered maverick interpretations of the 2,000-year-old texts.", "kicker": "OBITUARIES", "secao": "Obituário", "autor": "By JERE LONGMAN", "page": 15, "cob": 1.0, "bloco": 65, "pt": "Robert Eisenman, 89, Que Ajudou a Decifrar os Manuscritos do Mar Morto, Morre", "id": "a27", "resumo": ""}, {"en": "Technology Is Taking Us to the Brink", "sub": "The 2008 financial crisis reveals a lot about the risks of AI.", "kicker": "", "secao": "Opinião", "autor": "Richard Bookstaber", "page": 16, "cob": 0.5, "bloco": 11, "pt": "Tecnologia Está Nos Levando ao Limite", "id": "a28", "resumo": ""}, {"en": "Theres No Mr. Europe. Thats a Problem.", "sub": "Anton Jager A contributing Opinion writer.", "kicker": "OPINION", "secao": "Opinião", "autor": "Anton Jager", "page": 17, "cob": 1.0, "bloco": 19, "pt": "Não Há um Sr. Europa. Isso é um Problema.", "id": "a29", "resumo": ""}, {"en": "America Is Due for a Renaissance of Taste", "sub": "The author of the Back Row newsletter and of a biography of Anna Wintour.", "kicker": "OPINION", "secao": "Opinião", "autor": "Amy Odell", "page": 17, "cob": 1.0, "bloco": 13, "pt": "Os EUA Estão Prontos para um Renascimento do Bom Gosto", "id": "a30", "resumo": ""}, {"en": "Misinformation and the Measles Outbreaks", "sub": "", "kicker": "LETTERS", "secao": "Cartas ao editor", "autor": "Doris Nietert", "page": 17, "cob": 1.0, "bloco": 40, "pt": "Desinformação e os Surto de Sarampo", "id": "a31", "resumo": ""}, {"en": "U.S. Attack on Cuba?", "sub": "", "kicker": "LETTERS", "secao": "Cartas ao editor", "autor": "Carl Hager", "page": 17, "cob": 1.0, "bloco": 12, "pt": "Ataque dos EUA a Cuba?", "id": "a32", "resumo": ""}, {"en": "Recording Customer Service for Protection", "sub": "Done legally, it’s a way to have proof of what airlines, hotels and others said when there are issues.", "kicker": "TRAVEL", "secao": "Empresas e mercados", "autor": "By SETH KUGEL", "page": 20, "cob": 1.0, "bloco": 41, "pt": "Gravar Atendimento ao Cliente para Proteção", "id": "a33", "resumo": ""}, {"en": "Guide to First Class for the Masses: How Domestic Flights", "sub": "Cushy seats, free cocktails, loads of legroom and, sometimes, a bowl of warm nuts: Who wouldn’t want to fly in the front of the plane?", "kicker": "", "secao": "Empresas e mercados", "autor": "By CHRISTINE CHUNG", "page": 20, "cob": 1.0, "bloco": 49, "pt": "Guia para Primeira Classe para as Massas: Como Voos Domésticos", "id": "a34", "resumo": ""}, {"en": "Multigenerational living is a growing trend being fueled by the high cost of housing.", "sub": "Ever since she was a child, Emma Scott dreamed of owning a flock of sheep and a place to raise them. As she grew older, she knew she would need financial assistance from her parents.", "kicker": "HOUSING", "secao": "Empresas e mercados", "autor": "By GREGORY SCHMIDT", "page": 21, "cob": 1.0, "bloco": 28, "pt": "Vida Multigeracional é uma Tendência Crescente Alimentada pelo Alto Custo da Moradia", "id": "a35", "resumo": ""}, {"en": "Young and Old Are Cohabiting and Splitting the Mortgage", "sub": "Ms. Scott with her parents, Peter and Larisa, in the kitchen of the main farmhouse, top, during renovations at the home, left, and in the greenhouse on the property, right. A record 25.2 million young adults live under the same roof as their parents, according to a recent report.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 21, "cob": 1.0, "bloco": 55, "pt": "Jovens e Idosos Estão Cohabitando e Dividindo a Hipoteca", "id": "a36", "resumo": ""}, {"en": "Iranian Drones and U.S. Politics Testing Persian Gulf’s A.I. Goals", "sub": "claims that the deal, made in 2025 by an entity backed by Sheikh Tahnoon bin Zayed, the Emirati national security adviser, was a conflict of interest for Mr. Trump.", "kicker": "ARTIFICIAL INTELLIGENCE | ENTERTAINMENT", "secao": "Empresas e mercados", "autor": null, "page": 22, "cob": 1.0, "bloco": 66, "pt": "Drones Iranianos e Política dos EUA Testam Metas de I.A. no Golfo Pérsico", "id": "a37", "resumo": ""}, {"en": "Play It Again? Unlikely Trio Has New Ideas for Adapting a Hollywood Classic", "sub": "said. “One thing led to another, and then to another.”", "kicker": "FROM FIRST BUSINESS PAGE", "secao": "Empresas e mercados", "autor": null, "page": 22, "cob": 1.0, "bloco": 49, "pt": "Tocar de Novo? Trio Improvável Tem Novas Ideias para Adaptar um Clássico de Hollywood", "id": "a38", "resumo": ""}, {"en": "$50 Movie Tickets, Giant Screens and Jiggling Seats", "sub": "With attendance unlikely to ever fully recover, theater chains looking for growth — or simply survival — have had to rethink what they are selling. How do you turn a night at the movies into something worth splurging on? Hence the proliferation of premium viewing formats.", "kicker": "ENTERTAINMENT", "secao": "Empresas e mercados", "autor": "EVA WOOLRIDGE FOR THE NEW YORK TIMES", "page": 23, "cob": 1.0, "bloco": 51, "pt": "Ingressos de Cinema a US$ 50, Telas Gigantes e Poltronas que Balançam", "id": "a39", "resumo": ""}, {"en": "Comparing Theater Screen Sizes", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 23, "cob": 1.0, "bloco": 30, "pt": "Comparando Tamanhos de Telas de Cinema", "id": "a40", "resumo": ""}, {"en": "What You Get at Different Theaters", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 23, "cob": 1.0, "bloco": 20, "pt": "O que Você Obtém em Diferentes Cinemas", "id": "a41", "resumo": ""}, {"en": "Does the Premier League Still Need Manchester United?", "sub": "Manchester United’s 2013-14 season was a harbinger of troubled times coming to Old Trafford. A separation from Sir Alex Ferguson was never likely to be straightforward, but a Premier League title defense under his successor, David Moyes, was inexcusably limp.", "kicker": "COMMENTARY", "secao": "Opinião", "autor": "By PHILIP BUCKINGHAM", "page": 25, "cob": 1.0, "bloco": 53, "pt": "A Premier League Ainda Precisa do Manchester United?", "id": "a42", "resumo": ""}, {"en": "At 24, Skenes Proves He Also Has Command At the Bargaining Table", "sub": "", "kicker": "BASEBALL", "secao": "Esportes", "autor": "From First Sports Page", "page": 25, "cob": 1.0, "bloco": 21, "pt": "Aos 24, Skenes Mostra que Também Tem Domínio na Mesa de Negociações", "id": "a43", "resumo": ""}, {"en": "Wake Forest’s Kramer Is Set for Biggest Stage", "sub": "", "kicker": "COLLEGE FOOTBALL PLAYOFF", "secao": "Esportes", "autor": "By GRACE RAYNOR", "page": 26, "cob": 1.0, "bloco": 22, "pt": "Kramer do Wake Forest Está Pronto para o Maior Palco", "id": "a44", "resumo": ""}, {"en": "Sabres Give Fans More Choices, and More Fans Choose to Show Up", "sub": "An increase in partial season-ticket options had a big part in more sellouts at Key Bank Arena. Ending a playoff drought also helped.", "kicker": "HOCKEY", "secao": "Esportes", "autor": "By MATTHEW FAIRBURN", "page": 27, "cob": 1.0, "bloco": 52, "pt": "Sabres Dão Mais Opções aos Fãs, e Mais Fãs Decidem Comparecer", "id": "a45", "resumo": ""}, {"en": "Durant, Nike and the Romance of High School Sports", "sub": "Sneaker wars shift from finding young stars to the incubator.", "kicker": "PRO BASKETBALL", "secao": "Esportes", "autor": "By MARCUS THOMPSON II", "page": 27, "cob": 1.0, "bloco": 29, "pt": "Durant, Nike e o Romance dos Esportes no Ensino Médio", "id": "a46", "resumo": ""}, {"en": "Pop! Goes a Beloved Bubble Show", "sub": "For 20 years and with 50,000 gallons of soapy solution, an Off Broadway production has made audiences ooh and aah.", "kicker": "Arts", "secao": "Vida e artes", "autor": "By RACHEL SHERMAN", "page": 29, "cob": 1.0, "bloco": 20, "pt": "Pop! Acaba um Amado Show de Bolhas", "id": "a47", "resumo": ""}, {"en": "Friends Wrap Up ‘Emily in Paris’", "sub": "The show’s stars, Lily Collins and Ashley Park, discuss its final season and its potential legacy.", "kicker": "", "secao": "Vida e artes", "autor": "By SHIVANI GONZALEZ", "page": 31, "cob": 1.0, "bloco": 13, "pt": "Amigos Encerram ‘Emily in Paris’", "id": "a48", "resumo": ""}, {"en": "How Ticket Sales May Influence Oscar Prospects", "sub": "This year you probably will have seen some of the movies in contention.", "kicker": "THE PROJECTIONIST", "secao": "Vida e artes", "autor": "NICOLE SPERLING", "page": 32, "cob": 1.0, "bloco": 46, "pt": "Como as Vendas de Ingressos Podem Influenciar as Chances no Oscar", "id": "a49", "resumo": ""}, {"en": "Beyond the Squint and Quips", "sub": "As an actor and an auteur, Clint Eastwood influenced the ways movies are made and regarded.", "kicker": "", "secao": "Vida e artes", "autor": "", "page": 32, "cob": 1.0, "bloco": 27, "pt": "Além do Cenho Francido e das Piadas", "id": "a50", "resumo": ""}, {"en": "The Years Most Notable Films", "sub": "What were the best movies of 2026? The Times’ critics have published their Top 10 lists. But we also have a newsroom team covering films year-round and wanted to know what they thought stood out. So we polled 17 of these behind-the-scenes experts. Here are our 25 most notable films of the year, from blockbusters to gems, in alphabetical order. After you've looked them over, you can check out a refresher of the movies released this year and vote for your own favorites in our reader poll at nytimes.com/movies until Monday.", "kicker": "", "secao": "Vida e artes", "autor": "By The New York Times", "page": 33, "cob": 1.0, "bloco": 28, "pt": "Os Filmes Mais Notáveis do Ano", "id": "a51", "resumo": ""}, {"en": "Washington Didn't Cross Without Help", "sub": "The nonprofit group Friends of Washington Crossing Park, which runs the event, has been broadening the historical story told at its site in Pennsylvania.", "kicker": "", "secao": "History", "autor": "", "page": 34, "cob": 1.0, "bloco": 36, "pt": "Washington Não Cruzou Sem Ajuda", "id": "a52", "resumo": ""}, {"en": "Harry Potter Goes Back To the Start", "sub": "HBO’s reboot series is both an introduction and a return.", "kicker": "", "secao": "History", "autor": "By CLAIRE MOSES", "page": 34, "cob": 1.0, "bloco": 24, "pt": "Harry Potter Volta ao Começo", "id": "a53", "resumo": ""}, {"en": "On a Trip to Puerto Rico, A.I. Led the Way", "sub": "Many travel companies are turning to booking platforms that use chatbots as guides.", "kicker": "Travel", "secao": "Viagens", "autor": "Photographs and Article by RYLEY OBER", "page": 35, "cob": 1.0, "bloco": 25, "pt": "Em uma Viagem a Porto Rico, a I.A. Liderou o Caminho", "id": "a54", "resumo": ""}, {"en": "Croatia typically conjures images of the Adriatic coast. But that picture alone discounts the country’s culturally rich hinterlands — and its capital, Zagreb, about 100 miles inland, where about 20 percent of the population lives.", "sub": "There's a Grand Tour-worthy vibe here, as travelers emerge from a neo-Classical 19th-century train station to find manicured parks lined with cafes, rumbling trams and Gothic, Baroque and Secessionist architecture.", "kicker": "36 HOURS", "secao": "Viagens", "autor": "ALEX CREVAR", "page": 36, "cob": 1.0, "bloco": 96, "pt": "Croácia evoca imagens da costa do Adriático, mas há mais além da capital Zagreb", "id": "a55", "resumo": ""}, {"en": "Five Days, Five Dishes", "sub": "The final week of the year is here, and I hope youre planning to eat well with people you love. These offerings are made up entirely of fast and festive dishes from our staff recipe writers here at New York Times Cooking, the brilliant crew that brings you the best in home cooking all year long. We're wishing you a very happy and healthy 2027.", "kicker": "WHAT TO MAKE NEXT WEEK", "secao": "Cooking", "autor": "EMILY WEINSTEIN", "page": 38, "cob": 1.0, "bloco": 22, "pt": "Cinco Dias, Cinco Pratos", "id": "a56", "resumo": ""}, {"en": "Sheet-Pan Roast Chicken and Mustard-Glazed Cabbage", "sub": "Alexa Weibel is a whiz with vegetables, like the cabbage in this dish. The wedges are brushed with a mixture of stone-ground mustard, garlic, oil, cumin seed and apple cider vinegar, and then roasted under chicken to absorb its flavor.", "kicker": "", "secao": "Cooking", "autor": "ALEXA WEIBEL", "page": 38, "cob": 1.0, "bloco": 50, "pt": "Frango Assado na Assadeira com Repolho ao Molho de Mostarda", "id": "a57", "resumo": ""}, {"en": "Spicy Cottage Cheese Pasta Alla Vodka", "sub": "Tanya Sichynsky’s recipe for vodka pasta swaps in whole-milk cottage cheese for heavy cream — a nontraditional, higher-protein alternative that still delivers a luxurious sauce. This dish was part of a meal plan she created for The Veggie, her newsletter and show devoted to vegetarian cooking.", "kicker": "", "secao": "Cooking", "autor": "TANYA SICHYNSKY", "page": 38, "cob": 1.0, "bloco": 37, "pt": "Macarrão Alla Vodka com Ricota Picante", "id": "a58", "resumo": ""}, {"en": "Seared Bone-In Rib-Eye Steaks", "sub": "If there is ever a time to splurge on steak, it’s the holidays. This recipe, which is designed to feed a group, is pure Genevieve Ko in its clear, patient instruction, wise advice and superb results. (For a more affordable cut of meat, consider Genevieve’s new recipe for cranberry-glazed short ribs at nytcooking.com.)", "kicker": "", "secao": "Cooking", "autor": "GENEVIEVE KO", "page": 38, "cob": 1.0, "bloco": 29, "pt": "Bife de Costela com Osso Grelhado", "id": "a59", "resumo": ""}, {"en": "Salmon and Green Beans in Red Pepper Sauce", "sub": "Jaunty in red and green, Yewande Komolafe’s dish of salmon nestled in a bed of soft green beans and roasted red pepper sauce is suitable for the season.", "kicker": "", "secao": "Cooking", "autor": "YEWANDE KOMOLAFE", "page": 38, "cob": 1.0, "bloco": 23, "pt": "Salmão e Vagem em Molho de Pimentão Vermelho", "id": "a60", "resumo": ""}, {"en": "Classic Shrimp Scampi", "sub": "Melissa Clark’s version of the classic is straightforward and divine. I'd serve it with orzo and a colorful salad.", "kicker": "", "secao": "Cooking", "autor": "MELISSA CLARK", "page": 38, "cob": 1.0, "bloco": 21, "pt": "Scampi de Camarão Clássico", "id": "a61", "resumo": ""}];
+const EDICAO = "NYT|26/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', (it.en || it.pt).slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      if (it.en) { const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en; txt.appendChild(en); }
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(pt);
+      if (it.resumo) { const rz = document.createElement('div'); rz.className = 'resumo'; rz.textContent = it.resumo; txt.appendChild(rz); }
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "26/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
