@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Washington Post — índice da edição 26/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+.resumo{font-size:13px;line-height:1.45;color:#6f6a63;margin-top:3px}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">The Washington Post <a href="https://chlima123.github.io/banca-form/publicacoes/" style="color:#cfc9bf;text-decoration:none;border:1px solid #4a4742;border-radius:2px;padding:5px 8px;margin-left:10px;letter-spacing:.1em">← todas as publicações</a></div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 26/12/2026 · 77 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 77 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  The Washington Post · edição de 26/12/2026 · índice com 77 itens, gerado a partir do PDF da banca
+  (<code>The Washington Post_2612.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"en": "Giving back, one can at a time", "sub": "As federal food stamps are cut, a benevolent curmudgeon in Portland helps to keep her neighbors fed", "kicker": "", "secao": "Primeira página", "autor": "BY Casey Parks", "page": 1, "cob": 1.0, "bloco": 21, "pt": "Devolvendo, uma lata de cada vez", "id": "a01", "resumo": ""}, {"en": "In Cuba, Trump's pieces in place", "sub": "SQUEEZE ON HAVANA IS GETTING TIGHTER", "kicker": "", "secao": "Internacional", "autor": "BY Karen DeYoung AND Michael Birnbaum", "page": 1, "cob": 0.5, "bloco": 9, "pt": "Em Cuba, as peças de Trump estão no lugar", "id": "a02", "resumo": ""}, {"en": "D.C.s top lawyer bedevils Trumps projects", "sub": "Brian Schwalb has become an obstacle in bid to remake the capital", "kicker": "5 QUESTIONS", "secao": "Nacional", "autor": "By Dan DiaMonD", "page": 2, "cob": 1.0, "bloco": 41, "pt": "Principal advogado de D.C. atormenta projetos de Trump", "id": "a03", "resumo": ""}, {"en": "The Christmas truce: When a front in WWI broke out in soccer", "sub": "", "kicker": "PHOTO ALMANAC", "secao": "Nacional", "autor": "By MaTrHew Hay BRown", "page": 2, "cob": 1.0, "bloco": 26, "pt": "A trégua de Natal: Quando uma frente da Primeira Guerra virou futebol", "id": "a04", "resumo": ""}, {"en": "Immigrants fear of arrest fuels a children’s health crisis", "sub": "Family members worry they'll be scooped up by ICE on their way to a doctor's office or emergency room or that health officials could share their whereabouts with authorities", "kicker": "THE NATION", "secao": "Internacional", "autor": "By Claudia Boyd-Barrett", "page": 3, "cob": 1.0, "bloco": 22, "pt": "Medo de imigrantes de serem presos agrava crise de saúde infantil", "id": "a05", "resumo": ""}, {"en": "2028 candidates will face an AI regulations litmus test", "sub": "Majorities of Americans say they want the government to tackle their concerns about artificial intelligence, including fears of AI wiping out jobs, remaking communities with data centers or hurting humanity.", "kicker": "", "secao": "Política", "autor": "BY SHIRA OVIDE", "page": 4, "cob": 1.0, "bloco": 26, "pt": "Candidatos de 2028 enfrentarão teste de regulamentação de IA", "id": "a06", "resumo": ""}, {"en": "Trump signs farm bill, adding an executive order aimed at food stamp fraud", "sub": "President says he wants to negotiate with Democrats", "kicker": "", "secao": "Política", "autor": "By Isaac ARNSDORF", "page": 4, "cob": 1.0, "bloco": 30, "pt": "Trump assina lei agrícola, com ordem executiva contra fraudes em vale-alimentação", "id": "a07", "resumo": ""}, {"en": "Justice Department lawyers want Texas voters’ personal information", "sub": "HOUSTON — Justice Department attorneys told a federal judge this week that they plan to investigate whether Texas illegally disenfranchised voters by failing to send 500,000 registration applications to county officials until just before the midterms.", "kicker": "", "secao": "Política", "autor": "BY Mo.tiy HENNESSY-FISKE", "page": 4, "cob": 1.0, "bloco": 34, "pt": "Advogados do Departamento de Justiça querem dados pessoais de eleitores do Texas", "id": "a08", "resumo": ""}, {"en": "SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims", "sub": "The mother of a deceased SpaceX employee has accused the company of failing to accommodate his disability, arguing his roughly 80-hour workweeks caused him to miss medical appointments for his chronic back pain.", "kicker": "", "secao": "Empresas e mercados", "autor": "By AOIFE WALSH", "page": 4, "cob": 1.0, "bloco": 78, "pt": "SpaceX negou licença médica a funcionário que trabalhava 80 horas por semana, alega processo", "id": "a09", "resumo": ""}, {"en": "EPA fast-tracks bid to undo California's pollution rules", "sub": "Agency has used a novel legal strategy to overturn stricter policies", "kicker": "AS", "secao": "Ciência e tecnologia", "autor": "BY Erin DovucGias", "page": 5, "cob": 1.0, "bloco": 34, "pt": "EPA acelera tentativa de revogar regras de poluição da Califórnia", "id": "a10", "resumo": ""}, {"en": "Allies say Trump deserves sports president mantle after college athletics bill", "sub": "", "kicker": "TRUMP FROM Al", "secao": "Meio ambiente", "autor": "", "page": 5, "cob": 1.0, "bloco": 78, "pt": "Aliados dizem que Trump merece título de presidente do esporte após lei do atletismo universitário", "id": "a11", "resumo": ""}, {"en": "A Republican leads Williamsburg’s push to heal nation", "sub": "private institution borne of nostalgia for a romanticized White past and that can’t afford to alienate its donors and customers.", "kicker": "AG", "secao": "History", "autor": "", "page": 6, "cob": 1.0, "bloco": 30, "pt": "Republicano lidera esforço de Williamsburg para curar a nação", "id": "a12", "resumo": ""}, {"en": "Williamsburg has veered in and out of political relevance across more than three centuries.", "sub": "Virginia’s Colonial capital moved here from Jamestown in 1699.", "kicker": "", "secao": "History", "autor": "", "page": 6, "cob": 1.0, "bloco": 54, "pt": "Williamsburg oscilou entre relevância política por mais de três séculos", "id": "a13", "resumo": ""}, {"en": "The country needs education in the Constitution and civic virtue more than ever in its 250-year history.", "sub": "", "kicker": "", "secao": "History", "autor": "J. Michael Luttig", "page": 6, "cob": 1.0, "bloco": 52, "pt": "País precisa de educação na Constituição e virtude cívica mais do que nunca em 250 anos", "id": "a14", "resumo": ""}, {"en": "The roles carry deep meaning for those who play them.", "sub": "Seals, who portrays an enslaved man who won his freedom for serving as an American spy during the Revolutionary War, found the experience depressing when he began 18 years ago.", "kicker": "", "secao": "History", "autor": "", "page": 6, "cob": 1.0, "bloco": 53, "pt": "Os papéis têm significado profundo para quem os interpreta", "id": "a15", "resumo": ""}, {"en": "Colonial Williamsburg is not a red space or a blue space or even a purple space. We're just a primary source space.", "sub": "", "kicker": "", "secao": "History", "autor": "Kurt Smith", "page": 6, "cob": 1.0, "bloco": 26, "pt": "Colonial Williamsburg não é um espaço vermelho, azul ou roxo. Somos um espaço de fonte primária", "id": "a16", "resumo": ""}, {"en": "Hundreds of Portland residents rely on her food pantry", "sub": "The reason I do it is it was done for me,” said Colise Johnson, who runs a food pantry from her home in Portland, recounting growing up with a single mother and benefiting from similar mutual aid.", "kicker": "", "secao": "Notícias", "autor": "PHOTOS BY CELESTE NOCHE/FOR THE WASHINGTON POST", "page": 7, "cob": 1.0, "bloco": 25, "pt": "Centenas de moradores de Portland dependem de sua despensa solidária", "id": "a17", "resumo": ""}, {"en": "Charles issues warning on technology in annual speech", "sub": "King says we must not let ‘light of humanity within us’ be overtaken", "kicker": "THE WORLD", "secao": "Internacional", "autor": "BY GREG MILLER", "page": 8, "cob": 1.0, "bloco": 23, "pt": "Charles alerta sobre tecnologia em discurso anual", "id": "a18", "resumo": ""}, {"en": "Serbia's president vote this weekend aa by explosives factory blasts", "sub": "", "kicker": "", "secao": "Internacional", "autor": "BY BRANIMIR PIPAL", "page": 8, "cob": 1.0, "bloco": 37, "pt": "Presidente da Sérvia vota neste fim de semana após explosões em fábrica de explosivos", "id": "a19", "resumo": ""}, {"en": "In Christmas Day speech, Leo gives plea for suffering children", "sub": "As the faithful commemorate Jesus’ birth, Pope Leo XIV called on Catholics to likewise remember children suffering in Ukraine, Gaza and Sudan in his annual Christmas address to believers in St. Peter’s Square.", "kicker": "", "secao": "Internacional", "autor": "BY JULIE Z. WEIL", "page": 9, "cob": 1.0, "bloco": 59, "pt": "Em discurso de Natal, Papa faz apelo por crianças que sofrem", "id": "a20", "resumo": ""}, {"en": "Finland says it downed a suspected Russian missile carrying explosives", "sub": "The object shot down by Finland’s air force on Wednesday was “highly likely a Russian Kh-101 cruise missile” containing explosives, President Alexander Stubb said at a news conference Friday.", "kicker": "", "secao": "Internacional", "autor": "By Monamap Ext CuaMAa", "page": 9, "cob": 1.0, "bloco": 46, "pt": "Finlândia diz ter derrubado míssil russo suspeito de transportar explosivos", "id": "a21", "resumo": ""}, {"en": "town is a target of violence by Jewish settlers", "sub": "", "kicker": "", "secao": "Internacional", "autor": "PHOTOS BY HEIDI LEVINE/FOR THE WASHINGTON POST", "page": 10, "cob": 1.0, "bloco": 16, "pt": "Cidade é alvo de violência de colonos judeus", "id": "a22", "resumo": ""}, {"en": "The Rev. Jack-Nobel Abed after Sunday Mass on Dec. 13. “I do not pin my hopes on the new Israeli government,” the priest said.", "sub": "", "kicker": "", "secao": "Internacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 46, "pt": "Rev. Jack-Nobel Abed após missa dominical em 13 de dezembro: 'Não deposito minhas esperanças no novo governo israelense'", "id": "a23", "resumo": ""}, {"en": "Soot from the arson covers the church’s pews. Across the Holy Land, C reflect hatred to Christians.”", "sub": "", "kicker": "", "secao": "Internacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 68, "pt": "Fuligem de incêndio criminoso cobre bancos da igreja. Na Terra Santa, 'C reflete ódio contra cristãos'.", "id": "a24", "resumo": ""}, {"en": "Abed in the courtyard of the partially burned St. George Melkite Greek Catholic Church in Taybeh on Dec. 13.", "sub": "", "kicker": "", "secao": "Internacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 63, "pt": "Abed no pátio da parcialmente queimada Igreja Católica Greco-Melquita de São Jorge em Taybeh em 13 de dezembro.", "id": "a25", "resumo": ""}, {"en": "The Basir family at their home in the last entirely Christian town in the occupied West Bank. Sandra Basir, 35, a mother of three, said Taybeh, once safe, had changed since the Hamas-led attack on Israel in 2023.", "sub": "", "kicker": "", "secao": "Internacional", "autor": "", "page": 10, "cob": 1.0, "bloco": 71, "pt": "Família Basir em sua casa na última cidade totalmente cristã na Cisjordânia ocupada. Sandra Basir, 35, mãe de três, disse que Taybeh, antes segura, mudou desde o ataque do Hamas a Israel em 2023.", "id": "a26", "resumo": ""}, {"en": "Trump has spent two years weakening Cuba. Now what?", "sub": "it was “routine” and declined to speculate on “hypothetical or future operations” such as a possible repeat in Cuba of the military’s snatching last January of Venezuelan leader Nicolas Maduro.", "kicker": "CUBA FROM A1", "secao": "Internacional", "autor": "Alex Horton, Warren Strobel and Joshua Keating", "page": 12, "cob": 1.0, "bloco": 51, "pt": "Trump passou dois anos enfraquecendo Cuba. E agora?", "id": "a27", "resumo": ""}, {"en": "Your retirement number is only the beginning. Do the three things next.", "sub": "With Social Security replacing only around 40 percent of pre-retirement income for the typical senior, making a retirement plan is critical to shoring up financial security in later years.", "kicker": "ECONOMY & BUSINESS", "secao": "Empresas e mercados", "autor": "BY CHRISTY BIEBER", "page": 13, "cob": 1.0, "bloco": 23, "pt": "Seu número da aposentadoria é só o começo. Faça as três próximas coisas.", "id": "a28", "resumo": ""}, {"en": "The Washington Post Global Women’s Summit 2026", "sub": "Year after year, the Global Women’s Summit has brought together women who are shaking up the status quo and reimagining the future. GWS 2026 featured conversations with a wide range of speakers including New Jersey Gov. Mikie Sherrill (D), WNBA champion Breanna Stewart, creator Brett Cooper and many more.", "kicker": "", "secao": "Negócios", "autor": "", "page": 13, "cob": 1.0, "bloco": 46, "pt": "The Washington Post Global Women’s Summit 2026", "id": "a29", "resumo": ""}, {"en": "South Africa sees the light", "sub": "Power from the private sector helped end years of rolling blackouts.", "kicker": "EDITORIALS", "secao": "Opinião", "autor": "", "page": 14, "cob": 1.0, "bloco": 27, "pt": "África do Sul vê a luz", "id": "a30", "resumo": ""}, {"en": "The missing link in brain research", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "James A. Lomastro", "page": 14, "cob": 1.0, "bloco": 17, "pt": "O elo perdido na pesquisa cerebral", "id": "a31", "resumo": ""}, {"en": "How to make the most of the ‘golden years’", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Lois A. Engel", "page": 14, "cob": 1.0, "bloco": 19, "pt": "Como aproveitar ao máximo os 'anos dourados'", "id": "a32", "resumo": ""}, {"en": "Measles is only part of the story", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Saul Malozowski", "page": 14, "cob": 1.0, "bloco": 12, "pt": "Sarampo é só parte da história", "id": "a33", "resumo": ""}, {"en": "Life after alcohol", "sub": "", "kicker": "LETTERS TO THE EDITOR", "secao": "Cartas ao editor", "autor": "Luella Johnson", "page": 14, "cob": 1.0, "bloco": 18, "pt": "Vida após o álcool", "id": "a34", "resumo": ""}, {"en": "The tax code is in over its head", "sub": "Americans should be able to save money without politicians dictating how they spend it.", "kicker": "", "secao": "Opinião", "autor": "", "page": 14, "cob": 1.0, "bloco": 14, "pt": "O código tributário está acima da cabeça", "id": "a35", "resumo": ""}, {"en": "The five culture and sports stories that defined 2026", "sub": "he past year was one of dizzying, disorienting change that we'll be adjusting to until everything changes again. The big “6-7” thing flew by so quickly that most people I know missed it entirely (lucky them). But there were some 2026 events that we'll still be talking about decades from now. Here are the five biggest culture and sports stories of the year.", "kicker": "OPINION", "secao": "Opinião", "autor": "GABE FLEISHER", "page": 15, "cob": 1.0, "bloco": 53, "pt": "As cinco histórias de cultura e esportes que definiram 2026", "id": "a36", "resumo": ""}, {"en": "Trump pet projects vs. the Constitution’s spending clause", "sub": "wenty-four years after a Washington, D.C., memorial to John Adams and his relatives was authorized, it still hadn’t been built. Congress thus resolved to move things along last year: The first draft of its bill for “great American heroes” would have allocated $50 million for the project. Yet when the Trump administration advised that federal funds shouldn't be used owing to “resource constraints,” the legislature acquiesced. The House and Senate both passed the revised bill this month.", "kicker": "OPINION", "secao": "Opinião", "autor": null, "page": 15, "cob": 1.0, "bloco": 48, "pt": "Projetos pessoais de Trump vs. a cláusula de gastos da Constituição", "id": "a37", "resumo": ""}, {"en": "Rookie Antonio Williams is making a big impact on the Commanders’ offense", "sub": "", "kicker": "SPORTS", "secao": "Estilo", "autor": "", "page": 17, "cob": 1.0, "bloco": 24, "pt": "O novato Antonio Williams está causando grande impacto no ataque do Commanders", "id": "a38", "resumo": ""}, {"en": "no barrier for genre-bending Latin duo", "sub": "", "kicker": "Style", "secao": "Estilo", "autor": "BY LESLIE AMBRIZ", "page": 17, "cob": 1.0, "bloco": 35, "pt": "sem barreiras para a dupla latina que mistura gêneros", "id": "a39", "resumo": ""}, {"en": "JUMANJI: OPEN WORLD The adventure franchise can’t up its game", "sub": "", "kicker": "", "secao": "Estilo", "autor": "BY JAKE COYLE", "page": 17, "cob": 1.0, "bloco": 31, "pt": "JUMANJI: OPEN WORLD A franquia de aventura não consegue evoluir", "id": "a40", "resumo": ""}, {"en": "The rise and fall of the Brazilian butt lift", "sub": "An era of outlandish waist-to-hip ratios has given way to something more subtle", "kicker": "", "secao": "Estilo", "autor": "BY RACHEL ROSENBLIT", "page": 17, "cob": 1.0, "bloco": 24, "pt": "A ascensão e queda do Brazilian butt lift", "id": "a41", "resumo": ""}, {"en": "Nicki Minaj writhed her way through 2014’s “Anaconda” video, the “slim-thick” body had become a mainstream concept.", "sub": "Between 2011 and 2015, the number of gluteal fat-grafting procedures performed in the United States increased by 150 percent, according to a paper in the Aesthetic Surgery Journal.", "kicker": "", "secao": "Cultura", "autor": "", "page": 18, "cob": 1.0, "bloco": 94, "pt": "Nicki Minaj se contorceu no clipe de 'Anaconda' de 2014, e o corpo 'slim-thick' virou conceito mainstream", "id": "a42", "resumo": ""}, {"en": "But by 2023, even Kardashian’s influence couldn’t keep the landscape from shifting.", "sub": "Celebrities on Instagram were getting thinner, and no one needed surgery to emulate them; they had GLP-1s.", "kicker": "", "secao": "Cultura", "autor": "", "page": 18, "cob": 1.0, "bloco": 77, "pt": "Mas, em 2023, nem a influência de Kardashian impediu a mudança", "id": "a43", "resumo": ""}, {"en": "Patients seeking BBLs today are gravitating toward the “skinny,” toned-down versions.", "sub": "Newer versions capitalize on the BBL’s celebrity-endorsed cachet but appeal to evolving tastes, with verbiage varying by place.", "kicker": "", "secao": "Cultura", "autor": "", "page": 18, "cob": 0.91, "bloco": 53, "pt": "Pacientes que buscam BBLs hoje preferem versões mais 'magras' e discretas", "id": "a44", "resumo": ""}, {"en": "The BBL is inherently ripe fodder, if only for how conspicuously it invites attention.", "sub": "But SNL mining it for an easy punch line feels like a postmortem, a consensus that something once deemed aspirational is now low-hanging fruit.", "kicker": "", "secao": "Cultura", "autor": "", "page": 18, "cob": 1.0, "bloco": 29, "pt": "O BBL é naturalmente polêmico, mesmo só por chamar atenção de forma tão óbvia", "id": "a45", "resumo": ""}, {"en": "Dear Miss Manners: The past couple years, for Thanksgiving and Christmas dinners, my wife and I switched from using traditional dishes to designer oval paper plates and plasticware, all in an effort to ease cleanup.", "sub": "This Thanksgiving, my brother brought his own dishes and utensils for his use. Then at Christmas, he brought settings for everybody (six total) and reset our whole table without us knowing.", "kicker": "Miss Manners", "secao": "Cultura", "autor": "Judith Martin", "page": 18, "cob": 1.0, "bloco": 49, "pt": "Querida Miss Manners: Nos últimos anos, trocamos pratos tradicionais por descartáveis elegantes", "id": "a46", "resumo": ""}, {"en": "Dear Miss Manners: I’ve just come through a painful, abusive divorce, and I have decided to uproot my life and make a fresh start in a coastal city.", "sub": "Family members have been supportive, and I appreciate their probing questions, which I know are meant to help me prepare for my move and assuage any concerns they may have about it.", "kicker": "Miss Manners", "secao": "Cultura", "autor": "Judith Martin", "page": 18, "cob": 1.0, "bloco": 42, "pt": "Querida Miss Manners: Saí de um divórcio abusivo e vou recomeçar em uma cidade litorânea", "id": "a47", "resumo": ""}, {"en": "Dear Miss Manners: My old boss from last year sent me a Christmas gift? Is it customary for me to reciprocate?", "sub": "We keep in touch, and I see him and his wife at professional meetings. Now that I left the company, I was surprised I received a gift?", "kicker": "Miss Manners", "secao": "Cultura", "autor": "Judith Martin", "page": 18, "cob": 1.0, "bloco": 30, "pt": "Querida Miss Manners: Meu ex-chefe me enviou um presente de Natal. Devo retribuir?", "id": "a48", "resumo": ""}, {"en": "Friendship is at the core of Argentine duo Ca7riel and Paco Amoroso", "sub": "demands of touring, press interviews and maintaining the success that they had spent years working toward. The duo took a short break from music. Then Sting called.", "kicker": "AMOROSO FROM B1", "secao": "Vida e artes", "autor": null, "page": 19, "cob": 1.0, "bloco": 37, "pt": "Amizade é a base da dupla argentina Ca7riel e Paco Amoroso", "id": "a49", "resumo": ""}, {"en": "‘Jumanji: Open World’ has some game performances, but the story is weak", "sub": "at a diner when ostriches begin streaming down the street. 'Open World' begins with 'Jumanji' emerging into their small-town New Hampshire world. A heating repairman has accidentally turned the teleporting console back on. The gang realizes they must go back into the game, only their initial plans go awry.", "kicker": "‘JUMANJI’ FROM B1", "secao": "Vida e artes", "autor": null, "page": 19, "cob": 1.0, "bloco": 64, "pt": "'Jumanji: Open World' tem boas atuações, mas a história é fraca", "id": "a50", "resumo": ""}, {"en": "It feels like I have everything going for me, but I can’t help but feel lonely", "sub": "Adapted from an online discussion. Dear Carolyn: I turn 30 this year, and I have a constant feeling of dread. On paper, there is so much I should be happy about — great friends, family, super intense but fulfilling job in the best city in the world. For now, I’ve reached my academic and professional goals. I have a very full life.", "kicker": "Carolyn", "secao": "Vida e artes", "autor": "Carolyn Hax", "page": 19, "cob": 1.0, "bloco": 35, "pt": "Parece que tenho tudo, mas não consigo evitar a solidão", "id": "a51", "resumo": ""}, {"en": "Play more games online", "sub": "We have more than 100 card, puzzle and word games to challenge you.", "kicker": "", "secao": "Entertainment", "autor": "", "page": 22, "cob": 1.0, "bloco": 13, "pt": "Jogue mais games online", "id": "a52", "resumo": ""}, {"en": "Good Morning Christmas!", "sub": "", "kicker": "", "secao": "Entertainment", "autor": "", "page": 22, "cob": 1.0, "bloco": 23, "pt": "Bom Dia Natal!", "id": "a53", "resumo": ""}, {"en": "Christmas at Grand Valley", "sub": "", "kicker": "", "secao": "Entertainment", "autor": "", "page": 22, "cob": 1.0, "bloco": 13, "pt": "Natal no Grand Valley", "id": "a54", "resumo": ""}, {"en": "Once Upon a Holiday", "sub": "", "kicker": "", "secao": "Entertainment", "autor": "", "page": 22, "cob": 1.0, "bloco": 10, "pt": "Era Uma Vez um Feriado", "id": "a55", "resumo": ""}, {"en": "Catching on quickly", "sub": "Commanders wide receiver Williams has taken on a major role as a rookie", "kicker": "SPORT", "secao": "Esportes", "autor": "BY TASHAN REED", "page": 23, "cob": 1.0, "bloco": 9, "pt": "Aprendendo rápido", "id": "a56", "resumo": ""}, {"en": "Dukes prepare for clash with depleted Panthers", "sub": "JMU looks to reach 10 wins for 10th time beside Green Monster", "kicker": "SPORT", "secao": "Esportes", "autor": "BY JUSTIN GUERRIERO", "page": 23, "cob": 1.0, "bloco": 46, "pt": "Dukes se preparam para confronto com Panthers enfraquecidos", "id": "a57", "resumo": ""}, {"en": "Breaking down how U-Va. can beat Northwestern — or vice versa", "sub": "Ground game could give the Cavs a leg up in NYC", "kicker": "SPORT", "secao": "Esportes", "autor": "BY GreG Mapia", "page": 23, "cob": 1.0, "bloco": 46, "pt": "Analisando como U-Va. pode vencer Northwestern — ou vice-versa", "id": "a58", "resumo": ""}, {"en": "This time, San Antonio holds off N.Y. comeback", "sub": "Wembanyama dominates in Finals rematch", "kicker": "THE DAY IN SPORTS", "secao": "Esportes", "autor": "BY Br1AN MAHONEY Associated Press", "page": 24, "cob": 1.0, "bloco": 46, "pt": "Desta vez, San Antonio segura reação de N.Y.", "id": "a59", "resumo": ""}, {"en": "Evans, Samuel are out for 49ers vs. Chiefs", "sub": "Wide receivers Mike Evans and Deebo Samuel will miss the San Francisco 49ers’ game Sunday against the Kansas City Chiefs because of injuries.", "kicker": "PRO FOOTBALL", "secao": "Esportes", "autor": "", "page": 24, "cob": 1.0, "bloco": 42, "pt": "Evans e Samuel estão fora para 49ers vs. Chiefs", "id": "a60", "resumo": ""}, {"en": "Battle of East’s best turns into a blowout", "sub": "Jayson Tatum scored 30 points with nine assists, and the Boston Celtics their regular season winning streak to 11 games by dismantling the visiting Miami Heat, 131-85, in a matchup of the East’s top two teams.", "kicker": "PRO BASKETBALL", "secao": "Esportes", "autor": "", "page": 24, "cob": 1.0, "bloco": 24, "pt": "Batalha dos melhores do Leste vira goleada", "id": "a61", "resumo": ""}, {"en": "After latest KO, Paul says he isn’t retiring", "sub": "It didn’t take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumbe in their Christmas Eve fight.", "kicker": "BOXING", "secao": "Esportes", "autor": "From news services", "page": 24, "cob": 1.0, "bloco": 27, "pt": "Após último nocaute, Paul diz que não vai se aposentar", "id": "a62", "resumo": ""}, {"en": "Chicago locks up a playoff spot — and takes a bite out of Green Bay's hopes", "sub": "Swift scores two TDs to help avenge earlier loss", "kicker": "PROFE", "secao": "Esportes", "autor": "BY JAY COHEN Associated Press", "page": 25, "cob": 1.0, "bloco": 18, "pt": "Chicago garante vaga nos playoffs — e prejudica esperanças de Green Bay", "id": "a63", "resumo": ""}, {"en": "Buffalo seizes the inside track to AFC’s top seed with an Allen-fueled rally", "sub": "Late strike to Moore ends Denver's record run", "kicker": "BS", "secao": "Esportes", "autor": "BY ARNIE STAPLETON Associated Press", "page": 25, "cob": 1.0, "bloco": 32, "pt": "Buffalo assume vantagem na briga pelo melhor seed da AFC com virada de Allen", "id": "a64", "resumo": ""}, {"en": "As a rookie, Commanders’ Williams has looked like anything but", "sub": "Overcoming complacency", "kicker": "COMMANDERS", "secao": "Esportes", "autor": "", "page": 26, "cob": 1.0, "bloco": 57, "pt": "Como calouro, Williams dos Commanders não parece um", "id": "a65", "resumo": ""}, {"en": "JMU eyes 10th victory at Fenway Bowl", "sub": "", "kicker": "JMU", "secao": "Esportes", "autor": "", "page": 26, "cob": 1.0, "bloco": 22, "pt": "JMU mira 10ª vitória no Fenway Bowl", "id": "a66", "resumo": ""}, {"en": "Cavs look to earn their stripes", "sub": "", "kicker": "CAVALIERS", "secao": "Esportes", "autor": "", "page": 26, "cob": 0.8, "bloco": 13, "pt": "Cavs buscam provar seu valor", "id": "a67", "resumo": ""}, {"en": "Federal judge dismissed Trump suit over Md. law", "sub": "The Justice Department is pursuing a nationwide legal campaign — suing 24 states and Washington, D.C. — to overturn state laws that provide in-state tuition and state financial aid to undocumented students.", "kicker": "ADMINISTRATION SEEKS NATIONWIDE BAN", "secao": "Metro", "autor": "", "page": 28, "cob": 1.0, "bloco": 47, "pt": "Juiz federal rejeita processo de Trump sobre lei de Md.", "id": "a68", "resumo": ""}, {"en": "A 250th anniversary migrates south", "sub": "Mt. Vernon hosts reenactment of Washington crossing the Delaware", "kicker": "", "secao": "Metro", "autor": "BY KaLiE WALKER", "page": 28, "cob": 1.0, "bloco": 32, "pt": "Um 250º aniversário migra para o sul", "id": "a69", "resumo": ""}, {"en": "The fate of the East", "sub": "After considering alternatives that would preserve public access to East Potomac Park’s waterfront and other popular features, the National Park Service is sticking with President Donald Trump’s preferred plan to transform the golf course — a proposal that has drawn widespread public opposition.", "kicker": "local political", "secao": "Metro", "autor": "By Rick MAEsE", "page": 28, "cob": 1.0, "bloco": 9, "pt": "O destino do Leste", "id": "a70", "resumo": ""}, {"en": "Doctor shot in parking lot at Reston Hospital", "sub": "A doctor shot in a parking lot outside the Reston Hospital Center’s emergency department Wednesday afternoon was targeted in a “premeditated murder plan” by a man who blamed him for his ongoing medical problems, officials with the Fairfax County Police Department said Thursday.", "kicker": "", "secao": "Metro", "autor": "BY JUAN BENN JR.", "page": 28, "cob": 1.0, "bloco": 17, "pt": "Médico baleado em estacionamento do Reston Hospital", "id": "a71", "resumo": ""}, {"en": "Mount Vernon holds a reenactment of Washington crossing Delaware in 1776", "sub": "The Continental Army was losing ground to the British at the end of 1776, but the gambit that led to the surprise attack against the Hessians turned the tide of the war.", "kicker": "", "secao": "Local", "autor": "", "page": 29, "cob": 0.88, "bloco": 30, "pt": "Mount Vernon realiza encenação de Washington cruzando o Delaware em 1776", "id": "a72", "resumo": ""}, {"en": "Officials pushing golf course admit it would limit access to East Potomac Park", "sub": "", "kicker": "", "secao": "Local", "autor": "", "page": 29, "cob": 1.0, "bloco": 36, "pt": "Autoridades que promovem campo de golfe admitem que limitaria acesso ao East Potomac Park", "id": "a73", "resumo": ""}, {"en": "Take notice that the United States has filed a proposed Final Judgment In a civil antitrust case in the United States District Court the District of Columbia, United states of America and State of Texas v. General Technologies, inc, GTI C, et al", "sub": "Action No. 1:26-cv-4215. On December 1, 2026, the United States filed a Complaint alleging that GT's acquisitions of Precision-Haye: national and PAs violated Section 2 of the Sherman Act. 15 US:", "kicker": "Legal Notices", "secao": "Legal notices", "autor": "", "page": 31, "cob": 1.0, "bloco": 45, "pt": "EUA apresentam proposta de Sentença Final em caso antitruste contra General Technologies, Inc., GTI C, et al", "id": "a74", "resumo": ""}, {"en": "The object of this action is to quiet title to the real property which is the subject of the Complaint to Quiet Title filed by Plaintiff, Maurice Hill, on August 14,2026.", "sub": "", "kicker": "Legal Notices", "secao": "Legal notices", "autor": "", "page": 31, "cob": 1.0, "bloco": 24, "pt": "Objeto da ação é resolver disputa de propriedade em caso movido por Maurice Hill", "id": "a75", "resumo": ""}, {"en": "Fairfax police: Alleged shooter in hospital parking lot had a medical grievance", "sub": "Police recovered a pair of semiautomatic pistols from the shooter; a bullet casing, pocketknife and hammer from the scene; and an AR-15 with two 30-round capacity magazines in the suspect’s vehicle.", "kicker": "", "secao": "Crime", "autor": "", "page": 32, "cob": 1.0, "bloco": 26, "pt": "Polícia de Fairfax: atirador em estacionamento de hospital tinha queixa médica", "id": "a76", "resumo": ""}, {"en": "State college tuition for undocumented immigrants is upheld in Maryland", "sub": "The Maryland Dream Act, a measure voters approved in 2012, allows students who graduated from a Maryland high school and filed income tax returns in the state to qualify for in-state tuition, regardless of their immigration status.", "kicker": "", "secao": "Crime", "autor": "", "page": 32, "cob": 1.0, "bloco": 50, "pt": "Ensino superior estadual para imigrantes indocumentados é mantido em Maryland", "id": "a77", "resumo": ""}];
+const EDICAO = "WaPo|26/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', (it.en || it.pt).slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      if (it.en) { const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en; txt.appendChild(en); }
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(pt);
+      if (it.resumo) { const rz = document.createElement('div'); rz.className = 'resumo'; rz.textContent = it.resumo; txt.appendChild(rz); }
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "26/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
