@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Times — índice da edição 28/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+.resumo{font-size:13px;line-height:1.45;color:#6f6a63;margin-top:3px}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">Financial Times <a href="https://chlima123.github.io/banca-form/publicacoes/" style="color:#cfc9bf;text-decoration:none;border:1px solid #4a4742;border-radius:2px;padding:5px 8px;margin-left:10px;letter-spacing:.1em">← todas as publicações</a></div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 28/12/2026 · 40 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 40 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  Financial Times · edição de 28/12/2026 · índice com 40 itens, gerado a partir do PDF da banca
+  (<code>FT US ²⁸¹²²⁰²⁶.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"en": "Value stocks outpace growth shares by most in years as tech jitters grip Wall St", "sub": "Steady earners beat high-flyers e Fear of AI slowdown e Rates add uncertainty e Investors seek refuge", "kicker": "", "secao": "Empresas e mercados", "autor": "EMILY HERBERT — LONDON", "page": 1, "cob": 1.0, "bloco": 35, "pt": "Ações de valor superam as de crescimento pela maior margem em anos enquanto temores com tecnologia assombram Wall St", "id": "a01", "resumo": ""}, {"en": "Rate rises and inflation put house prices into reverse", "sub": "Property prices surged after the Covid pandemic as low mortgage rates and a hunger for living space fuelled growth. But in big economies including China and the US, as well as others ranging from Canada to Indonesia and Europe, houses are now on their longest losing streak on record, as borrowing costs and inflation bear down on property values.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 1, "cob": 1.0, "bloco": 54, "pt": "Altas de juros e inflação colocam preços de imóveis em queda", "id": "a02", "resumo": ""}, {"en": "Talent battle spurs litigation boutiques to hand junior lawyers $320,000 bonus", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "SUZI RING — LONDON", "page": 1, "cob": 1.0, "bloco": 41, "pt": "Batalha por talentos leva boutiques de litígio a oferecer bônus de US$ 320 mil para jovens advogados", "id": "a03", "resumo": ""}, {"en": "Global house prices hit longest slump since 2008", "sub": "Rate rises and budget strains have piled pressure on property markets in many big economies", "kicker": "", "secao": "Empresas e mercados", "autor": "SAM FLEMING AND VALENTINA ROMEI — LONDON", "page": 2, "cob": 1.0, "bloco": 48, "pt": "Preços globais de imóveis enfrentam maior queda desde 2008", "id": "a04", "resumo": ""}, {"en": "Washington eyes $45bn windfall from Europe ban on Russian LNG", "sub": "", "kicker": "", "secao": "Economia", "autor": "LAURA DUBOIS AND HENRY FOY — BRUSSELS", "page": 2, "cob": 1.0, "bloco": 47, "pt": "Washington mira lucro de US$ 45 bi com proibição europeia a GNL russo", "id": "a05", "resumo": ""}, {"en": "Incoming ECB president faces ‘baptism of fire’ over public debt", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "OLAF STORBECK — FRANKFURT", "page": 2, "cob": 1.0, "bloco": 38, "pt": "Futuro presidente do BCE enfrenta 'batismo de fogo' sobre dívida pública", "id": "a06", "resumo": ""}, {"en": "Kremlin’s war against Ukraine spills across Nato borders", "sub": "Drone crashes and airspace violations highlight growing threat of escalation", "kicker": "", "secao": "Internacional", "autor": "CHARLES CLOVER, FABRICE DEPREZ AND ANASTASIA STOGNEI", "page": 3, "cob": 1.0, "bloco": 56, "pt": "Guerra do Kremlin contra Ucrânia ultrapassa fronteiras da Otan", "id": "a07", "resumo": ""}, {"en": "Hizbollah chief killed in Israeli air strike", "sub": "Commander targeted near Beirut as protests against Eisenkot turn violent", "kicker": "Middle East", "secao": "Internacional", "autor": "Neri Zilber — Tel Aviv", "page": 4, "cob": 1.0, "bloco": 24, "pt": "Chefe do Hizbollah morto em ataque aéreo israelense", "id": "a08", "resumo": ""}, {"en": "Iranian women take stand against ban on singing", "sub": "A new generation of artists is challenging restrictions dating back to the 1979 revolution", "kicker": "Human rights. Regime arrests", "secao": "Internacional", "autor": "Bita Ghaffari — Tehran", "page": 4, "cob": 1.0, "bloco": 37, "pt": "Mulheres iranianas se manifestam contra proibição de cantar", "id": "a09", "resumo": ""}, {"en": "China set to collect record income tax of $300bn after targeting rich", "sub": "", "kicker": "East Asia", "secao": "Internacional", "autor": "Joe Leahy — Beijing, Haohsiang Ko — Hong Kong", "page": 4, "cob": 1.0, "bloco": 28, "pt": "China deve arrecadar imposto de renda recorde de US$ 300 bi após mirar nos ricos", "id": "a10", "resumo": ""}, {"en": "Turkish insults are no laughing matter as abuse laws become tool of state suppression", "sub": "", "kicker": "Defamation", "secao": "Internacional", "autor": "John Paul Rathbone — Istanbul", "page": 4, "cob": 1.0, "bloco": 24, "pt": "Insultos turcos não são piada com leis de abuso virando ferramenta de repressão estatal", "id": "a11", "resumo": ""}, {"en": "Asset manager dealmaking at record high as pressures rise", "sub": "Transactions hit $80.4bn this year. Lower margins trigger consolidation", "kicker": "Companies & Markets", "secao": "Empresas e mercados", "autor": "Harriet Agnew", "page": 5, "cob": 1.0, "bloco": 25, "pt": "Fusões de gestoras de ativos em recorde com aumento de pressões", "id": "a12", "resumo": ""}, {"en": "Cutting edge Swiss Army knife regears for 3D printing and mushrooms after Trump tariff hit", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "Mercedes Ruehl", "page": 5, "cob": 1.0, "bloco": 46, "pt": "Canivete suíço de ponta se reinventa para impressão 3D e cogumelos após tarifa de Trump", "id": "a13", "resumo": ""}, {"en": "Amazon falls further behind in satellite race with Starlink", "sub": "", "kicker": "", "secao": "Ciência e tecnologia", "autor": "Rafe Rosner-Uddin", "page": 5, "cob": 1.0, "bloco": 29, "pt": "Amazon fica ainda mais para trás em corrida por satélites com Starlink", "id": "a14", "resumo": ""}, {"en": "Year of quirky tax disputes spotlights complexity of UK law", "sub": "Judges grappled with difficult questions over sheep, takeaway chicken and boxes of rubbish", "kicker": "Financial services", "secao": "Empresas e mercados", "autor": "Alistair Gray and Jamie John", "page": 5, "cob": 1.0, "bloco": 43, "pt": "Ano de disputas tributárias excêntricas destaca complexidade da lei britânica", "id": "a15", "resumo": ""}, {"en": "'Made in China' brands take on Europe's luxury establishment", "sub": "FT series Insurgent domestic groups are increasing their market share", "kicker": "COMPANIES & MARKETS", "secao": "Empresas e mercados", "autor": "WILLIAM LANGLEY — GUANGZHOU, ADRIENNE KLASA — PARIS, THOMAS HALE — SHANGHAI", "page": 6, "cob": 0.71, "bloco": 30, "pt": "Marcas 'Made in China' desafiam establishment de luxo europeu", "id": "a16", "resumo": ""}, {"en": "High-end yachts hit by wave of cyber attacks", "sub": "", "kicker": "Technology", "secao": "Ciência e tecnologia", "autor": "JOSH SPERO — LONDON", "page": 6, "cob": 1.0, "bloco": 20, "pt": "Iates de luxo atingidos por onda de ciberataques", "id": "a17", "resumo": ""}, {"en": "Trader warns of food ‘Balkanisation’", "sub": "Olam Agri boss says rival US and China supply blocs are reshaping wider market", "kicker": "Commodities", "secao": "Empresas e mercados", "autor": "Susannah Savage — Singapore", "page": 8, "cob": 0.75, "bloco": 20, "pt": "Trader alerta para 'balcanização' de alimentos", "id": "a18", "resumo": ""}, {"en": "Wine investors toast gains after three-year dip", "sub": "Prices for high-end burgundies and vintage champagnes rally, helped by Burry endorsement", "kicker": "Food & beverage", "secao": "Empresas e mercados", "autor": "Laurence Fletcher and Alan Livsey", "page": 8, "cob": 1.0, "bloco": 47, "pt": "Investidores em vinho brindam ganhos após três anos de queda", "id": "a19", "resumo": ""}, {"en": "KPMG global chiefs approve bailout of scandal-hit Australia unit", "sub": "", "kicker": "Financial services", "secao": "Empresas e mercados", "autor": "Ellesheva Kissin — London Stephen Foley — New York", "page": 8, "cob": 1.0, "bloco": 35, "pt": "Líderes globais da KPMG aprovam resgate da unidade australiana atingida por escândalo", "id": "a20", "resumo": ""}, {"en": "Could the NHS pension be its secret weapon to retain staff?", "sub": "Better awareness of the generous schemes could stop health service staff leaving.", "kicker": "WORK & CAREERS", "secao": "Work & careers", "autor": "Sarah Neville", "page": 13, "cob": 1.0, "bloco": 22, "pt": "A aposentadoria do NHS poderia ser sua arma secreta para reter funcionários?", "id": "a21", "resumo": ""}, {"en": "When the bosses ordering a return to the office dont want to go back", "sub": "Some senior executives are adapting their lifestyle to juggle work and family with more commuting.", "kicker": "Work from home", "secao": "Work & careers", "autor": "Emma Dunkley", "page": 13, "cob": 1.0, "bloco": 25, "pt": "Quando os chefes que ordenam o retorno ao escritório não querem voltar", "id": "a22", "resumo": ""}, {"en": "Why sleep is a leadership superpower", "sub": "", "kicker": "", "secao": "Work & careers", "autor": "Isabel Berwick", "page": 13, "cob": 1.0, "bloco": 22, "pt": "Por que o sono é um superpoder de liderança", "id": "a23", "resumo": ""}, {"en": "Tokyo offers joy of the big screen on a much smaller scale", "sub": "Set in charming buildings with left-field screenings, mini-cinemas offer a great introduction to Japan's culture, says Luke Georgiades", "kicker": "", "secao": "Vida e artes", "autor": "Luke Georgiades", "page": 14, "cob": 1.0, "bloco": 19, "pt": "Tóquio oferece a alegria da tela grande em uma escala muito menor", "id": "a24", "resumo": ""}, {"en": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body", "sub": "Experts warn that governments, health systems and industry are not ready for the consequences.", "kicker": "FT BIG READ. CLIMATE CHANGE", "secao": "Big Read", "autor": "Sarah Neville", "page": 15, "cob": 1.0, "bloco": 34, "pt": "Com 2027 prestes a ser o ano mais quente já registrado, cientistas começam a entender o impacto no corpo", "id": "a25", "resumo": ""}, {"en": "What if we all lived to 120?", "sub": "Four extra decades would reshape work, wealth — and the family Christmas", "kicker": "The FT View", "secao": "Opinião", "autor": null, "page": 16, "cob": 1.0, "bloco": 11, "pt": "E se todos vivêssemos até 120 anos?", "id": "a26", "resumo": ""}, {"en": "Why freedom comes from discipline", "sub": "The more that algorithms encroach on our lives, the more we need to arm ourselves against them", "kicker": "Opinion Society", "secao": "Opinião", "autor": "Jemima Kelly", "page": 16, "cob": 1.0, "bloco": 33, "pt": "Por que a liberdade vem da disciplina", "id": "a27", "resumo": ""}, {"en": "Making the case for a reformed but unelected House of Lords", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Rosanne Bostock", "page": 16, "cob": 1.0, "bloco": 30, "pt": "Argumentos a favor de uma Câmara dos Lordes reformada, mas não eleita", "id": "a28", "resumo": ""}, {"en": "Let’s hold Hamas to same standards we apply to Israel", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Baroness Noakes, Baroness Foster of Aghadrumsee, Lord Goldsmith of Richmond Park", "page": 16, "cob": 1.0, "bloco": 17, "pt": "Vamos cobrar do Hamas os mesmos padrões que aplicamos a Israel", "id": "a29", "resumo": ""}, {"en": "Regional predictions around the impact of El Niño are often unreliable", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Matthias Abold", "page": 16, "cob": 0.89, "bloco": 39, "pt": "Previsões regionais sobre o impacto do El Niño costumam ser pouco confiáveis", "id": "a30", "resumo": ""}, {"en": "What about a virtuous knowledge economy?", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Alkis Gounaris, Konstantinos Gravas", "page": 16, "cob": 1.0, "bloco": 28, "pt": "E se tivéssemos uma economia do conhecimento virtuosa?", "id": "a31", "resumo": ""}, {"en": "The path to a united Ireland recast as a Tolkien plotline", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Conor McCoole", "page": 16, "cob": 1.0, "bloco": 23, "pt": "O caminho para uma Irlanda unida reimaginado como um enredo de Tolkien", "id": "a32", "resumo": ""}, {"en": "P(doom) and the alarming guesswork behind AI policy", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Professor Siddartha Khastgir", "page": 16, "cob": 1.0, "bloco": 42, "pt": "P(doom) e os palpites alarmantes por trás da política de IA", "id": "a33", "resumo": ""}, {"en": "A 1694 tax meant to last four years still creates havoc", "sub": null, "kicker": "Letters", "secao": "Cartas ao editor", "autor": "Abhiram Pendharkar", "page": 16, "cob": 1.0, "bloco": 36, "pt": "Um imposto de 1694 que deveria durar quatro anos ainda causa estragos", "id": "a34", "resumo": ""}, {"en": "Politicians need to promise less and deliver more", "sub": "There has to be a shift from the politics of hope to the politics of Nike: just do it", "kicker": "Opinion", "secao": "Opinião", "autor": "Martin Sandbu", "page": 17, "cob": 1.0, "bloco": 30, "pt": "Políticos precisam prometer menos e entregar mais", "id": "a35", "resumo": ""}, {"en": "America the unexceptional", "sub": "Three of the biggest factors that gave the country its leg up in the world are now shifting", "kicker": "Opinion", "secao": "Opinião", "autor": "Rana Foroohar", "page": 17, "cob": 1.0, "bloco": 25, "pt": "América, a não excepcional", "id": "a36", "resumo": ""}, {"en": "Manchesterism (noun) Andy Burnham's devolutionist approach to politics", "sub": "The UK prime minister has leaned heavily on his tenure as Greater Manchester mayor to explain Labour’s new approach to government since his arrival in Downing Street this summer.", "kicker": "", "secao": "Opinião", "autor": "Lucy Fisher", "page": 17, "cob": 1.0, "bloco": 50, "pt": "Manchesterismo (substantivo): a abordagem devolucionista de Andy Burnham na política", "id": "a37", "resumo": ""}, {"en": "Why Pope Francis’ crusade against the Devil is a bestseller", "sub": "The late pontiff speaks to a present pervaded by metaphysical anxieties and a thirst for spirituality", "kicker": "", "secao": "Opinião", "autor": "Mattia Ferraresi", "page": 17, "cob": 1.0, "bloco": 44, "pt": "Por que a cruzada do Papa Francisco contra o Diabo é um best-seller", "id": "a38", "resumo": ""}, {"en": "Is talking to yourself still the first sign of madness?", "sub": "You must have noticed it. These little bits of discreet auricular tech mean we are surrounded by strangers ostensibly addressing us — even making eye contact — while having animated conversations with a horde of absent friends.", "kicker": "Business Life", "secao": "Empresas e mercados", "autor": "Kenneth Andersson", "page": 18, "cob": 1.0, "bloco": 31, "pt": "Falar sozinho ainda é o primeiro sinal de loucura?", "id": "a39", "resumo": ""}, {"en": "As Trump’s watchdogs step back, ambitious AGs step up", "sub": "State politicians, particularly attorneys-general, have stepped into the breach. While Democrats initially led the charge, Republicans are now picking up the baton on issues popular with voters.", "kicker": "", "secao": "Negócios", "autor": "Lex", "page": 18, "cob": 1.0, "bloco": 47, "pt": "Com os fiscais de Trump recuando, procuradores-gerais ambiciosos avançam", "id": "a40", "resumo": ""}];
+const EDICAO = "FT|28/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', (it.en || it.pt).slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      if (it.en) { const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en; txt.appendChild(en); }
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(pt);
+      if (it.resumo) { const rz = document.createElement('div'); rz.className = 'resumo'; rz.textContent = it.resumo; txt.appendChild(rz); }
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "28/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
