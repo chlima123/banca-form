@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Times — índice da edição 31/12/2026</title>
+<style>
+  :root{
+    --tinta:#141414; --papel:#f7f5f1; --papel2:#ffffff; --fio:#d9d3c7;
+    --cinza:#6b6660; --destaque:#8c1d18; --ok:#1f6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font-family:Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;
+       padding-bottom:96px}
+  header.topo{background:#111;color:#fff;padding:20px 0 16px;border-bottom:4px solid var(--destaque)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .veiculo{font:600 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+           letter-spacing:.22em;text-transform:uppercase;color:#cfc9bf}
+  header h1{font-size:31px;line-height:1.12;margin:10px 0 6px;font-weight:700}
+  header .sub{font:400 13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#b8b2a8}
+  .intro{margin:26px 0 8px;font-size:16.5px;line-height:1.55}
+  .intro b{font-weight:700}
+  .aviso{margin:12px 0 24px;padding:12px 14px;background:#fffdf7;border:1px solid var(--fio);
+         border-left:3px solid var(--destaque);font-size:14px;line-height:1.5;color:#4a453f;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+         margin:0 0 14px;font:400 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--cinza)}
+  .barra button{background:none;border:1px solid var(--fio);border-radius:2px;padding:7px 11px;
+                font:500 12.5px/1 inherit;color:#3a3632;cursor:pointer}
+  .barra button:hover{background:#efece5}
+  section.secao{margin:0 0 26px}
+  h2.secao-tit{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+               letter-spacing:.15em;text-transform:uppercase;color:var(--destaque);
+               margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--fio)}
+  label.item{display:grid;grid-template-columns:26px 1fr 58px;gap:12px;align-items:start;
+             background:var(--papel2);border:1px solid var(--fio);border-radius:2px;
+             padding:13px 14px;margin:0 0 8px;cursor:pointer;transition:background .12s,border-color .12s}
+  label.item:hover{border-color:#bdb4a3}
+  label.item.on{background:#fffdf4;border-color:var(--destaque);box-shadow:inset 3px 0 0 var(--destaque)}
+  label.item input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--destaque);cursor:pointer}
+  .en{font-size:16px;line-height:1.4;font-weight:600}
+  .pt{font-size:14px;line-height:1.45;color:#4c4741;margin-top:5px;font-style:italic}
+.resumo{font-size:13px;line-height:1.45;color:#6f6a63;margin-top:3px}
+  .pag{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#8a8378;
+       text-align:right;padding-top:4px;letter-spacing:.04em}
+  .entrega{margin:30px 0 0;background:#111;color:#fff;border-radius:2px;padding:18px 18px 20px}
+  .entrega h3{font:600 11.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.16em;
+              text-transform:uppercase;color:#cfc9bf;margin:0 0 12px}
+  .canais{display:flex;flex-wrap:wrap;gap:10px}
+  .canais label{display:flex;gap:9px;align-items:center;background:#1d1d1d;border:1px solid #333;
+                border-radius:2px;padding:11px 13px;cursor:pointer;font:400 14px/1.3 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .canais label.on{border-color:#c8a35a;background:#242017}
+  .canais input{width:17px;height:17px;accent-color:#c8a35a}
+  .canais small{display:block;color:#a9a29a;font-size:11.5px;margin-top:2px}
+  textarea{width:100%;margin-top:12px;min-height:64px;background:#1d1d1d;color:#fff;border:1px solid #333;
+           border-radius:2px;padding:10px;font:400 14px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;resize:vertical}
+  textarea::placeholder{color:#7d7770}
+  .rodape{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #111;
+          padding:12px 0;z-index:20}
+  .rodape .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .cont{font:600 13.5px/1.2 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b2825}
+  .cont span{color:var(--destaque)}
+  button.enviar{background:var(--destaque);color:#fff;border:0;border-radius:2px;
+                padding:14px 26px;font:600 14px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                letter-spacing:.03em;cursor:pointer}
+  button.enviar:hover{background:#a2241e}
+  button.enviar:disabled{opacity:.55;cursor:default}
+  .recibo{max-width:900px;margin:40px auto;padding:26px 24px;background:#fff;border:1px solid var(--fio);
+          border-top:3px solid var(--ok);display:none}
+  .recibo h2{font-size:24px;margin:0 0 10px}
+  .recibo p{font-size:15.5px;line-height:1.55;margin:8px 0}
+  .recibo code{font:500 13px/1.4 ui-monospace,Menlo,monospace;background:#f2efe9;padding:2px 6px}
+  .erro{max-width:900px;margin:16px auto 0;padding:14px 16px;background:#fdf1ef;
+        border:1px solid #e3b7b1;color:#7d1b13;font:400 14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;display:none}
+  footer.rodape-doc{max-width:900px;margin:34px auto 0;padding:0 20px 20px;color:#8a8378;
+        font:400 12px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  @media (max-width:560px){
+    header h1{font-size:24px}
+    label.item{grid-template-columns:24px 1fr;gap:10px}
+    .pag{grid-column:2;text-align:left;padding-top:0}
+    .cont{font-size:12.5px}
+    button.enviar{width:100%;padding:15px}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <div class="veiculo">Financial Times <a href="https://chlima123.github.io/banca-form/publicacoes/" style="color:#cfc9bf;text-decoration:none;border:1px solid #4a4742;border-radius:2px;padding:5px 8px;margin-left:10px;letter-spacing:.1em">← todas as publicações</a></div>
+    <h1>Índice da edição — escolha o que traduzir</h1>
+    <div class="sub">Edição de 31/12/2026 · 64 itens · índice bilíngue (EN / PT)</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="intro">Marque os artigos que você quer <b>na íntegra em português</b> e escolha onde receber.
+  A tradução é feita a partir da edição impressa (PDF da banca), não do site — corpo integral, sem paywall.</p>
+  <div class="aviso">A resposta cai direto na fila de tradução: em poucos minutos o texto completo chega no
+  canal escolhido. Pedido com vários artigos vira <b>um único e-mail</b> (um capítulo por matéria).</div>
+
+  <div class="barra">
+    <div id="resumo-barra">Nenhum artigo selecionado</div>
+    <div>
+      <button type="button" onclick="marcarTodos(true)">Marcar todos</button>
+      <button type="button" onclick="marcarTodos(false)">Limpar</button>
+    </div>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="erro" id="erro"></div>
+
+  <div class="entrega">
+    <h3>Como você quer receber</h3>
+    <div class="canais">
+      <label id="lab-email"><input type="checkbox" id="canal-email" checked>
+        <span>E-mail<small>charles.santos.lima@gmail.com</small></span></label>
+      <label id="lab-kindle"><input type="checkbox" id="canal-kindle">
+        <span>Kindle<small>DOCX com quebra de página por matéria</small></span></label>
+    </div>
+    <textarea id="nota" placeholder="Observação (opcional): glossário, trecho específico, formato…"></textarea>
+  </div>
+</div>
+
+<div class="rodape">
+  <div class="wrap">
+    <div class="cont"><span id="n-sel">0</span> de 64 artigos selecionados</div>
+    <button class="enviar" id="btn" onclick="enviar()">Enviar pedido de tradução</button>
+  </div>
+</div>
+
+<div class="recibo" id="recibo">
+  <h2>Pedido registrado</h2>
+  <p id="recibo-txt"></p>
+  <p style="color:#6b6660;font-size:14px">Pode fechar esta página. Você recebe a tradução assim que ela sair da fila.</p>
+</div>
+
+<footer class="rodape-doc">
+  Financial Times · edição de 31/12/2026 · índice com 64 itens, gerado a partir do PDF da banca
+  (<code>FT US ³¹¹²²⁰²⁶.pdf</code>). Títulos traduzidos por IA; a tradução integral é feita artigo por artigo,
+  na ordem do original, com glossário e nota de método.
+</footer>
+
+<script>
+const ITENS = [{"en": "Five tech giants’ $1.2tn spending", "sub": "Poised to dwarf rest of S&P 500", "kicker": "", "secao": "Empresas e mercados", "autor": "Joshua Franklin", "page": 1, "cob": 1.0, "bloco": 33, "pt": "Cinco gigantes da tecnologia gastam US$ 1,2 tri", "id": "a01", "resumo": ""}, {"en": "Child enthroned China warns Mongolia over 11-year-old’s elevation as top Buddhist leader", "sub": "", "kicker": "", "secao": "Internacional", "autor": "Byambasuren Byamba-Ochir/AFP", "page": 1, "cob": 0.91, "bloco": 43, "pt": "China alerta Mongólia sobre entronização de criança de 11 anos como líder budista", "id": "a02", "resumo": ""}, {"en": "Gucci owner's boss sorry for dubbing high-roller clients ‘cows to be milked’", "sub": "", "kicker": "", "secao": "Empresas e mercados", "autor": "Silvia Sciorilli Borrelli", "page": 1, "cob": 1.0, "bloco": 63, "pt": "Chefe da dona da Gucci pede desculpas por chamar clientes ricos de 'vacas a serem ordenhadas'", "id": "a03", "resumo": ""}, {"en": "China closer to Taiwan strike, says Pentagon", "sub": "Study claims PLA making progress on options for forcible unification", "kicker": "East Asia", "secao": "Internacional", "autor": "Jacob Judah", "page": 2, "cob": 1.0, "bloco": 29, "pt": "Pentagon diz que China está mais perto de atacar Taiwan", "id": "a04", "resumo": ""}, {"en": "US fails to loosen Beijing's grip on DR Congo mines", "sub": "A year after Trump deal with Kinshasa, there has been little progress in securing minerals", "kicker": "Central Africa. Resources", "secao": "Internacional", "autor": "William Wallis", "page": 2, "cob": 1.0, "bloco": 23, "pt": "EUA não conseguem afrouxar controle da China sobre minas da RD Congo", "id": "a05", "resumo": ""}, {"en": "North Korean leader Kim reveals he has ‘good feelings’ for Trump", "sub": "", "kicker": "Nuclear push", "secao": "Internacional", "autor": "Song Jung-a", "page": 2, "cob": 1.0, "bloco": 33, "pt": "Líder norte-coreano Kim revela ter 'bons sentimentos' por Trump", "id": "a06", "resumo": ""}, {"en": "Turkey sheds Russian missiles to open door for American jets", "sub": "", "kicker": "Deal hopes", "secao": "Internacional", "autor": "Ayla Jean Yackley", "page": 2, "cob": 1.0, "bloco": 30, "pt": "Turquia abandona mísseis russos para abrir porta a jatos americanos", "id": "a07", "resumo": ""}, {"en": "Moscow hits Ukraine's power and water ahead of ceasefire", "sub": "", "kicker": "Barrage", "secao": "Internacional", "autor": "Fabrice Deprez", "page": 2, "cob": 1.0, "bloco": 44, "pt": "Moscou ataca energia e água da Ucrânia antes de cessar-fogo", "id": "a08", "resumo": ""}, {"en": "Irish castles in high demand as ultra-rich seek ‘fairy tale factor’", "sub": "Hunger for historical properties grows despite national housing market crisis", "kicker": "INTERNATIONAL", "secao": "Internacional", "autor": "JUDE WEBBER — DUBLIN", "page": 3, "cob": 1.0, "bloco": 36, "pt": "Castelos irlandeses em alta demanda enquanto ultra-ricos buscam 'fator conto de fadas'", "id": "a09", "resumo": ""}, {"en": "US debt crisis may be only way to force fiscal reform, warns senator", "sub": "", "kicker": "Budget committee", "secao": "Empresas e mercados", "autor": "DEREK BROWER — WASHINGTON CLAIRE JONES — LONDON", "page": 4, "cob": 1.0, "bloco": 35, "pt": "Senador dos EUA alerta que crise da dívida pode ser única forma de forçar reforma fiscal", "id": "a10", "resumo": ""}, {"en": "Iran claims Israel killed scientist near Tehran", "sub": "", "kicker": "Covert operations", "secao": "Internacional", "autor": "NAJMEH BOZORGMEHR — TEHRAN NERI ZILBER — TEL AVIV", "page": 4, "cob": 1.0, "bloco": 47, "pt": "Irã acusa Israel de assassinar cientista perto de Teerã", "id": "a11", "resumo": ""}, {"en": "UAE orders trial of co-pilot in hijack incident", "sub": "", "kicker": "Terrorism charges", "secao": "Internacional", "autor": "NICOLAS PARASIE — DUBAI", "page": 4, "cob": 1.0, "bloco": 17, "pt": "Emirados Árabes ordenam julgamento de co-piloto em incidente de sequestro", "id": "a12", "resumo": ""}, {"en": "Soros rejig puts $28bn family fund in hands of OSF network", "sub": "Philanthropy non-profit given control Billionaire’s biggest change in a decade", "kicker": "Companies & Markets", "secao": "Empresas e mercados", "autor": "AMELIA POLLARD — NEW YORK.", "page": 5, "cob": 1.0, "bloco": 35, "pt": "Reorganização de Soros coloca fundo familiar de US$ 28 bi nas mãos da rede OSF", "id": "a13", "resumo": ""}, {"en": "Slam dunk Tech investors power sports team takeover surge as deals reach record $62.3bn", "sub": "The $12.5bn acquisition of the Los Angeles Lakers in August set a record for sports team deals", "kicker": "Companies & Markets", "secao": "Empresas e mercados", "autor": "JOSH NOBLE — LONDON", "page": 5, "cob": 1.0, "bloco": 58, "pt": "Investidores de tecnologia impulsionam onda de aquisições de times esportivos, com negócios atingindo recorde de US$ 62,3 bi", "id": "a14", "resumo": ""}, {"en": "Reckitt settles bulk of baby formula cases for $425mn", "sub": "", "kicker": "Companies & Markets", "secao": "Empresas e mercados", "autor": "STEPHANIE STACEY", "page": 5, "cob": 1.0, "bloco": 30, "pt": "Reckitt resolve maioria dos casos de fórmula infantil por US$ 425 mi", "id": "a15", "resumo": ""}, {"en": "Leading trio of Wall St banks pull ahead", "sub": "Goldman Sachs grabs lion’s share of M&A fees amid bumper dealmaking year", "kicker": "Financials", "secao": "Empresas e mercados", "autor": "Oliver Barnes and Ivan Levingston — London, Tabby Kinder — New York", "page": 6, "cob": 1.0, "bloco": 17, "pt": "Trio líder de bancos de Wall Street avança", "id": "a16", "resumo": ""}, {"en": "Warming planet leaves winter coats out in cold", "sub": "Apparel groups adapt materials and stock calendars to account for higher global temperatures", "kicker": "Retail. Fashion", "secao": "Empresas e mercados", "autor": "Gregory Meyer — New York", "page": 6, "cob": 1.0, "bloco": 39, "pt": "Aquecimento global deixa casacos de inverno no frio", "id": "a17", "resumo": ""}, {"en": "Democratic-led Congress set to grill leaders of AI groups over safety of tools", "sub": "", "kicker": "Technology", "secao": "Empresas e mercados", "autor": "Eleanor Olcott — Los Angeles", "page": 6, "cob": 1.0, "bloco": 28, "pt": "Congresso liderado por Democratas vai interrogar líderes de grupos de IA sobre segurança de ferramentas", "id": "a18", "resumo": ""}, {"en": "Anthropic disables hidden Claude fraud test", "sub": "", "kicker": "Technology", "secao": "Empresas e mercados", "autor": "Rachel Rees — Newcastle", "page": 6, "cob": 1.0, "bloco": 43, "pt": "Anthropic desativa teste oculto de fraude do Claude", "id": "a19", "resumo": ""}, {"en": "Bet365 chief’s pay soars even as growth stalls", "sub": "", "kicker": "Travel & leisure", "secao": "Empresas e mercados", "autor": "Stephanie Stacey", "page": 6, "cob": 1.0, "bloco": 30, "pt": "Remuneração do chefe da Bet365 dispara mesmo com crescimento estagnado", "id": "a20", "resumo": ""}, {"en": "Moderna makes big bet on cancer drug with factory for custom-made vaccines", "sub": "Promising trials lead to expansion of US plant that can create personalised melanoma jabs in weeks", "kicker": "COMPANIES & MARKETS", "secao": "Empresas e mercados", "autor": "PATRICK TEMPLE-WEST — BOSTON, HANNAH KUCHLER — OXFORD", "page": 8, "cob": 1.0, "bloco": 50, "pt": "Moderna aposta forte em remédio para câncer com fábrica para vacinas sob medida", "id": "a21", "resumo": ""}, {"en": "Trump sales of ultrafast access to Truth Social hit by ruling", "sub": "", "kicker": "Technology", "secao": "Ciência e tecnologia", "autor": "ELLA LEE — WASHINGTON, GEORGE STEER — NEW YORK", "page": 8, "cob": 1.0, "bloco": 20, "pt": "Vendas de Trump de acesso ultrarrápido ao Truth Social atingidas por decisão judicial", "id": "a22", "resumo": ""}, {"en": "US port seen as key for Asian container imports set for record traffic on back of tariff fears", "sub": "", "kicker": "Shipping", "secao": "Empresas e mercados", "autor": "ALICE HANCOCK AND PETER FOSTER LONDON", "page": 8, "cob": 1.0, "bloco": 56, "pt": "Porto dos EUA visto como chave para importações de contêineres da Ásia preparado para tráfego recorde devido a temores de tarifas", "id": "a23", "resumo": ""}, {"en": "Trump family crypto ventures pummelled as digital assets plunge", "sub": "About $8.5bn has been wiped from projects that president and relatives have holdings in", "kicker": "Financials. Price routs", "secao": "Empresas e mercados", "autor": "NIKOU ASGARI AND JONATHAN VINCENT — LONDON JILL R SHAH — NEW YORK", "page": 9, "cob": 1.0, "bloco": 29, "pt": "Empreendimentos de cripto da família Trump afundam com queda de ativos digitais", "id": "a24", "resumo": ""}, {"en": "$TRUMP and $MELANIA", "sub": "The president’s memecoin has plunged 71 per cent this year, losing $694mn in market value according to CoinMarketCap data, as retail investors and even Trump fans lose interest in it.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 9, "cob": 1.0, "bloco": 19, "pt": "$TRUMP e $MELANIA", "id": "a25", "resumo": ""}, {"en": "World Liberty Financial", "sub": "Trump-backed crypto venture World Liberty Financial has suffered as its WLFI token has plunged 95 per cent to trade around record lows of $0.007.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 9, "cob": 1.0, "bloco": 23, "pt": "World Liberty Financial", "id": "a26", "resumo": ""}, {"en": "Trump Media & Technology Group", "sub": "Trump Media & Technology Group, which owns social media platform Truth Social, ploughed into crypto, but its bet has unravelled.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 9, "cob": 1.0, "bloco": 17, "pt": "Trump Media & Technology Group", "id": "a27", "resumo": ""}, {"en": "Humans are still needed as use of AI to analyse complex credit agreements accelerates", "sub": "", "kicker": "MARKETS INSIGHT", "secao": "Empresas e mercados", "autor": "Sabrina Fox", "page": 9, "cob": 1.0, "bloco": 46, "pt": "Humanos ainda são necessários enquanto uso de IA para analisar contratos de crédito complexos acelera", "id": "a28", "resumo": ""}, {"en": "Why its tough at the top of pop", "sub": "The dominant theme of 2026 was adversity in albums by Adeéla, Ariana Grande and Charli XCX. Shaad D'Souza reports", "kicker": "op music used to be all about You, or Us: Baby, you're a fire- work. You are beautiful in every single way. We're beautiful like diamonds. Pop stars live rare- fied lives, sure, but for as long as the form has existed, their art has been about and of the people. They’re able to capture the attention of amass audience precisely because their lyrics tend to be general, tapping into universal feelings.", "secao": "Vida e artes", "autor": "Shaad D'Souza", "page": 12, "cob": 1.0, "bloco": 14, "pt": "Por que é difícil no topo do pop", "id": "a29", "resumo": ""}, {"en": "The working-class members of the freshly elected blue wave have vowed that when the new Congress takes office this weekend, they will shake up Washington — and their own party.", "sub": "The daughter of dairy farmers, Cooke is one of many working-class Democrats whose victories in the midterms will dramatically shift the balance of power in Washington this weekend.", "kicker": "FT BIG READ. US POLITICS", "secao": "Big Read", "autor": "By Guy Chazan", "page": 13, "cob": 1.0, "bloco": 112, "pt": "Membros da classe trabalhadora da recém-eleita 'onda azul' prometem sacudir Washington — e seu próprio partido", "id": "a30", "resumo": ""}, {"en": "Occupying the Bernie lane", "sub": "Populism has a long pedigree in American politics. It powered the rise of Trump, who proved expert at harnessing working-class resentment at a wealthy liberal elite, and made it the basis of a Maga movement that twice swept him into the White House.", "kicker": "", "secao": "Estados Unidos", "autor": "", "page": 13, "cob": 1.0, "bloco": 25, "pt": "Ocupando a faixa de Bernie", "id": "a31", "resumo": ""}, {"en": "Grandchildren of Watergate babies", "sub": "The incoming Democratic caucus is not uniformly anti-establishment. And any attempt to find a coherent ideological through-line will be complicated by the size of the party’s congressional group.", "kicker": "", "secao": "Estados Unidos", "autor": "", "page": 13, "cob": 1.0, "bloco": 17, "pt": "Netos dos 'filhos de Watergate'", "id": "a32", "resumo": ""}, {"en": "How to thrive in volatile markets", "sub": "Stoicism, diversification and taking a long view can all help weather the storm", "kicker": "The FT View", "secao": "Opinião", "autor": "", "page": 14, "cob": 1.0, "bloco": 17, "pt": "Como prosperar em mercados voláteis", "id": "a33", "resumo": ""}, {"en": "You can see everything and still learn nothing", "sub": "", "kicker": "Opinion Film", "secao": "Opinião", "autor": "Henry Mance", "page": 14, "cob": 1.0, "bloco": 46, "pt": "Você pode ver tudo e ainda não aprender nada", "id": "a34", "resumo": ""}, {"en": "Companies must better track AI chip sales", "sub": "", "kicker": "", "secao": "Cartas ao editor", "autor": "Bill Vasquez", "page": 14, "cob": 1.0, "bloco": 28, "pt": "Empresas devem rastrear melhor vendas de chips de IA", "id": "a35", "resumo": ""}, {"en": "Good data is how miners win the trust of lenders", "sub": "", "kicker": "", "secao": "Cartas ao editor", "autor": "Ursula O’Kuinghttons", "page": 14, "cob": 1.0, "bloco": 26, "pt": "Dados confiáveis são como mineradores conquistam a confiança de credores", "id": "a36", "resumo": ""}, {"en": "Here's a question for pension trustees", "sub": "", "kicker": "", "secao": "Cartas ao editor", "autor": "Dominic Suszanski", "page": 14, "cob": 1.0, "bloco": 30, "pt": "Eis uma pergunta para os curadores de fundos de pensão", "id": "a37", "resumo": ""}, {"en": "A ‘museum state’ has some appeal. Pauperism has none", "sub": "", "kicker": "", "secao": "Cartas ao editor", "autor": "Justin Jenk", "page": 14, "cob": 1.0, "bloco": 50, "pt": "Um ‘estado museu’ tem algum apelo. Pauperismo, nenhum", "id": "a38", "resumo": ""}, {"en": "BBC household levy feels like Alexander at Gordium", "sub": "", "kicker": "", "secao": "Cartas ao editor", "autor": "Tom Mackay", "page": 14, "cob": 1.0, "bloco": 40, "pt": "Taxa domiciliar da BBC lembra Alexandre em Górdio", "id": "a39", "resumo": ""}, {"en": "Predictions for the world in 2027", "sub": "FT writers’ predictions for the new year, from the likelihood of a Trump impeachment to a possible OpenAI flotation to whether Manchester City will be relegated", "kicker": "Opinion", "secao": "Opinião", "autor": "Neil Buckley", "page": 15, "cob": 1.0, "bloco": 26, "pt": "Previsões para o mundo em 2027", "id": "a40", "resumo": ""}, {"en": "Will Donald Trump be impeached?", "sub": "No. The majority Democrats on Capitol Hill will come under acute pressure to impeach the president but will resist.", "kicker": "", "secao": "Opinião", "autor": "Edward Luce", "page": 15, "cob": 1.0, "bloco": 18, "pt": "Donald Trump será impeached?", "id": "a41", "resumo": ""}, {"en": "Will Marine Le Pen become French president?", "sub": "Yes. The fourth time will finally be the charm for the far-right leader.", "kicker": "", "secao": "Opinião", "autor": "Leila Abboud", "page": 15, "cob": 1.0, "bloco": 30, "pt": "Marine Le Pen se tornará presidente da França?", "id": "a42", "resumo": ""}, {"en": "Will French elections spark a Eurozone debt crisis?", "sub": "No. French government bonds could fall in price, pushing up borrowing costs for households, businesses and the state, unless the country finds a path to cutting spending and debt issuance.", "kicker": "", "secao": "Opinião", "autor": "Katie Martin", "page": 15, "cob": 1.0, "bloco": 28, "pt": "Eleições francesas desencadearão crise da dívida no Eurozone?", "id": "a43", "resumo": ""}, {"en": "Will the Strait of Hormuz fully reopen?", "sub": "No. It is hard to see it fully reopening and returning to the status quo ante.", "kicker": "", "secao": "Opinião", "autor": "Andrew England", "page": 15, "cob": 1.0, "bloco": 21, "pt": "O Estreito de Hormuz será reaberto totalmente?", "id": "a44", "resumo": ""}, {"en": "Will Giorgia Meloni win a second term as Italian prime minister?", "sub": "Yes. Meloni faces a tough re-election battle, after presiding over an unprecedented period of political stability.", "kicker": "", "secao": "Opinião", "autor": "Amy Kazmin", "page": 15, "cob": 1.0, "bloco": 24, "pt": "Giorgia Meloni ganhará um segundo mandato como primeira-ministra da Itália?", "id": "a45", "resumo": ""}, {"en": "Will we achieve superintelligence?", "sub": "No — although it depends on your definition.", "kicker": "", "secao": "Opinião", "autor": "John Thornhill", "page": 15, "cob": 1.0, "bloco": 27, "pt": "Alcançaremos a superinteligência?", "id": "a46", "resumo": ""}, {"en": "Will Andy Burnham call a UK general election?", "sub": "No. Speculation is rife as Burnham has put off so many tough decisions.", "kicker": "", "secao": "Opinião", "autor": "Camilla Cavendish", "page": 15, "cob": 1.0, "bloco": 23, "pt": "Andy Burnham convocará eleição geral no UK?", "id": "a47", "resumo": ""}, {"en": "Will the world’s leading central banks be cutting interest rates by the year-end?", "sub": "Yes. But it might be a close run thing with no cuts likely until the end of 2027.", "kicker": "", "secao": "Opinião", "autor": "Chris Giles", "page": 15, "cob": 1.0, "bloco": 39, "pt": "Os principais bancos centrais do mundo estarão cortando juros até o fim do ano?", "id": "a48", "resumo": ""}, {"en": "Will Vladimir Putin engage seriously in negotiations to end the Ukraine war?", "sub": "No. Russia’s president still believes he can outlast Ukraine and its allies, and the longer the war continues the more entrenched that dynamic becomes.", "kicker": "", "secao": "Opinião", "autor": "Neil Buckley", "page": 15, "cob": 1.0, "bloco": 37, "pt": "Vladimir Putin se engajará seriamente em negociações para acabar com a guerra na Ucrânia?", "id": "a49", "resumo": ""}, {"en": "Will India’s Cockroach Janta Party fizzle out?", "sub": "Yes. The upstart youth movement went viral this year, boosted by insect-pest branding and memorable slogans.", "kicker": "", "secao": "Opinião", "autor": "Michael Stott", "page": 15, "cob": 1.0, "bloco": 46, "pt": "O Cockroach Janta Party da Índia vai murchar?", "id": "a50", "resumo": ""}, {"en": "Will the US see higher taxes on the rich?", "sub": "No, not at the federal level, but it will at the state and local level.", "kicker": "", "secao": "Opinião", "autor": "Rana Foroohar", "page": 15, "cob": 1.0, "bloco": 18, "pt": "Os EUA terão impostos mais altos para os ricos?", "id": "a51", "resumo": ""}, {"en": "Will the yen be the big winner of 2027?", "sub": "Yes. The weak yen has been hurting ordinary Japanese and Prime Minister Sanae Takaichi’s administration intervened at record scale to haul the yen off multi-decade lows in 2026.", "kicker": "", "secao": "Opinião", "autor": "Leo Lewis", "page": 15, "cob": 1.0, "bloco": 16, "pt": "O iene será o grande vencedor de 2027?", "id": "a52", "resumo": ""}, {"en": "Will Xi Jinping signal a favoured successor at China’s Communist Party congress?", "sub": "No. China’s leader will unveil a new line-up of the party’s Politburo standing committee, its highest leadership group, at the congress next autumn.", "kicker": "", "secao": "Opinião", "autor": "Mure Dickie", "page": 15, "cob": 0.89, "bloco": 16, "pt": "Xi Jinping sinalizará um sucessor preferido no congresso do Partido Comunista da China?", "id": "a53", "resumo": ""}, {"en": "Will OpenAI go public at a valuation above its most recent $1.25tn price tag?", "sub": "No. Sam Altman has demonstrated a knack for escapology, defeating Elon Musk in court this year, pulling off a high-stakes conversion in 2025 and defying OpenAI’s board to return as chief executive in 2023.", "kicker": "", "secao": "Opinião", "autor": "George Hammond", "page": 15, "cob": 1.0, "bloco": 51, "pt": "A OpenAI vai abrir capital com valorização acima dos US$ 1,25 tri mais recentes?", "id": "a54", "resumo": ""}, {"en": "Will Manchester City be relegated from England’s Premier League?", "sub": "Yes. Having been found guilty of inflating its financial position over several years, and then failing to co-operate with the Premier League’s subsequent investigation, the club is set to face severe punishment.", "kicker": "", "secao": "Opinião", "autor": "Josh Noble", "page": 15, "cob": 1.0, "bloco": 41, "pt": "O Manchester City será rebaixado da Premier League inglesa?", "id": "a55", "resumo": ""}, {"en": "Will Venezuela hold presidential elections?", "sub": "No. If Marco Rubio stays in the US administration in the coming months, he will push hard for elections — as will the new Democratic majority in Congress.", "kicker": "", "secao": "Opinião", "autor": "Geoff Dyer", "page": 15, "cob": 1.0, "bloco": 43, "pt": "A Venezuela realizará eleições presidenciais?", "id": "a56", "resumo": ""}, {"en": "Will an operational AI data centre be launched into space?", "sub": "Yes. Good news for data centre Nimbys: satellites full of chips will soon be loaded on to rockets and shot into orbit, using the power of the sun for large computational workloads and (one day) taking the strain off Earth-bound energy grids.", "kicker": "", "secao": "Opinião", "autor": "Elaine Moore", "page": 15, "cob": 1.0, "bloco": 22, "pt": "Um data center de IA operacional será lançado no espaço?", "id": "a57", "resumo": ""}, {"en": "Will global box office receipts hit another post-Covid high?", "sub": "No. Surprisingly, the most enthusiastic movie-goers of 2026 were Gen Z, offering some hope to beleaguered cinema chains.", "kicker": "", "secao": "Opinião", "autor": "Horatia Harrod", "page": 15, "cob": 1.0, "bloco": 60, "pt": "As bilheterias globais atingirão outro recorde pós-Covid?", "id": "a58", "resumo": ""}, {"en": "Will another well-known US law firm implode in 2027?", "sub": "Yes. The demise of Wall Street firm Weil Gotshal sent shockwaves through Big Law, underscoring the inherent fragility of firms now that growth depends on charging higher fees and stealing business from rivals.", "kicker": "", "secao": "Opinião", "autor": "Brooke Masters", "page": 15, "cob": 1.0, "bloco": 24, "pt": "Outro escritório de advocacia conhecido dos EUA entrará em colapso em 2027?", "id": "a59", "resumo": ""}, {"en": "Will Rosalia win best album at the Grammys?", "sub": "No. Latin music is one of the fastest growing categories in the US, as shown by Bad Bunny’s album of the year victory in 2026.", "kicker": "", "secao": "Opinião", "autor": "Ludovic Hunter-Tilney", "page": 15, "cob": 1.0, "bloco": 28, "pt": "Rosalia vencerá o Grammy de melhor álbum?", "id": "a60", "resumo": ""}, {"en": "Pet-health sector set for boost as Covid-era puppies hit middle age", "sub": "", "kicker": "Lex", "secao": "Lex", "autor": "Patrick Temple-West", "page": 16, "cob": 1.0, "bloco": 33, "pt": "Setor de saúde pet deve crescer com cães da era Covid entrando na meia-idade", "id": "a61", "resumo": ""}, {"en": "‘Reopening’ trade in Cuba is not for the faint of heart", "sub": "Whatever follows the first US attack on Cuba since the Bay of Pigs invasion — and not even President Donald Trump seems to know — it’s a fair bet that someone is angling for a ‘reopening’ trade.", "kicker": "BUSINESS INSIGHT", "secao": "Empresas e mercados", "autor": "", "page": 16, "cob": 1.0, "bloco": 19, "pt": "O comércio de 'reabertura' em Cuba não é para os fracos de coração", "id": "a62", "resumo": ""}, {"en": "British real estate trusts celebrate an anniversary lacking in happy returns", "sub": "Happy 20th birthday to the UK’s real estate investment trusts. Reits reached Britain two decades ago this January, intended as a tax-efficient way to invest in real estate. But investors have not received many happy returns.", "kicker": "", "secao": "Empresas e mercados", "autor": "", "page": 16, "cob": 1.0, "bloco": 39, "pt": "Fundos imobiliários britânicos celebram aniversário sem retornos felizes", "id": "a63", "resumo": ""}, {"en": "It’s time now to give experimental climate technologies a chance", "sub": "Desperate times call for desperate measures. After repeated setbacks in the fight against climate change, experimental technologies are starting to attract more attention.", "kicker": "", "secao": "Opinião", "autor": "", "page": 16, "cob": 1.0, "bloco": 40, "pt": "É hora de dar uma chance às tecnologias climáticas experimentais", "id": "a64", "resumo": ""}];
+const EDICAO = "FT|31/12/2026";
+const API = "https://banca.srv1329311.hstgr.cloud";
+const sel = new Set();
+
+function render(){
+  const por = {};
+  ITENS.forEach(it => { (por[it.secao] = por[it.secao] || []).push(it); });
+  const el = document.getElementById('lista');
+  el.innerHTML = '';
+  Object.keys(por).forEach(sec => {
+    const s = document.createElement('section');
+    s.className = 'secao';
+    const h = document.createElement('h2');
+    h.className = 'secao-tit';
+    h.textContent = sec;
+    s.appendChild(h);
+    por[sec].forEach(it => {
+      const l = document.createElement('label');
+      l.className = 'item';
+      l.setAttribute('for', 'cb-' + it.id);
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'cb-' + it.id; cb.value = it.id;
+      cb.setAttribute('aria-label', (it.en || it.pt).slice(0, 90));
+      cb.addEventListener('change', () => { cb.checked ? sel.add(it.id) : sel.delete(it.id); sync(); });
+      const txt = document.createElement('div');
+      if (it.en) { const en = document.createElement('div'); en.className = 'en'; en.textContent = it.en; txt.appendChild(en); }
+      const pt = document.createElement('div'); pt.className = 'pt'; pt.textContent = it.pt;
+      txt.appendChild(pt);
+      if (it.resumo) { const rz = document.createElement('div'); rz.className = 'resumo'; rz.textContent = it.resumo; txt.appendChild(rz); }
+      const pg = document.createElement('div'); pg.className = 'pag'; pg.textContent = it.page;
+      l.appendChild(cb); l.appendChild(txt); l.appendChild(pg);
+      s.appendChild(l);
+    });
+    el.appendChild(s);
+  });
+  sync();
+}
+
+function sync(){
+  document.querySelectorAll('label.item').forEach(l => {
+    const cb = l.querySelector('input');
+    l.classList.toggle('on', cb.checked);
+  });
+  const n = sel.size;
+  document.getElementById('n-sel').textContent = n;
+  document.getElementById('resumo-barra').textContent =
+    n === 0 ? 'Nenhum artigo selecionado' : n + (n === 1 ? ' artigo selecionado' : ' artigos selecionados');
+}
+
+function marcarTodos(v){
+  document.querySelectorAll('label.item input').forEach(cb => {
+    cb.checked = v;
+    v ? sel.add(cb.value) : sel.delete(cb.value);
+  });
+  sync();
+}
+
+['email','kindle'].forEach(c => {
+  const cb = document.getElementById('canal-' + c);
+  cb.addEventListener('change', () => document.getElementById('lab-' + c).classList.toggle('on', cb.checked));
+  document.getElementById('lab-' + c).classList.toggle('on', cb.checked);
+});
+
+function erro(msg){
+  const e = document.getElementById('erro');
+  e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+async function enviar(){
+  erro('');
+  if(!sel.size){ erro('Selecione ao menos um artigo.'); return; }
+  const canais = [];
+  if(document.getElementById('canal-email').checked) canais.push('email');
+  if(document.getElementById('canal-kindle').checked) canais.push('kindle');
+  if(!canais.length){ erro('Escolha ao menos uma forma de entrega (e-mail ou Kindle).'); return; }
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  const corpo = {
+    edicao: EDICAO,
+    itens: Array.from(sel),
+    canais: canais,
+    nota: document.getElementById('nota').value.slice(0, 400)
+  };
+  try{
+    const r = await fetch(API + '/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(corpo)
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.erro || 'falha no envio');
+    document.querySelector('header.topo').style.display = 'none';
+    document.querySelectorAll('.wrap').forEach((w,i) => { if(i===0) w.style.display='none'; });
+    document.querySelector('.entrega').style.display = 'none';
+    document.querySelector('.rodape').style.display = 'none';
+    const dest = canais.map(c => c === 'email' ? 'e-mail (charles.santos.lima@gmail.com)' : 'Kindle').join(' e ');
+    document.getElementById('recibo-txt').textContent =
+      d.itens + (d.itens === 1 ? ' artigo' : ' artigos') + ' da edição de ' + "31/12/2026" +
+      ' na fila de tradução. Entrega por ' + dest + '. Protocolo #' + d.id + '.';
+    document.getElementById('recibo').style.display = 'block';
+    window.scrollTo(0, 0);
+  }catch(e){
+    erro('Não consegui registrar o pedido: ' + e.message + '. Tente de novo em instantes.');
+    btn.disabled = false; btn.textContent = 'Enviar pedido de tradução';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
